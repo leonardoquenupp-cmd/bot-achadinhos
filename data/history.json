@@ -18328,6 +18328,30 @@
         "affiliateLink": "https://s.shopee.com.br/1qduXvy0ST"
       },
       "messageId": 963
+    },
+    "1671103334:58210224446": {
+      "status": "pending",
+      "slot": "2026-11-28:14:00",
+      "at": "2026-11-28T17:02:39.104Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "torre",
+        "pulse",
+        "sp518",
+        "2000w",
+        "bluetooth",
+        "led",
+        "bivolt"
+      ],
+      "imageIdentity": "/file/br-11134207-820m3-mnx6v3u4prlw0e",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "f30bbe33dae7d767c69e64a35cb1156c10cf780e9322cec0faa683a77ef8c326",
+        "affiliateLink": "https://s.shopee.com.br/2LaDurqvUQ"
+      }
     }
   },
   "slots": {
@@ -19119,7 +19143,8 @@
     "2026-11-28:13:20": "1085770008:47016145290",
     "2026-11-28:13:30": "811879342:22197514607",
     "2026-11-28:13:40": "612187100:13985796476",
-    "2026-11-28:13:50": "569114904:22895594531"
+    "2026-11-28:13:50": "569114904:22895594531",
+    "2026-11-28:14:00": "1671103334:58210224446"
   },
-  "cursor": 8
+  "cursor": 11
 }

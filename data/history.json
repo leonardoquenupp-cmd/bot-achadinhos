@@ -19246,9 +19246,9 @@
       "messageId": 998
     },
     "305544748:23698781271": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:20:10",
-      "at": "2026-11-28T23:11:13.959Z",
+      "at": "2026-11-28T23:11:16.307Z",
       "fingerprint": [
         "calca",
         "pantalona",
@@ -19270,7 +19270,8 @@
       "receipt": {
         "captionHash": "3afc8aa95667aa3d785a78e99bf628638fcd3c186849009eca754cb787fb1043",
         "affiliateLink": "https://s.shopee.com.br/gRwpEKFBm"
-      }
+      },
+      "messageId": 999
     }
   },
   "slots": {

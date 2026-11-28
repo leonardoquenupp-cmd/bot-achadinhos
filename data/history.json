@@ -18722,9 +18722,9 @@
       "messageId": 978
     },
     "1661455989:58267677572": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:16:30",
-      "at": "2026-11-28T19:34:01.108Z",
+      "at": "2026-11-28T19:34:03.225Z",
       "fingerprint": [
         "short",
         "saida",
@@ -18742,7 +18742,8 @@
       "receipt": {
         "captionHash": "d3bf46f394e4a22e2b1a6982bc54a39e609a7882a611e7954ca90e0240931591",
         "affiliateLink": "https://s.shopee.com.br/9Kjv2vXaQ4"
-      }
+      },
+      "messageId": 979
     }
   },
   "slots": {

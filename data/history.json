@@ -18746,9 +18746,9 @@
       "messageId": 979
     },
     "1478169760:22998222118": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:16:40",
-      "at": "2026-11-28T19:41:39.326Z",
+      "at": "2026-11-28T19:41:41.450Z",
       "fingerprint": [
         "camisas",
         "dry",
@@ -18767,7 +18767,8 @@
       "receipt": {
         "captionHash": "b27f730dad246559ae4f8fff14bd6b0db0f6ae02687a03ac98d051acc8c67988",
         "affiliateLink": "https://s.shopee.com.br/3LSiDTWTMv"
-      }
+      },
+      "messageId": 980
     }
   },
   "slots": {

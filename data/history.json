@@ -18381,6 +18381,28 @@
         "affiliateLink": "https://s.shopee.com.br/5qA32odAP9"
       },
       "messageId": 965
+    },
+    "1255197141:58251560697": {
+      "status": "pending",
+      "slot": "2026-11-28:14:20",
+      "at": "2026-11-28T17:21:42.997Z",
+      "fingerprint": [
+        "shorts",
+        "alfaiataria",
+        "feminino",
+        "cintura",
+        "alta",
+        "pregas",
+        "elegantes"
+      ],
+      "imageIdentity": "/file/br-11134201-820m6-mqyqfucnv7r9eb",
+      "family": "shorts-alfaiataria",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "ad8c03874dbaf90dc40e08be0b504142267c6c52437457e485d405621ec769c2",
+        "affiliateLink": "https://s.shopee.com.br/4B1pAxACs4"
+      }
     }
   },
   "slots": {
@@ -19174,7 +19196,8 @@
     "2026-11-28:13:40": "612187100:13985796476",
     "2026-11-28:13:50": "569114904:22895594531",
     "2026-11-28:14:00": "1671103334:58210224446",
-    "2026-11-28:14:10": "1813457014:58268883361"
+    "2026-11-28:14:10": "1813457014:58268883361",
+    "2026-11-28:14:20": "1255197141:58251560697"
   },
-  "cursor": 12
+  "cursor": 15
 }

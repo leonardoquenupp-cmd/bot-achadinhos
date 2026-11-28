@@ -18559,6 +18559,30 @@
         "affiliateLink": "https://s.shopee.com.br/9pgC5eQAWn"
       },
       "messageId": 972
+    },
+    "303419140:40682289936": {
+      "status": "pending",
+      "slot": "2026-11-28:15:30",
+      "at": "2026-11-28T18:32:11.873Z",
+      "fingerprint": [
+        "tenis",
+        "feminino",
+        "esportivo",
+        "academia",
+        "treino",
+        "caminhada",
+        "corrida",
+        "envio",
+        "rapido"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mq94rs8p9d6q4b",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "d552336e0d1ac07eeaad93d688f7530a50d39aed4010ff45279413d0075014fc",
+        "affiliateLink": "https://s.shopee.com.br/4qHViih0YE"
+      }
     }
   },
   "slots": {
@@ -19359,7 +19383,8 @@
     "2026-11-28:14:50": "1224584201:58255660736",
     "2026-11-28:15:00": "378486098:23597840528",
     "2026-11-28:15:10": "260474021:58256868744",
-    "2026-11-28:15:20": "1520933529:58211918367"
+    "2026-11-28:15:20": "1520933529:58211918367",
+    "2026-11-28:15:30": "303419140:40682289936"
   },
-  "cursor": 10
+  "cursor": 11
 }

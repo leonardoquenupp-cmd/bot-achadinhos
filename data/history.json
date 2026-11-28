@@ -18353,6 +18353,33 @@
         "affiliateLink": "https://s.shopee.com.br/2LaDurqvUQ"
       },
       "messageId": 964
+    },
+    "1813457014:58268883361": {
+      "status": "pending",
+      "slot": "2026-11-28:14:10",
+      "at": "2026-11-28T17:11:38.432Z",
+      "fingerprint": [
+        "soarfly",
+        "ventilador",
+        "portatil",
+        "recarregavel",
+        "20000mah",
+        "carregador",
+        "led",
+        "pendurar",
+        "angulo",
+        "ajustavel",
+        "premium",
+        "viagem"
+      ],
+      "imageIdentity": "/file/br-11134207-820m8-mthm0spw9zia5b",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "c4bdecdcd32e3a077797c73474c5bd61df78c84303cfbbcee3ccf59d27742f2f",
+        "affiliateLink": "https://s.shopee.com.br/5qA32odAP9"
+      }
     }
   },
   "slots": {
@@ -19145,7 +19172,8 @@
     "2026-11-28:13:30": "811879342:22197514607",
     "2026-11-28:13:40": "612187100:13985796476",
     "2026-11-28:13:50": "569114904:22895594531",
-    "2026-11-28:14:00": "1671103334:58210224446"
+    "2026-11-28:14:00": "1671103334:58210224446",
+    "2026-11-28:14:10": "1813457014:58268883361"
   },
-  "cursor": 11
+  "cursor": 12
 }

@@ -18794,9 +18794,9 @@
       "messageId": 981
     },
     "811034337:58204705757": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:17:10",
-      "at": "2026-11-28T20:11:56.936Z",
+      "at": "2026-11-28T20:11:59.016Z",
       "fingerprint": [
         "air",
         "fryer",
@@ -18815,7 +18815,8 @@
       "receipt": {
         "captionHash": "bd9323d6a76777c5fa7904429104c57de35734a8e837641e3ed163b0d6cb7dfc",
         "affiliateLink": "https://s.shopee.com.br/5AuMARPNBZ"
-      }
+      },
+      "messageId": 982
     }
   },
   "slots": {

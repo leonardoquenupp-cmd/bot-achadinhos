@@ -19127,9 +19127,9 @@
       "messageId": 994
     },
     "1108921660:22192647025": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:19:30",
-      "at": "2026-11-28T22:31:57.658Z",
+      "at": "2026-11-28T22:31:59.683Z",
       "fingerprint": [
         "caneca",
         "garrafa",
@@ -19150,7 +19150,8 @@
       "receipt": {
         "captionHash": "a9b60e4fe7845f7b29cfa4b4dcd442c74bc6a76151c70c86a5bc03d52d533934",
         "affiliateLink": "https://s.shopee.com.br/3Vm9rQHM6y"
-      }
+      },
+      "messageId": 995
     }
   },
   "slots": {

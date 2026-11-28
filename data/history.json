@@ -18792,6 +18792,30 @@
         "affiliateLink": "https://s.shopee.com.br/7fbhVf81Dv"
       },
       "messageId": 981
+    },
+    "811034337:58204705757": {
+      "status": "pending",
+      "slot": "2026-11-28:17:10",
+      "at": "2026-11-28T20:11:56.936Z",
+      "fingerprint": [
+        "air",
+        "fryer",
+        "oven",
+        "philco",
+        "11l",
+        "funcoes",
+        "visor",
+        "1800w",
+        "paf11b"
+      ],
+      "imageIdentity": "/file/sg-11134201-825bb-muw81q77356v3f",
+      "family": "air-fryer",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "bd9323d6a76777c5fa7904429104c57de35734a8e837641e3ed163b0d6cb7dfc",
+        "affiliateLink": "https://s.shopee.com.br/5AuMARPNBZ"
+      }
     }
   },
   "slots": {
@@ -19601,7 +19625,8 @@
     "2026-11-28:16:20": "1598184222:23798833830",
     "2026-11-28:16:30": "1661455989:58267677572",
     "2026-11-28:16:40": "1478169760:22998222118",
-    "2026-11-28:16:50": "1397772996:23198212585"
+    "2026-11-28:16:50": "1397772996:23198212585",
+    "2026-11-28:17:10": "811034337:58204705757"
   },
-  "cursor": 12
+  "cursor": 14
 }

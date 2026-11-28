@@ -19154,9 +19154,9 @@
       "messageId": 995
     },
     "385394826:23198406346": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:19:40",
-      "at": "2026-11-28T22:41:55.646Z",
+      "at": "2026-11-28T22:41:57.859Z",
       "fingerprint": [
         "carregador",
         "tipo",
@@ -19184,7 +19184,8 @@
       "receipt": {
         "captionHash": "906544b2fba3981bbfeef3354d917e1e95c2c7ebdc05d8f63f36b2a86fc3a534",
         "affiliateLink": "https://s.shopee.com.br/8AXxp6UHfp"
-      }
+      },
+      "messageId": 996
     }
   },
   "slots": {

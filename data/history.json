@@ -18355,9 +18355,9 @@
       "messageId": 964
     },
     "1813457014:58268883361": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:14:10",
-      "at": "2026-11-28T17:11:38.432Z",
+      "at": "2026-11-28T17:11:41.352Z",
       "fingerprint": [
         "soarfly",
         "ventilador",
@@ -18379,7 +18379,8 @@
       "receipt": {
         "captionHash": "c4bdecdcd32e3a077797c73474c5bd61df78c84303cfbbcee3ccf59d27742f2f",
         "affiliateLink": "https://s.shopee.com.br/5qA32odAP9"
-      }
+      },
+      "messageId": 965
     }
   },
   "slots": {

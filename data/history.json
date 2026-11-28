@@ -18872,9 +18872,9 @@
       "messageId": 984
     },
     "728534865:23492619475": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:17:40",
-      "at": "2026-11-28T20:41:30.452Z",
+      "at": "2026-11-28T20:41:32.450Z",
       "fingerprint": [
         "ferramenta",
         "chave",
@@ -18893,7 +18893,8 @@
       "receipt": {
         "captionHash": "be30939e5361e4485d62f953eec3fb34f835ca7a16d13b269c77482fe8b6c838",
         "affiliateLink": "https://s.shopee.com.br/1LhhEITomk"
-      }
+      },
+      "messageId": 985
     }
   },
   "slots": {

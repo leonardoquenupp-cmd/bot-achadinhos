@@ -19272,6 +19272,31 @@
         "affiliateLink": "https://s.shopee.com.br/gRwpEKFBm"
       },
       "messageId": 999
+    },
+    "1045932166:22694963227": {
+      "status": "pending",
+      "slot": "2026-11-28:20:20",
+      "at": "2026-11-28T23:21:43.192Z",
+      "fingerprint": [
+        "conjunto",
+        "academia",
+        "feminino",
+        "canelado",
+        "top",
+        "legging",
+        "frente",
+        "unica",
+        "fitness",
+        "luxo"
+      ],
+      "imageIdentity": "/file/br-11134207-820l7-mnvepq433s3k80",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "65df564441e4064518bbb4f95ff87a6cc42f280f2d772f3d6079384a3b83adfd",
+        "affiliateLink": "https://s.shopee.com.br/5VXCVweTCn"
+      }
     }
   },
   "slots": {
@@ -20099,7 +20124,8 @@
     "2026-11-28:19:40": "385394826:23198406346",
     "2026-11-28:19:50": "1573953914:23998779906",
     "2026-11-28:20:00": "321618298:58208305945",
-    "2026-11-28:20:10": "305544748:23698781271"
+    "2026-11-28:20:10": "305544748:23698781271",
+    "2026-11-28:20:20": "1045932166:22694963227"
   },
-  "cursor": 10
+  "cursor": 13
 }

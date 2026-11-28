@@ -18584,6 +18584,31 @@
         "affiliateLink": "https://s.shopee.com.br/4qHViih0YE"
       },
       "messageId": 973
+    },
+    "638380156:14831203028": {
+      "status": "pending",
+      "slot": "2026-11-28:15:40",
+      "at": "2026-11-28T18:41:46.591Z",
+      "fingerprint": [
+        "pulseira",
+        "silicone",
+        "smartwatch",
+        "44mm",
+        "40mm",
+        "38mm",
+        "42mm",
+        "cinto",
+        "borracha",
+        "iwatch"
+      ],
+      "imageIdentity": "/file/b1ed91ed9ff02a3b583b6891da086210",
+      "family": "relogio",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "8420d5668f5fc232228bd78091c4dea9b3a7213ad1a5a36d5958b8e07aba7e90",
+        "affiliateLink": "https://s.shopee.com.br/9fMlbrtN4C"
+      }
     }
   },
   "slots": {
@@ -19385,7 +19410,8 @@
     "2026-11-28:15:00": "378486098:23597840528",
     "2026-11-28:15:10": "260474021:58256868744",
     "2026-11-28:15:20": "1520933529:58211918367",
-    "2026-11-28:15:30": "303419140:40682289936"
+    "2026-11-28:15:30": "303419140:40682289936",
+    "2026-11-28:15:40": "638380156:14831203028"
   },
-  "cursor": 11
+  "cursor": 13
 }

@@ -19298,6 +19298,26 @@
         "affiliateLink": "https://s.shopee.com.br/5VXCVweTCn"
       },
       "messageId": 1000
+    },
+    "811879342:20298661096": {
+      "status": "pending",
+      "slot": "2026-11-28:20:30",
+      "at": "2026-11-28T23:32:05.708Z",
+      "fingerprint": [
+        "aspirador",
+        "vertical",
+        "britania",
+        "1200w",
+        "bas1200c"
+      ],
+      "imageIdentity": "/file/sg-11134201-825b1-mudicsor5gxu3a",
+      "family": "aspirador-vertical",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "ac641bbe83fd1b9b4f9f684f49e975aa6ccbb0ca36b8431ae6a225c925bdb105",
+        "affiliateLink": "https://s.shopee.com.br/Lp9dk1j74"
+      }
     }
   },
   "slots": {
@@ -20126,7 +20146,8 @@
     "2026-11-28:19:50": "1573953914:23998779906",
     "2026-11-28:20:00": "321618298:58208305945",
     "2026-11-28:20:10": "305544748:23698781271",
-    "2026-11-28:20:20": "1045932166:22694963227"
+    "2026-11-28:20:20": "1045932166:22694963227",
+    "2026-11-28:20:30": "811879342:20298661096"
   },
-  "cursor": 13
+  "cursor": 16
 }

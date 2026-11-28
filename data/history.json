@@ -18639,9 +18639,9 @@
       "messageId": 975
     },
     "1129772667:19397732017": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:16:00",
-      "at": "2026-11-28T19:01:21.253Z",
+      "at": "2026-11-28T19:01:24.240Z",
       "fingerprint": [
         "guarda",
         "chuva",
@@ -18665,7 +18665,8 @@
       "receipt": {
         "captionHash": "57516254676774b301179ed798d13fad33d77cc1f94d22a40e2a2de277ac2841",
         "affiliateLink": "https://s.shopee.com.br/6L6JcftC0R"
-      }
+      },
+      "messageId": 976
     }
   },
   "slots": {

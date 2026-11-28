@@ -18509,6 +18509,25 @@
         "affiliateLink": "https://s.shopee.com.br/6fj9xBoWNe"
       },
       "messageId": 970
+    },
+    "260474021:58256868744": {
+      "status": "pending",
+      "slot": "2026-11-28:15:10",
+      "at": "2026-11-28T18:11:44.374Z",
+      "fingerprint": [
+        "camisa",
+        "termica",
+        "balaclava",
+        "protecao"
+      ],
+      "imageIdentity": "/file/br-11134207-820ln-mlrwa0cflmgwe4",
+      "family": "camisa-termica",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "07c11986380a47d8c7358f9a7eb0ed50186905a68d0338d454ca8b43c2a82e84",
+        "affiliateLink": "https://s.shopee.com.br/8KrPS1Rosi"
+      }
     }
   },
   "slots": {
@@ -19307,7 +19326,8 @@
     "2026-11-28:14:30": "1385382926:19697971669",
     "2026-11-28:14:40": "1413429660:58204248693",
     "2026-11-28:14:50": "1224584201:58255660736",
-    "2026-11-28:15:00": "378486098:23597840528"
+    "2026-11-28:15:00": "378486098:23597840528",
+    "2026-11-28:15:10": "260474021:58256868744"
   },
-  "cursor": 7
+  "cursor": 9
 }

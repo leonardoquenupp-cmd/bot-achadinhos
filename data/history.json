@@ -19186,6 +19186,37 @@
         "affiliateLink": "https://s.shopee.com.br/8AXxp6UHfp"
       },
       "messageId": 996
+    },
+    "1573953914:23998779906": {
+      "status": "pending",
+      "slot": "2026-11-28:19:50",
+      "at": "2026-11-28T22:51:33.488Z",
+      "fingerprint": [
+        "inova",
+        "caixa",
+        "som",
+        "bluetooth",
+        "tws",
+        "luz",
+        "rgb",
+        "xtreme",
+        "pen",
+        "drive",
+        "tipo",
+        "resistente",
+        "agua",
+        "ipx6",
+        "caixinha",
+        "boombox"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-md18ytp2loaa9c",
+      "family": "inova-caixa",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "947eb8ddcaa329b02c963c24b3bdf7fc6227ac5a666e9f03196b60319648894d",
+        "affiliateLink": "https://s.shopee.com.br/114nlmDTFh"
+      }
     }
   },
   "slots": {
@@ -20010,7 +20041,8 @@
     "2026-11-28:19:10": "1765195656:58268084688",
     "2026-11-28:19:20": "1009975506:52118993857",
     "2026-11-28:19:30": "1108921660:22192647025",
-    "2026-11-28:19:40": "385394826:23198406346"
+    "2026-11-28:19:40": "385394826:23198406346",
+    "2026-11-28:19:50": "1573953914:23998779906"
   },
-  "cursor": 4
+  "cursor": 6
 }

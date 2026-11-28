@@ -18999,6 +18999,27 @@
         "affiliateLink": "https://s.shopee.com.br/1W15JSrpkG"
       },
       "messageId": 989
+    },
+    "1399271494:22794680983": {
+      "status": "pending",
+      "slot": "2026-11-28:18:40",
+      "at": "2026-11-28T21:41:37.113Z",
+      "fingerprint": [
+        "short",
+        "feminino",
+        "linho",
+        "cintura",
+        "alta",
+        "bolsos"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mgxzszuya5fk7a",
+      "family": "short-feminino",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "2579d73a8e6f9d7bbc0793e7e4ae5f8b44652f4d8599e3298b7373c21444fcc1",
+        "affiliateLink": "https://s.shopee.com.br/4LLFBy6HkG"
+      }
     }
   },
   "slots": {
@@ -19816,7 +19837,8 @@
     "2026-11-28:18:00": "1615578976:58203212332",
     "2026-11-28:18:10": "1307017279:22597708258",
     "2026-11-28:18:20": "1604485481:22798859002",
-    "2026-11-28:18:30": "1002135077:23091236584"
+    "2026-11-28:18:30": "1002135077:23091236584",
+    "2026-11-28:18:40": "1399271494:22794680983"
   },
-  "cursor": 10
+  "cursor": 11
 }

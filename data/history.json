@@ -18529,6 +18529,35 @@
         "affiliateLink": "https://s.shopee.com.br/8KrPS1Rosi"
       },
       "messageId": 971
+    },
+    "1520933529:58211918367": {
+      "status": "pending",
+      "slot": "2026-11-28:15:20",
+      "at": "2026-11-28T18:21:46.884Z",
+      "fingerprint": [
+        "cresce",
+        "bumbum",
+        "aumenta",
+        "gluteos",
+        "empina",
+        "tonifica",
+        "ganhe",
+        "massa",
+        "muscular",
+        "black",
+        "feminino",
+        "pote",
+        "capsulas",
+        "500mg"
+      ],
+      "imageIdentity": "/file/sg-11134201-823pa-mp19dw0tiz9rb4",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "051ed5ccdd19fd7b28a89f33e9b49a76610d356a3c369556938cf3281f2d8d19",
+        "affiliateLink": "https://s.shopee.com.br/9pgC5eQAWn"
+      }
     }
   },
   "slots": {
@@ -19328,7 +19357,8 @@
     "2026-11-28:14:40": "1413429660:58204248693",
     "2026-11-28:14:50": "1224584201:58255660736",
     "2026-11-28:15:00": "378486098:23597840528",
-    "2026-11-28:15:10": "260474021:58256868744"
+    "2026-11-28:15:10": "260474021:58256868744",
+    "2026-11-28:15:20": "1520933529:58211918367"
   },
-  "cursor": 9
+  "cursor": 10
 }

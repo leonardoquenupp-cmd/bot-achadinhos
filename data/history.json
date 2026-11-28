@@ -19100,9 +19100,9 @@
       "messageId": 993
     },
     "1009975506:52118993857": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:19:20",
-      "at": "2026-11-28T22:21:16.353Z",
+      "at": "2026-11-28T22:21:19.226Z",
       "fingerprint": [
         "smart",
         "toshiba",
@@ -19123,7 +19123,8 @@
       "receipt": {
         "captionHash": "d9ccfae3ec18ba4662a8f033352fb64dc495e4750d9f4ef6b44363fb6b746c5f",
         "affiliateLink": "https://s.shopee.com.br/4B1oyay2SQ"
-      }
+      },
+      "messageId": 994
     }
   },
   "slots": {

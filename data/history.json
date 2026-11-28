@@ -19073,6 +19073,30 @@
         "affiliateLink": "https://s.shopee.com.br/5qA4VSuUVG"
       },
       "messageId": 992
+    },
+    "1765195656:58268084688": {
+      "status": "pending",
+      "slot": "2026-11-28:19:10",
+      "at": "2026-11-28T22:12:49.651Z",
+      "fingerprint": [
+        "calca",
+        "masculina",
+        "jogger",
+        "poliamida",
+        "elastano",
+        "esportiva",
+        "academia",
+        "slim",
+        "treino"
+      ],
+      "imageIdentity": "/file/br-11134207-820ls-mti13qoyyy9uce",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "0879effa5ee7e5fb8b862b0359309b9bac434c076bfeb94e21d377066d1dd254",
+        "affiliateLink": "https://s.shopee.com.br/9pgDEmM6q9"
+      }
     }
   },
   "slots": {
@@ -19893,7 +19917,8 @@
     "2026-11-28:18:30": "1002135077:23091236584",
     "2026-11-28:18:40": "1399271494:22794680983",
     "2026-11-28:18:50": "829646892:26378312324",
-    "2026-11-28:19:00": "1114645438:44213872297"
+    "2026-11-28:19:00": "1114645438:44213872297",
+    "2026-11-28:19:10": "1765195656:58268084688"
   },
-  "cursor": 17
+  "cursor": 0
 }

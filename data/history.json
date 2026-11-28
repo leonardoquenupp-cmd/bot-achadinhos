@@ -18819,9 +18819,9 @@
       "messageId": 982
     },
     "983645094:55114813058": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:17:20",
-      "at": "2026-11-28T20:22:00.714Z",
+      "at": "2026-11-28T20:22:03.519Z",
       "fingerprint": [
         "tenis",
         "corrida",
@@ -18842,7 +18842,8 @@
       "receipt": {
         "captionHash": "1ba19a33beb2ba32728c7b8e5d97b458cf67d4369b9be7ea5fbbce2d1990d5fc",
         "affiliateLink": "https://s.shopee.com.br/5VXGFPT7KM"
-      }
+      },
+      "messageId": 983
     }
   },
   "slots": {

@@ -18458,6 +18458,31 @@
         "affiliateLink": "https://s.shopee.com.br/W8WcvKsWf"
       },
       "messageId": 968
+    },
+    "1224584201:58255660736": {
+      "status": "pending",
+      "slot": "2026-11-28:14:50",
+      "at": "2026-11-28T17:52:02.810Z",
+      "fingerprint": [
+        "saida",
+        "praia",
+        "vestido",
+        "curta",
+        "croche",
+        "tricot",
+        "piscina",
+        "banho",
+        "plus",
+        "size"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mt84wojpgbnl06",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "4c2fed7ca61c705a9ddec73b91960c122f4b78a01ff75434d09d0088ed4fc231",
+        "affiliateLink": "https://s.shopee.com.br/2BGkXpdcpf"
+      }
     }
   },
   "slots": {
@@ -19254,7 +19279,8 @@
     "2026-11-28:14:10": "1813457014:58268883361",
     "2026-11-28:14:20": "1255197141:58251560697",
     "2026-11-28:14:30": "1385382926:19697971669",
-    "2026-11-28:14:40": "1413429660:58204248693"
+    "2026-11-28:14:40": "1413429660:58204248693",
+    "2026-11-28:14:50": "1224584201:58255660736"
   },
-  "cursor": 1
+  "cursor": 4
 }

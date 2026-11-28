@@ -18667,6 +18667,31 @@
         "affiliateLink": "https://s.shopee.com.br/6L6JcftC0R"
       },
       "messageId": 976
+    },
+    "318542073:42982612738": {
+      "status": "pending",
+      "slot": "2026-11-28:16:10",
+      "at": "2026-11-28T19:11:57.767Z",
+      "fingerprint": [
+        "blusa",
+        "feminina",
+        "gola",
+        "polo",
+        "ribana",
+        "canelada",
+        "premium",
+        "elegante",
+        "casual",
+        "estilosa"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mqowz34schkx16",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "143cd8e45eae082852ba0f6c4ce2b9ebb27990bddcbf001a31c297f29918d3c1",
+        "affiliateLink": "https://s.shopee.com.br/114nDoWddN"
+      }
     }
   },
   "slots": {
@@ -19471,7 +19496,8 @@
     "2026-11-28:15:30": "303419140:40682289936",
     "2026-11-28:15:40": "638380156:14831203028",
     "2026-11-28:15:50": "883941882:22497608263",
-    "2026-11-28:16:00": "1129772667:19397732017"
+    "2026-11-28:16:00": "1129772667:19397732017",
+    "2026-11-28:16:10": "318542073:42982612738"
   },
-  "cursor": 0
+  "cursor": 3
 }

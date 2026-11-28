@@ -18531,9 +18531,9 @@
       "messageId": 971
     },
     "1520933529:58211918367": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:15:20",
-      "at": "2026-11-28T18:21:46.884Z",
+      "at": "2026-11-28T18:21:49.384Z",
       "fingerprint": [
         "cresce",
         "bumbum",
@@ -18557,7 +18557,8 @@
       "receipt": {
         "captionHash": "051ed5ccdd19fd7b28a89f33e9b49a76610d356a3c369556938cf3281f2d8d19",
         "affiliateLink": "https://s.shopee.com.br/9pgC5eQAWn"
-      }
+      },
+      "messageId": 972
     }
   },
   "slots": {

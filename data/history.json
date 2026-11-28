@@ -19125,6 +19125,32 @@
         "affiliateLink": "https://s.shopee.com.br/4B1oyay2SQ"
       },
       "messageId": 994
+    },
+    "1108921660:22192647025": {
+      "status": "pending",
+      "slot": "2026-11-28:19:30",
+      "at": "2026-11-28T22:31:57.658Z",
+      "fingerprint": [
+        "caneca",
+        "garrafa",
+        "termica",
+        "vacuum",
+        "bottle",
+        "inox",
+        "500ml",
+        "xicaras",
+        "bebidas",
+        "fria",
+        "quente"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "family": "garrafas",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "a9b60e4fe7845f7b29cfa4b4dcd442c74bc6a76151c70c86a5bc03d52d533934",
+        "affiliateLink": "https://s.shopee.com.br/3Vm9rQHM6y"
+      }
     }
   },
   "slots": {
@@ -19947,7 +19973,8 @@
     "2026-11-28:18:50": "829646892:26378312324",
     "2026-11-28:19:00": "1114645438:44213872297",
     "2026-11-28:19:10": "1765195656:58268084688",
-    "2026-11-28:19:20": "1009975506:52118993857"
+    "2026-11-28:19:20": "1009975506:52118993857",
+    "2026-11-28:19:30": "1108921660:22192647025"
   },
-  "cursor": 1
+  "cursor": 3
 }

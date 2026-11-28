@@ -19319,6 +19319,29 @@
         "affiliateLink": "https://s.shopee.com.br/Lp9dk1j74"
       },
       "messageId": 1001
+    },
+    "823664460:22698073313": {
+      "status": "pending",
+      "slot": "2026-11-28:20:40",
+      "at": "2026-11-28T23:42:09.452Z",
+      "fingerprint": [
+        "tapete",
+        "higienico",
+        "espaco",
+        "bicho",
+        "unidades",
+        "50x60",
+        "envio",
+        "imediato"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m3gfwokp70eze0",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "ff5f766ab3f08603360e4ada693ae95187977bd4e1918f6ba77ee2d556f466ed",
+        "affiliateLink": "https://s.shopee.com.br/6L6JxGsBg2"
+      }
     }
   },
   "slots": {
@@ -20148,7 +20171,8 @@
     "2026-11-28:20:00": "321618298:58208305945",
     "2026-11-28:20:10": "305544748:23698781271",
     "2026-11-28:20:20": "1045932166:22694963227",
-    "2026-11-28:20:30": "811879342:20298661096"
+    "2026-11-28:20:30": "811879342:20298661096",
+    "2026-11-28:20:40": "823664460:22698073313"
   },
-  "cursor": 16
+  "cursor": 1
 }

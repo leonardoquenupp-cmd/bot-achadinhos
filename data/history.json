@@ -19152,6 +19152,39 @@
         "affiliateLink": "https://s.shopee.com.br/3Vm9rQHM6y"
       },
       "messageId": 995
+    },
+    "385394826:23198406346": {
+      "status": "pending",
+      "slot": "2026-11-28:19:40",
+      "at": "2026-11-28T22:41:55.646Z",
+      "fingerprint": [
+        "carregador",
+        "tipo",
+        "turbo",
+        "compativel",
+        "a20",
+        "a21s",
+        "a22",
+        "a30",
+        "a30s",
+        "a31",
+        "a50",
+        "a51",
+        "a70",
+        "a71",
+        "a80",
+        "a81",
+        "s22",
+        "plus"
+      ],
+      "imageIdentity": "/file/sg-11134201-7reoj-m8v7cac7bp7d02",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "906544b2fba3981bbfeef3354d917e1e95c2c7ebdc05d8f63f36b2a86fc3a534",
+        "affiliateLink": "https://s.shopee.com.br/8AXxp6UHfp"
+      }
     }
   },
   "slots": {
@@ -19975,7 +20008,8 @@
     "2026-11-28:19:00": "1114645438:44213872297",
     "2026-11-28:19:10": "1765195656:58268084688",
     "2026-11-28:19:20": "1009975506:52118993857",
-    "2026-11-28:19:30": "1108921660:22192647025"
+    "2026-11-28:19:30": "1108921660:22192647025",
+    "2026-11-28:19:40": "385394826:23198406346"
   },
-  "cursor": 3
+  "cursor": 4
 }

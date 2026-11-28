@@ -19300,9 +19300,9 @@
       "messageId": 1000
     },
     "811879342:20298661096": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:20:30",
-      "at": "2026-11-28T23:32:05.708Z",
+      "at": "2026-11-28T23:32:08.379Z",
       "fingerprint": [
         "aspirador",
         "vertical",
@@ -19317,7 +19317,8 @@
       "receipt": {
         "captionHash": "ac641bbe83fd1b9b4f9f684f49e975aa6ccbb0ca36b8431ae6a225c925bdb105",
         "affiliateLink": "https://s.shopee.com.br/Lp9dk1j74"
-      }
+      },
+      "messageId": 1001
     }
   },
   "slots": {

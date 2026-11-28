@@ -18460,9 +18460,9 @@
       "messageId": 968
     },
     "1224584201:58255660736": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:14:50",
-      "at": "2026-11-28T17:52:02.810Z",
+      "at": "2026-11-28T17:52:05.244Z",
       "fingerprint": [
         "saida",
         "praia",
@@ -18482,7 +18482,8 @@
       "receipt": {
         "captionHash": "4c2fed7ca61c705a9ddec73b91960c122f4b78a01ff75434d09d0088ed4fc231",
         "affiliateLink": "https://s.shopee.com.br/2BGkXpdcpf"
-      }
+      },
+      "messageId": 969
     }
   },
   "slots": {

@@ -18511,9 +18511,9 @@
       "messageId": 970
     },
     "260474021:58256868744": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:15:10",
-      "at": "2026-11-28T18:11:44.374Z",
+      "at": "2026-11-28T18:11:46.946Z",
       "fingerprint": [
         "camisa",
         "termica",
@@ -18527,7 +18527,8 @@
       "receipt": {
         "captionHash": "07c11986380a47d8c7358f9a7eb0ed50186905a68d0338d454ca8b43c2a82e84",
         "affiliateLink": "https://s.shopee.com.br/8KrPS1Rosi"
-      }
+      },
+      "messageId": 971
     }
   },
   "slots": {

@@ -18976,6 +18976,28 @@
         "affiliateLink": "https://s.shopee.com.br/5LDmHZmoXQ"
       },
       "messageId": 988
+    },
+    "1002135077:23091236584": {
+      "status": "pending",
+      "slot": "2026-11-28:18:30",
+      "at": "2026-11-28T21:31:52.287Z",
+      "fingerprint": [
+        "tenis",
+        "feminino",
+        "masculino",
+        "diker",
+        "esportivo",
+        "caminhada",
+        "academia"
+      ],
+      "imageIdentity": "/file/br-11134207-7qukw-lgv5e9fc3x6e20",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "166f7d99be6e93f1dad8dcdc7adcd54741ee36914698c494917a54284ac5f271",
+        "affiliateLink": "https://s.shopee.com.br/1W15JSrpkG"
+      }
     }
   },
   "slots": {
@@ -19792,7 +19814,8 @@
     "2026-11-28:17:40": "728534865:23492619475",
     "2026-11-28:18:00": "1615578976:58203212332",
     "2026-11-28:18:10": "1307017279:22597708258",
-    "2026-11-28:18:20": "1604485481:22798859002"
+    "2026-11-28:18:20": "1604485481:22798859002",
+    "2026-11-28:18:30": "1002135077:23091236584"
   },
-  "cursor": 7
+  "cursor": 10
 }

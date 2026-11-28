@@ -18817,6 +18817,32 @@
         "affiliateLink": "https://s.shopee.com.br/5AuMARPNBZ"
       },
       "messageId": 982
+    },
+    "983645094:55114813058": {
+      "status": "pending",
+      "slot": "2026-11-28:17:20",
+      "at": "2026-11-28T20:22:00.714Z",
+      "fingerprint": [
+        "tenis",
+        "corrida",
+        "solado",
+        "borracha",
+        "placa",
+        "carbono",
+        "cabedal",
+        "tecido",
+        "respiravel",
+        "unissex",
+        "tamanho"
+      ],
+      "imageIdentity": "/file/sg-11134201-8259u-mr2pfhbj4hdx39",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "1ba19a33beb2ba32728c7b8e5d97b458cf67d4369b9be7ea5fbbce2d1990d5fc",
+        "affiliateLink": "https://s.shopee.com.br/5VXGFPT7KM"
+      }
     }
   },
   "slots": {
@@ -19627,7 +19653,8 @@
     "2026-11-28:16:30": "1661455989:58267677572",
     "2026-11-28:16:40": "1478169760:22998222118",
     "2026-11-28:16:50": "1397772996:23198212585",
-    "2026-11-28:17:10": "811034337:58204705757"
+    "2026-11-28:17:10": "811034337:58204705757",
+    "2026-11-28:17:20": "983645094:55114813058"
   },
-  "cursor": 14
+  "cursor": 15
 }

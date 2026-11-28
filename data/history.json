@@ -18953,6 +18953,28 @@
         "affiliateLink": "https://s.shopee.com.br/9zzc5cUUb0"
       },
       "messageId": 987
+    },
+    "1604485481:22798859002": {
+      "status": "pending",
+      "slot": "2026-11-28:18:20",
+      "at": "2026-11-28T21:21:52.447Z",
+      "fingerprint": [
+        "blusa",
+        "feminina",
+        "alfaiataria",
+        "elegante",
+        "social",
+        "basica",
+        "manga"
+      ],
+      "imageIdentity": "/file/br-11134207-820mb-mvae0ffwmygy93",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "cc1bebec283c3f6128958b1f0d92b7bf28ca30148a0a2a8b98502ce8096805b7",
+        "affiliateLink": "https://s.shopee.com.br/5LDmHZmoXQ"
+      }
     }
   },
   "slots": {
@@ -19768,7 +19790,8 @@
     "2026-11-28:17:30": "1393395741:22499533305",
     "2026-11-28:17:40": "728534865:23492619475",
     "2026-11-28:18:00": "1615578976:58203212332",
-    "2026-11-28:18:10": "1307017279:22597708258"
+    "2026-11-28:18:10": "1307017279:22597708258",
+    "2026-11-28:18:20": "1604485481:22798859002"
   },
-  "cursor": 5
+  "cursor": 7
 }

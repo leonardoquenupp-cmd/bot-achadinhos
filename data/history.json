@@ -18720,6 +18720,29 @@
         "affiliateLink": "https://s.shopee.com.br/7pv7ftx0rj"
       },
       "messageId": 978
+    },
+    "1661455989:58267677572": {
+      "status": "pending",
+      "slot": "2026-11-28:16:30",
+      "at": "2026-11-28T19:34:01.108Z",
+      "fingerprint": [
+        "short",
+        "saida",
+        "praia",
+        "feminino",
+        "croche",
+        "rendado",
+        "preto",
+        "ajustavel"
+      ],
+      "imageIdentity": "/file/br-11134207-820l5-mstvok3nbrphf7",
+      "family": "short-saida",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "d3bf46f394e4a22e2b1a6982bc54a39e609a7882a611e7954ca90e0240931591",
+        "affiliateLink": "https://s.shopee.com.br/9Kjv2vXaQ4"
+      }
     }
   },
   "slots": {
@@ -19526,7 +19549,8 @@
     "2026-11-28:15:50": "883941882:22497608263",
     "2026-11-28:16:00": "1129772667:19397732017",
     "2026-11-28:16:10": "318542073:42982612738",
-    "2026-11-28:16:20": "1598184222:23798833830"
+    "2026-11-28:16:20": "1598184222:23798833830",
+    "2026-11-28:16:30": "1661455989:58267677572"
   },
-  "cursor": 5
+  "cursor": 7
 }

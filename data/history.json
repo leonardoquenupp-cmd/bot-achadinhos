@@ -18895,6 +18895,33 @@
         "affiliateLink": "https://s.shopee.com.br/1LhhEITomk"
       },
       "messageId": 985
+    },
+    "1615578976:58203212332": {
+      "status": "pending",
+      "slot": "2026-11-28:18:00",
+      "at": "2026-11-28T21:02:03.002Z",
+      "fingerprint": [
+        "fone",
+        "bluetooth",
+        "ows",
+        "sem",
+        "fio",
+        "open",
+        "ear",
+        "confortavel",
+        "academia",
+        "caminhada",
+        "uso",
+        "diario"
+      ],
+      "imageIdentity": "/file/sg-11134201-824io-mpi4ekalszkbc1",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "4d5f914e0f87b90f8e3f985c1c3f880bacf2d60ed38700a0b93b869683b0efee",
+        "affiliateLink": "https://s.shopee.com.br/1W173xT6ch"
+      }
     }
   },
   "slots": {
@@ -19708,7 +19735,8 @@
     "2026-11-28:17:10": "811034337:58204705757",
     "2026-11-28:17:20": "983645094:55114813058",
     "2026-11-28:17:30": "1393395741:22499533305",
-    "2026-11-28:17:40": "728534865:23492619475"
+    "2026-11-28:17:40": "728534865:23492619475",
+    "2026-11-28:18:00": "1615578976:58203212332"
   },
-  "cursor": 2
+  "cursor": 4
 }

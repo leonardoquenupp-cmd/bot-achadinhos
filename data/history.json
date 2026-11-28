@@ -18744,6 +18744,30 @@
         "affiliateLink": "https://s.shopee.com.br/9Kjv2vXaQ4"
       },
       "messageId": 979
+    },
+    "1478169760:22998222118": {
+      "status": "pending",
+      "slot": "2026-11-28:16:40",
+      "at": "2026-11-28T19:41:39.326Z",
+      "fingerprint": [
+        "camisas",
+        "dry",
+        "fit",
+        "masculino",
+        "academia",
+        "tecido",
+        "leve",
+        "musculacao",
+        "treino"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-ma8hj5abnd6hd5",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b27f730dad246559ae4f8fff14bd6b0db0f6ae02687a03ac98d051acc8c67988",
+        "affiliateLink": "https://s.shopee.com.br/3LSiDTWTMv"
+      }
     }
   },
   "slots": {
@@ -19551,7 +19575,8 @@
     "2026-11-28:16:00": "1129772667:19397732017",
     "2026-11-28:16:10": "318542073:42982612738",
     "2026-11-28:16:20": "1598184222:23798833830",
-    "2026-11-28:16:30": "1661455989:58267677572"
+    "2026-11-28:16:30": "1661455989:58267677572",
+    "2026-11-28:16:40": "1478169760:22998222118"
   },
-  "cursor": 7
+  "cursor": 10
 }

@@ -18769,6 +18769,28 @@
         "affiliateLink": "https://s.shopee.com.br/3LSiDTWTMv"
       },
       "messageId": 980
+    },
+    "1397772996:23198212585": {
+      "status": "pending",
+      "slot": "2026-11-28:16:50",
+      "at": "2026-11-28T19:51:47.572Z",
+      "fingerprint": [
+        "whey",
+        "ultra",
+        "protein",
+        "concentrado",
+        "pote",
+        "900g",
+        "ftw"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mj9vukr0feo684",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "e187faec314ea7edf822afe6d9a6c131122ec79470112134571cb46fb1b83961",
+        "affiliateLink": "https://s.shopee.com.br/7fbhVf81Dv"
+      }
     }
   },
   "slots": {
@@ -19577,7 +19599,8 @@
     "2026-11-28:16:10": "318542073:42982612738",
     "2026-11-28:16:20": "1598184222:23798833830",
     "2026-11-28:16:30": "1661455989:58267677572",
-    "2026-11-28:16:40": "1478169760:22998222118"
+    "2026-11-28:16:40": "1478169760:22998222118",
+    "2026-11-28:16:50": "1397772996:23198212585"
   },
-  "cursor": 10
+  "cursor": 12
 }

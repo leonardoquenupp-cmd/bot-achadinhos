@@ -18404,6 +18404,30 @@
         "affiliateLink": "https://s.shopee.com.br/4B1pAxACs4"
       },
       "messageId": 966
+    },
+    "1385382926:19697971669": {
+      "status": "pending",
+      "slot": "2026-11-28:14:30",
+      "at": "2026-11-28T17:31:55.525Z",
+      "fingerprint": [
+        "tenis",
+        "masculino",
+        "casual",
+        "unissex",
+        "branco",
+        "macio",
+        "confortavel",
+        "preto",
+        "cinza"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m1onm1jjd49d51",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "406a76d532be63f199cd88c69b1b13248b2f1cc36d5859f2f3e2a9bae0539e48",
+        "affiliateLink": "https://s.shopee.com.br/gRwm5t9bg"
+      }
     }
   },
   "slots": {
@@ -19198,7 +19222,8 @@
     "2026-11-28:13:50": "569114904:22895594531",
     "2026-11-28:14:00": "1671103334:58210224446",
     "2026-11-28:14:10": "1813457014:58268883361",
-    "2026-11-28:14:20": "1255197141:58251560697"
+    "2026-11-28:14:20": "1255197141:58251560697",
+    "2026-11-28:14:30": "1385382926:19697971669"
   },
-  "cursor": 15
+  "cursor": 17
 }

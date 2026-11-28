@@ -18925,9 +18925,9 @@
       "messageId": 986
     },
     "1307017279:22597708258": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:18:10",
-      "at": "2026-11-28T21:12:40.154Z",
+      "at": "2026-11-28T21:12:42.894Z",
       "fingerprint": [
         "pecas",
         "tampas",
@@ -18951,7 +18951,8 @@
       "receipt": {
         "captionHash": "237c29dffbb95535f129095d727b8a373b78117096af7272ac227227b6d1b41c",
         "affiliateLink": "https://s.shopee.com.br/9zzc5cUUb0"
-      }
+      },
+      "messageId": 987
     }
   },
   "slots": {

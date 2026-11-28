@@ -19021,6 +19021,28 @@
         "affiliateLink": "https://s.shopee.com.br/4LLFBy6HkG"
       },
       "messageId": 990
+    },
+    "829646892:26378312324": {
+      "status": "pending",
+      "slot": "2026-11-28:18:50",
+      "at": "2026-11-28T21:52:24.506Z",
+      "fingerprint": [
+        "100",
+        "tapete",
+        "higienico",
+        "caes",
+        "qualidade",
+        "60x50cm",
+        "cachorros"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mb5gljppywlr41",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "24448d59c5a23db3a3b7bb42c79716813faadeeda59b539248573b8f37b1e984",
+        "affiliateLink": "https://s.shopee.com.br/AAJ5Nq5mTx"
+      }
     }
   },
   "slots": {
@@ -19839,7 +19861,8 @@
     "2026-11-28:18:10": "1307017279:22597708258",
     "2026-11-28:18:20": "1604485481:22798859002",
     "2026-11-28:18:30": "1002135077:23091236584",
-    "2026-11-28:18:40": "1399271494:22794680983"
+    "2026-11-28:18:40": "1399271494:22794680983",
+    "2026-11-28:18:50": "829646892:26378312324"
   },
-  "cursor": 11
+  "cursor": 14
 }

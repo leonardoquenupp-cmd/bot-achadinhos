@@ -19244,6 +19244,33 @@
         "affiliateLink": "https://s.shopee.com.br/6fjA1IiJBp"
       },
       "messageId": 998
+    },
+    "305544748:23698781271": {
+      "status": "pending",
+      "slot": "2026-11-28:20:10",
+      "at": "2026-11-28T23:11:13.959Z",
+      "fingerprint": [
+        "calca",
+        "pantalona",
+        "alfaiataria",
+        "feminina",
+        "cintura",
+        "alta",
+        "cinto",
+        "ziper",
+        "lateral",
+        "flare",
+        "social",
+        "bolsos"
+      ],
+      "imageIdentity": "/file/br-11134207-820l9-mqyzghl27d3b41",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "3afc8aa95667aa3d785a78e99bf628638fcd3c186849009eca754cb787fb1043",
+        "affiliateLink": "https://s.shopee.com.br/gRwpEKFBm"
+      }
     }
   },
   "slots": {
@@ -20070,7 +20097,8 @@
     "2026-11-28:19:30": "1108921660:22192647025",
     "2026-11-28:19:40": "385394826:23198406346",
     "2026-11-28:19:50": "1573953914:23998779906",
-    "2026-11-28:20:00": "321618298:58208305945"
+    "2026-11-28:20:00": "321618298:58208305945",
+    "2026-11-28:20:10": "305544748:23698781271"
   },
-  "cursor": 8
+  "cursor": 10
 }

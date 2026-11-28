@@ -19218,6 +19218,31 @@
         "affiliateLink": "https://s.shopee.com.br/114nlmDTFh"
       },
       "messageId": 997
+    },
+    "321618298:58208305945": {
+      "status": "pending",
+      "slot": "2026-11-28:20:00",
+      "at": "2026-11-28T23:01:48.537Z",
+      "fingerprint": [
+        "tenis",
+        "masculino",
+        "feminino",
+        "casual",
+        "moderno",
+        "elegante",
+        "premium",
+        "leve",
+        "confortavel",
+        "macio"
+      ],
+      "imageIdentity": "/file/br-11134207-820la-mr6k0ux5yww7ac",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "9d5a91a89409940f38843e6273a44bee9f5093e61d9e8c3a388b19e725243a0a",
+        "affiliateLink": "https://s.shopee.com.br/6fjA1IiJBp"
+      }
     }
   },
   "slots": {
@@ -20043,7 +20068,8 @@
     "2026-11-28:19:20": "1009975506:52118993857",
     "2026-11-28:19:30": "1108921660:22192647025",
     "2026-11-28:19:40": "385394826:23198406346",
-    "2026-11-28:19:50": "1573953914:23998779906"
+    "2026-11-28:19:50": "1573953914:23998779906",
+    "2026-11-28:20:00": "321618298:58208305945"
   },
-  "cursor": 6
+  "cursor": 8
 }

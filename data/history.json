@@ -18586,9 +18586,9 @@
       "messageId": 973
     },
     "638380156:14831203028": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:15:40",
-      "at": "2026-11-28T18:41:46.591Z",
+      "at": "2026-11-28T18:41:48.703Z",
       "fingerprint": [
         "pulseira",
         "silicone",
@@ -18608,7 +18608,8 @@
       "receipt": {
         "captionHash": "8420d5668f5fc232228bd78091c4dea9b3a7213ad1a5a36d5958b8e07aba7e90",
         "affiliateLink": "https://s.shopee.com.br/9fMlbrtN4C"
-      }
+      },
+      "messageId": 974
     }
   },
   "slots": {

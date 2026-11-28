@@ -19044,6 +19044,34 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ5Nq5mTx"
       },
       "messageId": 991
+    },
+    "1114645438:44213872297": {
+      "status": "pending",
+      "slot": "2026-11-28:19:00",
+      "at": "2026-11-28T22:02:05.980Z",
+      "fingerprint": [
+        "smartwatch",
+        "gps",
+        "bettdow",
+        "aplicativo",
+        "integrado",
+        "100",
+        "modos",
+        "esportivos",
+        "resistencia",
+        "agua",
+        "atm",
+        "tela",
+        "amoled"
+      ],
+      "imageIdentity": "/file/br-11134207-820lp-msjcgt0pai9we6",
+      "family": "relogio",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "3c0276a2724aaffaefbcdc058379dd822963387a4665de37fa21e105572570e3",
+        "affiliateLink": "https://s.shopee.com.br/5qA4VSuUVG"
+      }
     }
   },
   "slots": {
@@ -19863,7 +19891,8 @@
     "2026-11-28:18:20": "1604485481:22798859002",
     "2026-11-28:18:30": "1002135077:23091236584",
     "2026-11-28:18:40": "1399271494:22794680983",
-    "2026-11-28:18:50": "829646892:26378312324"
+    "2026-11-28:18:50": "829646892:26378312324",
+    "2026-11-28:19:00": "1114645438:44213872297"
   },
-  "cursor": 14
+  "cursor": 17
 }

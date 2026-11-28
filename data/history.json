@@ -18771,9 +18771,9 @@
       "messageId": 980
     },
     "1397772996:23198212585": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:16:50",
-      "at": "2026-11-28T19:51:47.572Z",
+      "at": "2026-11-28T19:51:49.994Z",
       "fingerprint": [
         "whey",
         "ultra",
@@ -18790,7 +18790,8 @@
       "receipt": {
         "captionHash": "e187faec314ea7edf822afe6d9a6c131122ec79470112134571cb46fb1b83961",
         "affiliateLink": "https://s.shopee.com.br/7fbhVf81Dv"
-      }
+      },
+      "messageId": 981
     }
   },
   "slots": {

@@ -19023,9 +19023,9 @@
       "messageId": 990
     },
     "829646892:26378312324": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:18:50",
-      "at": "2026-11-28T21:52:24.506Z",
+      "at": "2026-11-28T21:52:26.614Z",
       "fingerprint": [
         "100",
         "tapete",
@@ -19042,7 +19042,8 @@
       "receipt": {
         "captionHash": "24448d59c5a23db3a3b7bb42c79716813faadeeda59b539248573b8f37b1e984",
         "affiliateLink": "https://s.shopee.com.br/AAJ5Nq5mTx"
-      }
+      },
+      "messageId": 991
     }
   },
   "slots": {

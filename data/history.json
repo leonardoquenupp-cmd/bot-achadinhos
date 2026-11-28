@@ -18610,6 +18610,32 @@
         "affiliateLink": "https://s.shopee.com.br/9fMlbrtN4C"
       },
       "messageId": 974
+    },
+    "883941882:22497608263": {
+      "status": "pending",
+      "slot": "2026-11-28:15:50",
+      "at": "2026-11-28T18:51:49.936Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "sem",
+        "fio",
+        "headphone",
+        "recarregavel",
+        "air",
+        "top",
+        "casual",
+        "esportivo"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lz4vw73x2owle9",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "2e8eb240fb9218379fa70fbe7f8b45c338a930c07d0dfd4d1bcfdeb4457daac0",
+        "affiliateLink": "https://s.shopee.com.br/9pgDIsgM6g"
+      }
     }
   },
   "slots": {
@@ -19412,7 +19438,8 @@
     "2026-11-28:15:10": "260474021:58256868744",
     "2026-11-28:15:20": "1520933529:58211918367",
     "2026-11-28:15:30": "303419140:40682289936",
-    "2026-11-28:15:40": "638380156:14831203028"
+    "2026-11-28:15:40": "638380156:14831203028",
+    "2026-11-28:15:50": "883941882:22497608263"
   },
-  "cursor": 13
+  "cursor": 16
 }

@@ -19046,9 +19046,9 @@
       "messageId": 991
     },
     "1114645438:44213872297": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:19:00",
-      "at": "2026-11-28T22:02:05.980Z",
+      "at": "2026-11-28T22:02:08.416Z",
       "fingerprint": [
         "smartwatch",
         "gps",
@@ -19071,7 +19071,8 @@
       "receipt": {
         "captionHash": "3c0276a2724aaffaefbcdc058379dd822963387a4665de37fa21e105572570e3",
         "affiliateLink": "https://s.shopee.com.br/5qA4VSuUVG"
-      }
+      },
+      "messageId": 992
     }
   },
   "slots": {

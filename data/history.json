@@ -18897,9 +18897,9 @@
       "messageId": 985
     },
     "1615578976:58203212332": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:18:00",
-      "at": "2026-11-28T21:02:03.002Z",
+      "at": "2026-11-28T21:02:06.031Z",
       "fingerprint": [
         "fone",
         "bluetooth",
@@ -18921,7 +18921,8 @@
       "receipt": {
         "captionHash": "4d5f914e0f87b90f8e3f985c1c3f880bacf2d60ed38700a0b93b869683b0efee",
         "affiliateLink": "https://s.shopee.com.br/1W173xT6ch"
-      }
+      },
+      "messageId": 986
     }
   },
   "slots": {

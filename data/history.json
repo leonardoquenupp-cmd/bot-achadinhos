@@ -18844,6 +18844,31 @@
         "affiliateLink": "https://s.shopee.com.br/5VXGFPT7KM"
       },
       "messageId": 983
+    },
+    "1393395741:22499533305": {
+      "status": "pending",
+      "slot": "2026-11-28:17:30",
+      "at": "2026-11-28T20:31:42.615Z",
+      "fingerprint": [
+        "carregador",
+        "veicular",
+        "universal",
+        "turbo",
+        "usb",
+        "porta",
+        "qc3",
+        "carregamento",
+        "rapido",
+        "celulares"
+      ],
+      "imageIdentity": "/file/sg-11134201-823pd-mp0j3o3g5afi9e",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "275fc0111670a506a85808337e493c2f5e913e9b6fcb7f4d96140161bd515cf2",
+        "affiliateLink": "https://s.shopee.com.br/30preY5slb"
+      }
     }
   },
   "slots": {
@@ -19655,7 +19680,8 @@
     "2026-11-28:16:40": "1478169760:22998222118",
     "2026-11-28:16:50": "1397772996:23198212585",
     "2026-11-28:17:10": "811034337:58204705757",
-    "2026-11-28:17:20": "983645094:55114813058"
+    "2026-11-28:17:20": "983645094:55114813058",
+    "2026-11-28:17:30": "1393395741:22499533305"
   },
-  "cursor": 15
+  "cursor": 0
 }

@@ -18637,6 +18637,35 @@
         "affiliateLink": "https://s.shopee.com.br/9pgDIsgM6g"
       },
       "messageId": 975
+    },
+    "1129772667:19397732017": {
+      "status": "pending",
+      "slot": "2026-11-28:16:00",
+      "at": "2026-11-28T19:01:21.253Z",
+      "fingerprint": [
+        "guarda",
+        "chuva",
+        "brisa",
+        "carro",
+        "protetor",
+        "parasol",
+        "tapa",
+        "sol",
+        "automotivo",
+        "retratil",
+        "dobravel",
+        "protecao",
+        "termico",
+        "capa"
+      ],
+      "imageIdentity": "/file/sg-11134201-8259j-mv8x2yazuubpc2",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "57516254676774b301179ed798d13fad33d77cc1f94d22a40e2a2de277ac2841",
+        "affiliateLink": "https://s.shopee.com.br/6L6JcftC0R"
+      }
     }
   },
   "slots": {
@@ -19440,7 +19469,8 @@
     "2026-11-28:15:20": "1520933529:58211918367",
     "2026-11-28:15:30": "303419140:40682289936",
     "2026-11-28:15:40": "638380156:14831203028",
-    "2026-11-28:15:50": "883941882:22497608263"
+    "2026-11-28:15:50": "883941882:22497608263",
+    "2026-11-28:16:00": "1129772667:19397732017"
   },
-  "cursor": 16
+  "cursor": 0
 }

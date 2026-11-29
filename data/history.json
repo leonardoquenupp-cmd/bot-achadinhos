@@ -19939,9 +19939,9 @@
       "messageId": 1025
     },
     "1794533612:58216648204": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:10:10",
-      "at": "2026-11-29T13:12:04.069Z",
+      "at": "2026-11-29T13:12:06.096Z",
       "fingerprint": [
         "estante",
         "rodinhas",
@@ -19959,7 +19959,8 @@
       "receipt": {
         "captionHash": "f27f055b1c8c727ea42449ab2fcf15a2cb16001f309d5e9950881ff6fc6da7d5",
         "affiliateLink": "https://s.shopee.com.br/2BGoDpQe5r"
-      }
+      },
+      "messageId": 1026
     }
   },
   "slots": {

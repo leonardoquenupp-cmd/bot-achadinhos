@@ -19961,6 +19961,31 @@
         "affiliateLink": "https://s.shopee.com.br/2BGoDpQe5r"
       },
       "messageId": 1026
+    },
+    "1259086167:22793173024": {
+      "status": "pending",
+      "slot": "2026-11-29:10:20",
+      "at": "2026-11-29T13:21:50.046Z",
+      "fingerprint": [
+        "bastao",
+        "pau",
+        "selfie",
+        "tripe",
+        "retratil",
+        "luz",
+        "led",
+        "controle",
+        "bluetooth",
+        "celular"
+      ],
+      "imageIdentity": "/file/cn-11134207-7ras8-m6ghjjtxm3u058",
+      "family": "bastao-pau",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "43e2a7f4c199dbf557031da6bc3189eacb9e3b9e68740ca904a37a2e11e20352",
+        "affiliateLink": "https://s.shopee.com.br/2BGkg5LvI7"
+      }
     }
   },
   "slots": {
@@ -20815,7 +20840,8 @@
     "2026-11-29:09:40": "1823236335:23199664952",
     "2026-11-29:09:50": "983645094:57113764077",
     "2026-11-29:10:00": "404780588:23794011229",
-    "2026-11-29:10:10": "1794533612:58216648204"
+    "2026-11-29:10:10": "1794533612:58216648204",
+    "2026-11-29:10:20": "1259086167:22793173024"
   },
-  "cursor": 16
+  "cursor": 17
 }

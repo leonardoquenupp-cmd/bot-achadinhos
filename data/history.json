@@ -21347,6 +21347,28 @@
         "affiliateLink": "https://s.shopee.com.br/LpBCaQelI"
       },
       "messageId": 1079
+    },
+    "811879342:20199206047": {
+      "status": "pending",
+      "slot": "2026-11-29:20:40",
+      "at": "2026-11-29T23:42:11.500Z",
+      "fingerprint": [
+        "air",
+        "fryer",
+        "britania",
+        "dura",
+        "mais",
+        "1500w",
+        "bfr38"
+      ],
+      "imageIdentity": "/file/sg-11134201-8258f-mudi8zi45c034a",
+      "family": "air-fryer",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "a949fefeb7e65140db992423d23e7bd8de7f5c000b404a96e918405eac67cdb1",
+        "affiliateLink": "https://s.shopee.com.br/80EcKgJoR4"
+      }
     }
   },
   "slots": {
@@ -22254,7 +22276,8 @@
     "2026-11-29:19:40": "1828605917:58267424698",
     "2026-11-29:19:50": "1006215031:45754796089",
     "2026-11-29:20:10": "1522265240:18698152309",
-    "2026-11-29:20:20": "1334945356:41573420120"
+    "2026-11-29:20:20": "1334945356:41573420120",
+    "2026-11-29:20:40": "811879342:20199206047"
   },
-  "cursor": 5
+  "cursor": 7
 }

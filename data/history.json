@@ -20826,6 +20826,31 @@
         "affiliateLink": "https://s.shopee.com.br/qlSFdxpmJ"
       },
       "messageId": 1059
+    },
+    "1027455252:58268395873": {
+      "status": "pending",
+      "slot": "2026-11-29:16:30",
+      "at": "2026-11-29T19:32:13.529Z",
+      "fingerprint": [
+        "shorts",
+        "masculino",
+        "duplo",
+        "dryfit",
+        "camada",
+        "interna",
+        "compressao",
+        "bolso",
+        "ibutido",
+        "celular"
+      ],
+      "imageIdentity": "/file/br-11134207-820m4-mt9kqxhuf0u9ef",
+      "family": "shorts-masculino",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "867828bdd8c8bb7badf02571f140f0defcbb75f1995ab8e5ee1c72e6e9cac121",
+        "affiliateLink": "https://s.shopee.com.br/8KrTCqzJl9"
+      }
     }
   },
   "slots": {
@@ -21713,7 +21738,8 @@
     "2026-11-29:15:40": "291174073:18974006220",
     "2026-11-29:15:50": "451332066:58261263365",
     "2026-11-29:16:00": "1725125758:58203680742",
-    "2026-11-29:16:10": "1203364276:22198855663"
+    "2026-11-29:16:10": "1203364276:22198855663",
+    "2026-11-29:16:30": "1027455252:58268395873"
   },
-  "cursor": 15
+  "cursor": 0
 }

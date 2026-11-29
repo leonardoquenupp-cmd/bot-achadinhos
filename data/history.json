@@ -20123,6 +20123,31 @@
         "affiliateLink": "https://s.shopee.com.br/2BGpWB3CDN"
       },
       "messageId": 1032
+    },
+    "1558363731:58202799198": {
+      "status": "pending",
+      "slot": "2026-11-29:11:30",
+      "at": "2026-11-29T14:32:09.065Z",
+      "fingerprint": [
+        "armazenamento",
+        "carregador",
+        "cabo",
+        "dados",
+        "bolsa",
+        "organizador",
+        "portatil",
+        "fone",
+        "ouvido",
+        "externo"
+      ],
+      "imageIdentity": "/file/sg-11134201-8262p-mj6btkmih0qqc5",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "1b13a22ba93a37ac15b9532192a2e951b509e61bc87e5fb4ef3212f83108f887",
+        "affiliateLink": "https://s.shopee.com.br/30pwWSL6n1"
+      }
     }
   },
   "slots": {
@@ -20983,7 +21008,8 @@
     "2026-11-29:10:40": "1909374590:58219167027",
     "2026-11-29:10:50": "1819546185:40684581273",
     "2026-11-29:11:10": "561955327:20699665137",
-    "2026-11-29:11:20": "863968451:57008381938"
+    "2026-11-29:11:20": "863968451:57008381938",
+    "2026-11-29:11:30": "1558363731:58202799198"
   },
-  "cursor": 8
+  "cursor": 11
 }

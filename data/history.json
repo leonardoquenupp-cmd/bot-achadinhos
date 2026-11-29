@@ -19440,6 +19440,35 @@
         "affiliateLink": "https://s.shopee.com.br/4LLGqxEBQN"
       },
       "messageId": 1006
+    },
+    "1068759438:58217292873": {
+      "status": "pending",
+      "slot": "2026-11-28:21:30",
+      "at": "2026-11-29T00:32:00.606Z",
+      "fingerprint": [
+        "cera",
+        "carnauba",
+        "automotiva",
+        "renovador",
+        "polimento",
+        "queimado",
+        "tira",
+        "riscos",
+        "repele",
+        "agua",
+        "120g",
+        "carro",
+        "moto",
+        "repelencia"
+      ],
+      "imageIdentity": "/file/sg-11134201-8259u-msk8ww3s3gu973",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "acd18dfce8b54f016ce571cff198da551ab40874325b5995e7a8302a1960dc02",
+        "affiliateLink": "https://s.shopee.com.br/9AQUzsiPGE"
+      }
     }
   },
   "slots": {
@@ -20274,7 +20303,8 @@
     "2026-11-28:20:50": "1121630519:21997921467",
     "2026-11-28:21:00": "1398321074:58201876118",
     "2026-11-28:21:10": "575218903:22299211492",
-    "2026-11-28:21:20": "1648852901:58269816274"
+    "2026-11-28:21:20": "1648852901:58269816274",
+    "2026-11-28:21:30": "1068759438:58217292873"
   },
-  "cursor": 12
+  "cursor": 14
 }

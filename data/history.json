@@ -19519,6 +19519,34 @@
         "affiliateLink": "https://s.shopee.com.br/3Vm8NjCkDs"
       },
       "messageId": 1009
+    },
+    "1525644073:58259537206": {
+      "status": "pending",
+      "slot": "2026-11-28:22:10",
+      "at": "2026-11-29T01:11:57.145Z",
+      "fingerprint": [
+        "tenis",
+        "masculino",
+        "casual",
+        "refletivo",
+        "estiloso",
+        "solado",
+        "leve",
+        "confortavel",
+        "moda",
+        "top",
+        "lancamento",
+        "barato",
+        "envio"
+      ],
+      "imageIdentity": "/file/br-11134207-820lt-mng5c2ist5a9d5",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "7bf137d361bbc3fb8282a5ccd01c16c5e284d62cdeba3938a5696b36b1888a20",
+        "affiliateLink": "https://s.shopee.com.br/30prYNFKtV"
+      }
     }
   },
   "slots": {
@@ -20356,7 +20384,8 @@
     "2026-11-28:21:20": "1648852901:58269816274",
     "2026-11-28:21:30": "1068759438:58217292873",
     "2026-11-28:21:40": "411261868:58215575965",
-    "2026-11-28:22:00": "993911400:22599442803"
+    "2026-11-28:22:00": "993911400:22599442803",
+    "2026-11-28:22:10": "1525644073:58259537206"
   },
-  "cursor": 0
+  "cursor": 1
 }

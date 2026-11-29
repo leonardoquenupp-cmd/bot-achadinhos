@@ -19550,9 +19550,9 @@
       "messageId": 1010
     },
     "1293271124:21198316548": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:22:20",
-      "at": "2026-11-29T01:22:03.565Z",
+      "at": "2026-11-29T01:22:05.564Z",
       "fingerprint": [
         "shorts",
         "saia",
@@ -19575,7 +19575,8 @@
       "receipt": {
         "captionHash": "1981f868612d2404332c553479fbfe2113c88bc518175d64113bd640e218598a",
         "affiliateLink": "https://s.shopee.com.br/AKcT4Hop62"
-      }
+      },
+      "messageId": 1011
     }
   },
   "slots": {

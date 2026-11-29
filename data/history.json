@@ -21001,6 +21001,29 @@
         "affiliateLink": "https://s.shopee.com.br/6q2f5V6W1M"
       },
       "messageId": 1066
+    },
+    "1662989296:58200253216": {
+      "status": "pending",
+      "slot": "2026-11-29:17:50",
+      "at": "2026-11-29T20:52:05.604Z",
+      "fingerprint": [
+        "kitc",
+        "travesseiro",
+        "pluma",
+        "ganso",
+        "confortavel",
+        "macio",
+        "antiacaro",
+        "50x70cm"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mgjve1j1ueww5a",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "289bf79a24838295164c457c469e5abc97339bbb0db5f7ab58809b98fccfebfd",
+        "affiliateLink": "https://s.shopee.com.br/2gD1luXk9q"
+      }
     }
   },
   "slots": {
@@ -21895,7 +21918,8 @@
     "2026-11-29:17:10": "1310381126:22394455386",
     "2026-11-29:17:20": "398188570:23994770919",
     "2026-11-29:17:30": "400311012:58251910129",
-    "2026-11-29:17:40": "1856353080:58265679573"
+    "2026-11-29:17:40": "1856353080:58265679573",
+    "2026-11-29:17:50": "1662989296:58200253216"
   },
-  "cursor": 9
+  "cursor": 10
 }

@@ -20977,9 +20977,9 @@
       "messageId": 1065
     },
     "1856353080:58265679573": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:17:40",
-      "at": "2026-11-29T20:42:10.875Z",
+      "at": "2026-11-29T20:42:13.559Z",
       "fingerprint": [
         "cabo",
         "lightning",
@@ -20999,7 +20999,8 @@
       "receipt": {
         "captionHash": "8153e0774ca09e43e933a3845cb309d179ffb5e885c755ea163db33a86279c88",
         "affiliateLink": "https://s.shopee.com.br/6q2f5V6W1M"
-      }
+      },
+      "messageId": 1066
     }
   },
   "slots": {

@@ -21321,9 +21321,9 @@
       "messageId": 1078
     },
     "1334945356:41573420120": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:20:20",
-      "at": "2026-11-29T23:21:46.186Z",
+      "at": "2026-11-29T23:21:49.186Z",
       "fingerprint": [
         "fogao",
         "piso",
@@ -21345,7 +21345,8 @@
       "receipt": {
         "captionHash": "aaf560f096ecc00ddf8cd3bde44c35ad764bac5563756a448f5d256b3ade6465",
         "affiliateLink": "https://s.shopee.com.br/LpBCaQelI"
-      }
+      },
+      "messageId": 1079
     }
   },
   "slots": {

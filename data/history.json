@@ -20650,9 +20650,9 @@
       "messageId": 1052
     },
     "816161995:22798478118": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:15:10",
-      "at": "2026-11-29T18:11:43.010Z",
+      "at": "2026-11-29T18:11:45.481Z",
       "fingerprint": [
         "mini",
         "lampada",
@@ -20673,7 +20673,8 @@
       "receipt": {
         "captionHash": "5884f12f20eb7e452225dcfce436f674529842836e6631d20ff298258ef3f575",
         "affiliateLink": "https://s.shopee.com.br/1W18jhQopo"
-      }
+      },
+      "messageId": 1053
     }
   },
   "slots": {

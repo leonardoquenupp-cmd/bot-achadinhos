@@ -19937,6 +19937,29 @@
         "affiliateLink": "https://s.shopee.com.br/60TTKHF03Y"
       },
       "messageId": 1025
+    },
+    "1794533612:58216648204": {
+      "status": "pending",
+      "slot": "2026-11-29:10:10",
+      "at": "2026-11-29T13:12:04.069Z",
+      "fingerprint": [
+        "estante",
+        "rodinhas",
+        "prateleira",
+        "organizadora",
+        "carrinho",
+        "multiuso",
+        "quarto",
+        "cozinha"
+      ],
+      "imageIdentity": "/file/br-11134207-820mc-ms50cvatu32d4f",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "f27f055b1c8c727ea42449ab2fcf15a2cb16001f309d5e9950881ff6fc6da7d5",
+        "affiliateLink": "https://s.shopee.com.br/2BGoDpQe5r"
+      }
     }
   },
   "slots": {
@@ -20790,7 +20813,8 @@
     "2026-11-29:09:30": "1408983950:23899688536",
     "2026-11-29:09:40": "1823236335:23199664952",
     "2026-11-29:09:50": "983645094:57113764077",
-    "2026-11-29:10:00": "404780588:23794011229"
+    "2026-11-29:10:00": "404780588:23794011229",
+    "2026-11-29:10:10": "1794533612:58216648204"
   },
-  "cursor": 14
+  "cursor": 16
 }

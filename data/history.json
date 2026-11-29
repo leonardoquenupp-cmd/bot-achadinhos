@@ -20778,6 +20778,30 @@
         "affiliateLink": "https://s.shopee.com.br/9zzgsewCKR"
       },
       "messageId": 1057
+    },
+    "1725125758:58203680742": {
+      "status": "pending",
+      "slot": "2026-11-29:16:00",
+      "at": "2026-11-29T19:01:58.367Z",
+      "fingerprint": [
+        "vestido",
+        "feminino",
+        "viscolycra",
+        "estampado",
+        "transpassado",
+        "casual",
+        "confortavel",
+        "plus",
+        "size"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mm6k90a8ei9s63",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b3792e223d85b7bff39592c9ed1c000492d052131bd5fa132ddfdb186463e6b3",
+        "affiliateLink": "https://s.shopee.com.br/AAJ6rv0hEn"
+      }
     }
   },
   "slots": {
@@ -21663,7 +21687,8 @@
     "2026-11-29:15:20": "1464111759:50417311717",
     "2026-11-29:15:30": "1774623537:58259749592",
     "2026-11-29:15:40": "291174073:18974006220",
-    "2026-11-29:15:50": "451332066:58261263365"
+    "2026-11-29:15:50": "451332066:58261263365",
+    "2026-11-29:16:00": "1725125758:58203680742"
   },
-  "cursor": 10
+  "cursor": 13
 }

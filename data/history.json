@@ -19820,9 +19820,9 @@
       "messageId": 1020
     },
     "504997224:22398860479": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:09:20",
-      "at": "2026-11-29T12:21:56.929Z",
+      "at": "2026-11-29T12:21:59.446Z",
       "fingerprint": [
         "macacao",
         "feminino",
@@ -19838,7 +19838,8 @@
       "receipt": {
         "captionHash": "04f69bc6242fe8bea4760c90fffaa2356781aea36f69838936ab371fd4c440a2",
         "affiliateLink": "https://s.shopee.com.br/4qHaW7L03F"
-      }
+      },
+      "messageId": 1021
     }
   },
   "slots": {

@@ -20233,6 +20233,36 @@
         "affiliateLink": "https://s.shopee.com.br/3qOyvbqOOf"
       },
       "messageId": 1036
+    },
+    "1515990805:58207087479": {
+      "status": "pending",
+      "slot": "2026-11-29:12:20",
+      "at": "2026-11-29T15:22:04.696Z",
+      "fingerprint": [
+        "camiseta",
+        "feminina",
+        "lisa",
+        "100",
+        "algodao",
+        "premium",
+        "conforto",
+        "streetwear",
+        "fashion",
+        "urbano",
+        "casual",
+        "moda",
+        "diario",
+        "crt",
+        "unissex"
+      ],
+      "imageIdentity": "/file/br-11134207-820lq-mlxvxbp0xssk8f",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "fe8ce5993f06c6eac509bfc9faf2c01c785fbc7917e88d3d2c3db9c305d39abe",
+        "affiliateLink": "https://s.shopee.com.br/7KyvjqStkt"
+      }
     }
   },
   "slots": {
@@ -21097,7 +21127,8 @@
     "2026-11-29:11:30": "1558363731:58202799198",
     "2026-11-29:11:50": "1446748153:23298129536",
     "2026-11-29:12:00": "1062544851:23798229513",
-    "2026-11-29:12:10": "1240425443:22794306940"
+    "2026-11-29:12:10": "1240425443:22794306940",
+    "2026-11-29:12:20": "1515990805:58207087479"
   },
-  "cursor": 0
+  "cursor": 3
 }

@@ -19818,6 +19818,27 @@
         "affiliateLink": "https://s.shopee.com.br/4LLJxHWs6C"
       },
       "messageId": 1020
+    },
+    "504997224:22398860479": {
+      "status": "pending",
+      "slot": "2026-11-29:09:20",
+      "at": "2026-11-29T12:21:56.929Z",
+      "fingerprint": [
+        "macacao",
+        "feminino",
+        "longo",
+        "regata",
+        "duna",
+        "pantalona"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mg3ofhyber5x92",
+      "family": "macacao-feminino",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "04f69bc6242fe8bea4760c90fffaa2356781aea36f69838936ab371fd4c440a2",
+        "affiliateLink": "https://s.shopee.com.br/4qHaW7L03F"
+      }
     }
   },
   "slots": {
@@ -20666,7 +20687,8 @@
     "2026-11-29:08:30": "1183719086:22998858410",
     "2026-11-29:08:40": "462522142:22293752341",
     "2026-11-29:08:50": "518283021:58268011021",
-    "2026-11-29:09:10": "1918533349:58217979473"
+    "2026-11-29:09:10": "1918533349:58217979473",
+    "2026-11-29:09:20": "504997224:22398860479"
   },
-  "cursor": 3
+  "cursor": 4
 }

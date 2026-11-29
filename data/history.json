@@ -19840,6 +19840,28 @@
         "affiliateLink": "https://s.shopee.com.br/4qHaW7L03F"
       },
       "messageId": 1021
+    },
+    "1408983950:23899688536": {
+      "status": "pending",
+      "slot": "2026-11-29:09:30",
+      "at": "2026-11-29T12:31:54.805Z",
+      "fingerprint": [
+        "wanpy",
+        "creamy",
+        "pote",
+        "tubos",
+        "petisco",
+        "gatos",
+        "560g"
+      ],
+      "imageIdentity": "/file/sg-11134201-82581-mt6q49fd6j9jbc",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "dd2bc970f7de31938386b4df043560047002354a5db3225bb818271d3171d433",
+        "affiliateLink": "https://s.shopee.com.br/2qWWBtLqV2"
+      }
     }
   },
   "slots": {
@@ -20689,7 +20711,8 @@
     "2026-11-29:08:40": "462522142:22293752341",
     "2026-11-29:08:50": "518283021:58268011021",
     "2026-11-29:09:10": "1918533349:58217979473",
-    "2026-11-29:09:20": "504997224:22398860479"
+    "2026-11-29:09:20": "504997224:22398860479",
+    "2026-11-29:09:30": "1408983950:23899688536"
   },
-  "cursor": 4
+  "cursor": 7
 }

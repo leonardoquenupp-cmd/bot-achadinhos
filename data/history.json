@@ -21147,6 +21147,33 @@
         "affiliateLink": "https://s.shopee.com.br/4fyAU7sJ36"
       },
       "messageId": 1072
+    },
+    "313176132:22793412477": {
+      "status": "pending",
+      "slot": "2026-11-29:19:10",
+      "at": "2026-11-29T22:12:17.661Z",
+      "fingerprint": [
+        "limpeza",
+        "lavagem",
+        "automotiva",
+        "pano",
+        "microfibra",
+        "flanela",
+        "30x40cm",
+        "luva",
+        "pincel",
+        "detalhamento",
+        "automotivo",
+        "carro"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mgnmaruf5v5z4a",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "54a06f3e051ebf1eb84b10aef239490da774b10a7fe3532ba5d6d8dfb1888984",
+        "affiliateLink": "https://s.shopee.com.br/1gKYxLRvF7"
+      }
     }
   },
   "slots": {
@@ -22047,7 +22074,8 @@
     "2026-11-29:18:20": "1789740063:58208488518",
     "2026-11-29:18:30": "1388709282:22893854531",
     "2026-11-29:18:40": "1169146045:22393226536",
-    "2026-11-29:18:50": "489001115:15848213372"
+    "2026-11-29:18:50": "489001115:15848213372",
+    "2026-11-29:19:10": "313176132:22793412477"
   },
-  "cursor": 4
+  "cursor": 7
 }

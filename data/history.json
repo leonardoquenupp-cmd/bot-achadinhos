@@ -20070,9 +20070,9 @@
       "messageId": 1030
     },
     "561955327:20699665137": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:11:10",
-      "at": "2026-11-29T14:11:48.768Z",
+      "at": "2026-11-29T14:11:51.254Z",
       "fingerprint": [
         "fogao",
         "eletrico",
@@ -20094,7 +20094,8 @@
       "receipt": {
         "captionHash": "075d48dffdd4d19ed120149a455a30aa7f0f582a54eb0f24618100af444f4f1f",
         "affiliateLink": "https://s.shopee.com.br/5qA7sGnrfs"
-      }
+      },
+      "messageId": 1031
     }
   },
   "slots": {

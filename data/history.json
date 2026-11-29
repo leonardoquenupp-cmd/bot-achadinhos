@@ -19681,6 +19681,37 @@
         "affiliateLink": "https://s.shopee.com.br/20xNcnvNjY"
       },
       "messageId": 1015
+    },
+    "1723929524:46604680202": {
+      "status": "pending",
+      "slot": "2026-11-29:08:20",
+      "at": "2026-11-29T11:22:12.429Z",
+      "fingerprint": [
+        "senbenbao",
+        "x55pro",
+        "fones",
+        "ouvido",
+        "mini",
+        "sono",
+        "invisivel",
+        "bluetooth",
+        "fone",
+        "alta",
+        "fidelidade",
+        "som",
+        "estereo",
+        "prova",
+        "dwaterproof",
+        "agua"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdyn-lzoj4otykf7r1c",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "eec64979ecbfee4c8f97bdf43aeb10999b745f11666db1b6bee853ba3c950979",
+        "affiliateLink": "https://s.shopee.com.br/80EcGa85i4"
+      }
     }
   },
   "slots": {
@@ -20524,7 +20555,8 @@
     "2026-11-28:22:40": "1558233660:22594276889",
     "2026-11-28:22:50": "441252200:58268255011",
     "2026-11-29:08:00": "501264351:58268310936",
-    "2026-11-29:08:10": "1363055219:40931737338"
+    "2026-11-29:08:10": "1363055219:40931737338",
+    "2026-11-29:08:20": "1723929524:46604680202"
   },
-  "cursor": 8
+  "cursor": 11
 }

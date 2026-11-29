@@ -20828,9 +20828,9 @@
       "messageId": 1059
     },
     "1027455252:58268395873": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:16:30",
-      "at": "2026-11-29T19:32:13.529Z",
+      "at": "2026-11-29T19:32:16.042Z",
       "fingerprint": [
         "shorts",
         "masculino",
@@ -20850,7 +20850,8 @@
       "receipt": {
         "captionHash": "867828bdd8c8bb7badf02571f140f0defcbb75f1995ab8e5ee1c72e6e9cac121",
         "affiliateLink": "https://s.shopee.com.br/8KrTCqzJl9"
-      }
+      },
+      "messageId": 1060
     }
   },
   "slots": {

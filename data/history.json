@@ -19842,9 +19842,9 @@
       "messageId": 1021
     },
     "1408983950:23899688536": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:09:30",
-      "at": "2026-11-29T12:31:54.805Z",
+      "at": "2026-11-29T12:31:57.341Z",
       "fingerprint": [
         "wanpy",
         "creamy",
@@ -19861,7 +19861,8 @@
       "receipt": {
         "captionHash": "dd2bc970f7de31938386b4df043560047002354a5db3225bb818271d3171d433",
         "affiliateLink": "https://s.shopee.com.br/2qWWBtLqV2"
-      }
+      },
+      "messageId": 1022
     }
   },
   "slots": {

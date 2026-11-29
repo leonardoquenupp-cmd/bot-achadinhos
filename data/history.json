@@ -20728,6 +20728,31 @@
         "affiliateLink": "https://s.shopee.com.br/1gKZCQO8ez"
       },
       "messageId": 1055
+    },
+    "291174073:18974006220": {
+      "status": "pending",
+      "slot": "2026-11-29:15:40",
+      "at": "2026-11-29T18:42:16.270Z",
+      "fingerprint": [
+        "microfone",
+        "858",
+        "karaoke",
+        "bluetooth",
+        "efeito",
+        "voz",
+        "modo",
+        "gravacao",
+        "funcao",
+        "selfie"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lu57diagbhpc4b",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "a830569f356b5425b85940fe7d991062cb74fbab71d3e02c8a3ce76ea5d4e7c7",
+        "affiliateLink": "https://s.shopee.com.br/1W18tHbenB"
+      }
     }
   },
   "slots": {
@@ -21611,7 +21636,8 @@
     "2026-11-29:14:50": "1824003005:58212426414",
     "2026-11-29:15:10": "816161995:22798478118",
     "2026-11-29:15:20": "1464111759:50417311717",
-    "2026-11-29:15:30": "1774623537:58259749592"
+    "2026-11-29:15:30": "1774623537:58259749592",
+    "2026-11-29:15:40": "291174073:18974006220"
   },
-  "cursor": 5
+  "cursor": 8
 }

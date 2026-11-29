@@ -20569,6 +20569,36 @@
         "affiliateLink": "https://s.shopee.com.br/7fbm7kNXej"
       },
       "messageId": 1049
+    },
+    "1252857157:58204813363": {
+      "status": "pending",
+      "slot": "2026-11-29:14:30",
+      "at": "2026-11-29T17:31:38.967Z",
+      "fingerprint": [
+        "vestido",
+        "longo",
+        "casual",
+        "basico",
+        "feminino",
+        "ribana",
+        "canelada",
+        "manga",
+        "muscle",
+        "moda",
+        "gringa",
+        "preto",
+        "marrom",
+        "plus",
+        "size"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mke9y8fknmyr42",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "9c805754bffcbb968710b5f8ad5a3509469716383e6d64bafb13a14e3ef03976",
+        "affiliateLink": "https://s.shopee.com.br/W8bV53JI9"
+      }
     }
   },
   "slots": {
@@ -21446,7 +21476,8 @@
     "2026-11-29:13:50": "344381236:51551740372",
     "2026-11-29:14:00": "1294737459:19899587464",
     "2026-11-29:14:10": "1127030290:18499254227",
-    "2026-11-29:14:20": "1007375842:22997292672"
+    "2026-11-29:14:20": "1007375842:22997292672",
+    "2026-11-29:14:30": "1252857157:58204813363"
   },
-  "cursor": 9
+  "cursor": 11
 }

@@ -21105,9 +21105,9 @@
       "messageId": 1070
     },
     "1169146045:22393226536": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:18:40",
-      "at": "2026-11-29T21:41:56.680Z",
+      "at": "2026-11-29T21:41:59.341Z",
       "fingerprint": [
         "bermuda",
         "esportiva",
@@ -21123,7 +21123,8 @@
       "receipt": {
         "captionHash": "60a4eeb9bc46fbaf5d876e6e8b6d501925d7bd7db648ebb0a84df6ecdae934b0",
         "affiliateLink": "https://s.shopee.com.br/2VtftSV3QE"
-      }
+      },
+      "messageId": 1071
     }
   },
   "slots": {

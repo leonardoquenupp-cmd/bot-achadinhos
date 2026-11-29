@@ -21078,6 +21078,30 @@
         "affiliateLink": "https://s.shopee.com.br/9pgGVMlnl3"
       },
       "messageId": 1069
+    },
+    "1388709282:22893854531": {
+      "status": "pending",
+      "slot": "2026-11-29:18:30",
+      "at": "2026-11-29T21:31:57.845Z",
+      "fingerprint": [
+        "smart",
+        "tela",
+        "sem",
+        "bordas",
+        "sistema",
+        "android",
+        "design",
+        "slim",
+        "hqs32nkhm"
+      ],
+      "imageIdentity": "/file/sg-11134201-7ratl-mb4317s4tber51",
+      "family": "smart-tela",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "153989c7aaa4ffe4297d890159f8e46d4dec858d5db6c2144764a6f043af6c04",
+        "affiliateLink": "https://s.shopee.com.br/6Amy9JQn9P"
+      }
     }
   },
   "slots": {
@@ -21975,7 +21999,8 @@
     "2026-11-29:17:40": "1856353080:58265679573",
     "2026-11-29:17:50": "1662989296:58200253216",
     "2026-11-29:18:00": "1621999277:58214897667",
-    "2026-11-29:18:20": "1789740063:58208488518"
+    "2026-11-29:18:20": "1789740063:58208488518",
+    "2026-11-29:18:30": "1388709282:22893854531"
   },
-  "cursor": 15
+  "cursor": 0
 }

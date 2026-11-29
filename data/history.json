@@ -20854,9 +20854,9 @@
       "messageId": 1060
     },
     "1009394736:22595908195": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:16:40",
-      "at": "2026-11-29T19:42:00.926Z",
+      "at": "2026-11-29T19:42:03.397Z",
       "fingerprint": [
         "baby",
         "doll",
@@ -20873,7 +20873,8 @@
       "receipt": {
         "captionHash": "96995cfe1cc6d20241ef90c74f52780a44c8c2450896fa4cce54b65c46e638b0",
         "affiliateLink": "https://s.shopee.com.br/7pv85gyLAp"
-      }
+      },
+      "messageId": 1061
     }
   },
   "slots": {

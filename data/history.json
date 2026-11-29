@@ -21294,6 +21294,30 @@
         "affiliateLink": "https://s.shopee.com.br/7VIMGlQvMN"
       },
       "messageId": 1077
+    },
+    "1522265240:18698152309": {
+      "status": "pending",
+      "slot": "2026-11-29:20:10",
+      "at": "2026-11-29T23:11:39.873Z",
+      "fingerprint": [
+        "colchonete",
+        "futon",
+        "70x0",
+        "60m",
+        "espreguicadeira",
+        "almofada",
+        "grande",
+        "confortavel",
+        "multiuso"
+      ],
+      "imageIdentity": "/file/br-11134207-820me-mp1hqjp04nid90",
+      "family": "colchonete-futon",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "8a17b139ad460ab90538263f7f4bd4caaa3c089204ae9c8be4c3b29edbf5b84d",
+        "affiliateLink": "https://s.shopee.com.br/5AuRg683uF"
+      }
     }
   },
   "slots": {
@@ -22199,7 +22223,8 @@
     "2026-11-29:19:20": "1534000949:58215552398",
     "2026-11-29:19:30": "518283021:58267628214",
     "2026-11-29:19:40": "1828605917:58267424698",
-    "2026-11-29:19:50": "1006215031:45754796089"
+    "2026-11-29:19:50": "1006215031:45754796089",
+    "2026-11-29:20:10": "1522265240:18698152309"
   },
-  "cursor": 17
+  "cursor": 2
 }

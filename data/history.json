@@ -19683,9 +19683,9 @@
       "messageId": 1015
     },
     "1723929524:46604680202": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:08:20",
-      "at": "2026-11-29T11:22:12.429Z",
+      "at": "2026-11-29T11:22:14.484Z",
       "fingerprint": [
         "senbenbao",
         "x55pro",
@@ -19711,7 +19711,8 @@
       "receipt": {
         "captionHash": "eec64979ecbfee4c8f97bdf43aeb10999b745f11666db1b6bee853ba3c950979",
         "affiliateLink": "https://s.shopee.com.br/80EcGa85i4"
-      }
+      },
+      "messageId": 1016
     }
   },
   "slots": {

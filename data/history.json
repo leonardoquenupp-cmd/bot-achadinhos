@@ -20875,6 +20875,30 @@
         "affiliateLink": "https://s.shopee.com.br/7pv85gyLAp"
       },
       "messageId": 1061
+    },
+    "1502260568:58265845078": {
+      "status": "pending",
+      "slot": "2026-11-29:17:00",
+      "at": "2026-11-29T20:01:40.013Z",
+      "fingerprint": [
+        "luteina",
+        "zeaxantina",
+        "astaxantina",
+        "original",
+        "vitaminas",
+        "olhos",
+        "capsulas",
+        "pote",
+        "dias"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mrnktcu0nklh46",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "aa78b447e03ac0123a7a4376d3949f47da6dc9b859e56f8c07c18ba46abd5b1c",
+        "affiliateLink": "https://s.shopee.com.br/BVl0FoZxV"
+      }
     }
   },
   "slots": {
@@ -21764,7 +21788,8 @@
     "2026-11-29:16:00": "1725125758:58203680742",
     "2026-11-29:16:10": "1203364276:22198855663",
     "2026-11-29:16:30": "1027455252:58268395873",
-    "2026-11-29:16:40": "1009394736:22595908195"
+    "2026-11-29:16:40": "1009394736:22595908195",
+    "2026-11-29:17:00": "1502260568:58265845078"
   },
-  "cursor": 1
+  "cursor": 2
 }

@@ -20675,6 +20675,29 @@
         "affiliateLink": "https://s.shopee.com.br/1W18jhQopo"
       },
       "messageId": 1053
+    },
+    "1464111759:50417311717": {
+      "status": "pending",
+      "slot": "2026-11-29:15:20",
+      "at": "2026-11-29T18:22:24.531Z",
+      "fingerprint": [
+        "tenis",
+        "masculino",
+        "mizon",
+        "air",
+        "rmax",
+        "moderno",
+        "tecnologia",
+        "amortecimento"
+      ],
+      "imageIdentity": "/file/br-11134207-820l7-mst4iw2dicck84",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "ee6e1d6d318cee752e2fdaf2a018ed59c14a7d01abd9720805b6a8970502ea34",
+        "affiliateLink": "https://s.shopee.com.br/4qHaxYTWSE"
+      }
     }
   },
   "slots": {
@@ -21556,7 +21579,8 @@
     "2026-11-29:14:30": "1252857157:58204813363",
     "2026-11-29:14:40": "375110670:19698263918",
     "2026-11-29:14:50": "1824003005:58212426414",
-    "2026-11-29:15:10": "816161995:22798478118"
+    "2026-11-29:15:10": "816161995:22798478118",
+    "2026-11-29:15:20": "1464111759:50417311717"
   },
-  "cursor": 2
+  "cursor": 3
 }

@@ -19916,6 +19916,26 @@
         "affiliateLink": "https://s.shopee.com.br/BVl0yAKkP"
       },
       "messageId": 1024
+    },
+    "404780588:23794011229": {
+      "status": "pending",
+      "slot": "2026-11-29:10:00",
+      "at": "2026-11-29T13:02:44.188Z",
+      "fingerprint": [
+        "cheirinho",
+        "carro",
+        "aromatizador",
+        "pinheiro",
+        "sortidos"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mbg4mv670hcy14",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "50331a01ea3c11b361d1a983d7287526f906b386f9bffd0a6371c372305ab8c5",
+        "affiliateLink": "https://s.shopee.com.br/60TTKHF03Y"
+      }
     }
   },
   "slots": {
@@ -20768,7 +20788,8 @@
     "2026-11-29:09:20": "504997224:22398860479",
     "2026-11-29:09:30": "1408983950:23899688536",
     "2026-11-29:09:40": "1823236335:23199664952",
-    "2026-11-29:09:50": "983645094:57113764077"
+    "2026-11-29:09:50": "983645094:57113764077",
+    "2026-11-29:10:00": "404780588:23794011229"
   },
-  "cursor": 11
+  "cursor": 14
 }

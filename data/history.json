@@ -19470,6 +19470,32 @@
         "affiliateLink": "https://s.shopee.com.br/9AQUzsiPGE"
       },
       "messageId": 1007
+    },
+    "411261868:58215575965": {
+      "status": "pending",
+      "slot": "2026-11-28:21:40",
+      "at": "2026-11-29T00:41:18.214Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "gamer",
+        "soundbar",
+        "rms",
+        "usb",
+        "estereo",
+        "rgb",
+        "controle",
+        "volume",
+        "cabo"
+      ],
+      "imageIdentity": "/file/br-11134207-820lz-mrhfavs5g5c53e",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "8f67e3bcba211009211c25ea01017de441601cca606647e5b5798d0600ad1ec7",
+        "affiliateLink": "https://s.shopee.com.br/9zzdaJEs4g"
+      }
     }
   },
   "slots": {
@@ -20305,7 +20331,8 @@
     "2026-11-28:21:00": "1398321074:58201876118",
     "2026-11-28:21:10": "575218903:22299211492",
     "2026-11-28:21:20": "1648852901:58269816274",
-    "2026-11-28:21:30": "1068759438:58217292873"
+    "2026-11-28:21:30": "1068759438:58217292873",
+    "2026-11-28:21:40": "411261868:58215575965"
   },
-  "cursor": 14
+  "cursor": 16
 }

@@ -21149,9 +21149,9 @@
       "messageId": 1072
     },
     "313176132:22793412477": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:19:10",
-      "at": "2026-11-29T22:12:17.661Z",
+      "at": "2026-11-29T22:12:20.551Z",
       "fingerprint": [
         "limpeza",
         "lavagem",
@@ -21173,7 +21173,8 @@
       "receipt": {
         "captionHash": "54a06f3e051ebf1eb84b10aef239490da774b10a7fe3532ba5d6d8dfb1888984",
         "affiliateLink": "https://s.shopee.com.br/1gKYxLRvF7"
-      }
+      },
+      "messageId": 1073
     }
   },
   "slots": {

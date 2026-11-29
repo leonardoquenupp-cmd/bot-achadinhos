@@ -19548,6 +19548,34 @@
         "affiliateLink": "https://s.shopee.com.br/30prYNFKtV"
       },
       "messageId": 1010
+    },
+    "1293271124:21198316548": {
+      "status": "pending",
+      "slot": "2026-11-28:22:20",
+      "at": "2026-11-29T01:22:03.565Z",
+      "fingerprint": [
+        "shorts",
+        "saia",
+        "jeans",
+        "cintura",
+        "alta",
+        "modelador",
+        "100",
+        "algodao",
+        "jorts",
+        "feminino",
+        "tendencia",
+        "moda",
+        "gringa"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfahmhaufpc6e2",
+      "family": "shorts-saia",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "1981f868612d2404332c553479fbfe2113c88bc518175d64113bd640e218598a",
+        "affiliateLink": "https://s.shopee.com.br/AKcT4Hop62"
+      }
     }
   },
   "slots": {
@@ -20386,7 +20414,8 @@
     "2026-11-28:21:30": "1068759438:58217292873",
     "2026-11-28:21:40": "411261868:58215575965",
     "2026-11-28:22:00": "993911400:22599442803",
-    "2026-11-28:22:10": "1525644073:58259537206"
+    "2026-11-28:22:10": "1525644073:58259537206",
+    "2026-11-28:22:20": "1293271124:21198316548"
   },
-  "cursor": 1
+  "cursor": 2
 }

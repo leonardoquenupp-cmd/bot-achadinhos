@@ -20317,6 +20317,25 @@
         "affiliateLink": "https://s.shopee.com.br/1CKjtK8Dj"
       },
       "messageId": 1039
+    },
+    "1293439067:55066412374": {
+      "status": "pending",
+      "slot": "2026-11-29:12:50",
+      "at": "2026-11-29T15:51:42.346Z",
+      "fingerprint": [
+        "shorts",
+        "academia",
+        "bolso",
+        "suplex"
+      ],
+      "imageIdentity": "/file/br-11134207-820lp-ms5nlwua1qth98",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "cd78f0a7303cf30a9d8077eee972c6ea35afa86007e92fb54699df8ecc1730c0",
+        "affiliateLink": "https://s.shopee.com.br/8VAt3of5MQ"
+      }
     }
   },
   "slots": {
@@ -21184,7 +21203,8 @@
     "2026-11-29:12:10": "1240425443:22794306940",
     "2026-11-29:12:20": "1515990805:58207087479",
     "2026-11-29:12:30": "379007262:23994838925",
-    "2026-11-29:12:40": "1339888238:22398814488"
+    "2026-11-29:12:40": "1339888238:22398814488",
+    "2026-11-29:12:50": "1293439067:55066412374"
   },
-  "cursor": 6
+  "cursor": 9
 }

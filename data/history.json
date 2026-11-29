@@ -19420,9 +19420,9 @@
       "messageId": 1005
     },
     "1648852901:58269816274": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:21:20",
-      "at": "2026-11-29T00:22:34.666Z",
+      "at": "2026-11-29T00:22:37.386Z",
       "fingerprint": [
         "toalha",
         "mesa",
@@ -19438,7 +19438,8 @@
       "receipt": {
         "captionHash": "7d054767be604504ed3c3edf0001db1efcaa86465a5d05b4e25ddabab934f05f",
         "affiliateLink": "https://s.shopee.com.br/4LLGqxEBQN"
-      }
+      },
+      "messageId": 1006
     }
   },
   "slots": {

@@ -20756,9 +20756,9 @@
       "messageId": 1056
     },
     "451332066:58261263365": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:15:50",
-      "at": "2026-11-29T18:52:26.680Z",
+      "at": "2026-11-29T18:52:29.674Z",
       "fingerprint": [
         "capa",
         "silicone",
@@ -20776,7 +20776,8 @@
       "receipt": {
         "captionHash": "f7f87cb4619100cc14e802c450dd908bcdd460dc0699c3f7e283a68b6e527e6f",
         "affiliateLink": "https://s.shopee.com.br/9zzgsewCKR"
-      }
+      },
+      "messageId": 1057
     }
   },
   "slots": {

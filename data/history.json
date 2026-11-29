@@ -20600,6 +20600,30 @@
         "affiliateLink": "https://s.shopee.com.br/W8bV53JI9"
       },
       "messageId": 1050
+    },
+    "375110670:19698263918": {
+      "status": "pending",
+      "slot": "2026-11-29:14:40",
+      "at": "2026-11-29T17:41:55.283Z",
+      "fingerprint": [
+        "conjunto",
+        "short",
+        "fitness",
+        "cintura",
+        "alta",
+        "suplex",
+        "premium",
+        "zero",
+        "transparencia"
+      ],
+      "imageIdentity": "/file/br-11134207-820lj-mncy6a55g7pgba",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "f96fc24dca4c2c13822aa0f65ec96ef540429829035d8606e83c7c76ea023533",
+        "affiliateLink": "https://s.shopee.com.br/9V3QFebHKS"
+      }
     }
   },
   "slots": {
@@ -21478,7 +21502,8 @@
     "2026-11-29:14:00": "1294737459:19899587464",
     "2026-11-29:14:10": "1127030290:18499254227",
     "2026-11-29:14:20": "1007375842:22997292672",
-    "2026-11-29:14:30": "1252857157:58204813363"
+    "2026-11-29:14:30": "1252857157:58204813363",
+    "2026-11-29:14:40": "375110670:19698263918"
   },
-  "cursor": 11
+  "cursor": 14
 }

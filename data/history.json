@@ -20517,6 +20517,32 @@
         "affiliateLink": "https://s.shopee.com.br/114sJ1izvJ"
       },
       "messageId": 1047
+    },
+    "1127030290:18499254227": {
+      "status": "pending",
+      "slot": "2026-11-29:14:10",
+      "at": "2026-11-29T17:11:51.334Z",
+      "fingerprint": [
+        "tws",
+        "sem",
+        "fio",
+        "bluetooth",
+        "air",
+        "pro",
+        "fone",
+        "ouvido",
+        "esportivo",
+        "microfone",
+        "ming"
+      ],
+      "imageIdentity": "/file/sg-11134201-822xm-mo9xwm3n5zwscd",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fa66d0ffa3cb27e8d6e64faaa7c20bc737e3305775930a254bc951916f5c99a8",
+        "affiliateLink": "https://s.shopee.com.br/7fblry9MNT"
+      }
     }
   },
   "slots": {
@@ -21392,7 +21418,8 @@
     "2026-11-29:13:30": "734901834:58268781432",
     "2026-11-29:13:40": "1459307687:18199657078",
     "2026-11-29:13:50": "344381236:51551740372",
-    "2026-11-29:14:00": "1294737459:19899587464"
+    "2026-11-29:14:00": "1294737459:19899587464",
+    "2026-11-29:14:10": "1127030290:18499254227"
   },
-  "cursor": 5
+  "cursor": 7
 }

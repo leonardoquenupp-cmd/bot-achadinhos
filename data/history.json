@@ -19418,6 +19418,27 @@
         "affiliateLink": "https://s.shopee.com.br/7VIHTgvcsZ"
       },
       "messageId": 1005
+    },
+    "1648852901:58269816274": {
+      "status": "pending",
+      "slot": "2026-11-28:21:20",
+      "at": "2026-11-29T00:22:34.666Z",
+      "fingerprint": [
+        "toalha",
+        "mesa",
+        "oxford",
+        "festiva",
+        "natalina",
+        "lugares"
+      ],
+      "imageIdentity": "/file/br-11134207-820ll-muxljanbxp1f39",
+      "family": "luzes-natal",
+      "department": "decoracao",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7d054767be604504ed3c3edf0001db1efcaa86465a5d05b4e25ddabab934f05f",
+        "affiliateLink": "https://s.shopee.com.br/4LLGqxEBQN"
+      }
     }
   },
   "slots": {
@@ -20251,7 +20272,8 @@
     "2026-11-28:20:40": "823664460:22698073313",
     "2026-11-28:20:50": "1121630519:21997921467",
     "2026-11-28:21:00": "1398321074:58201876118",
-    "2026-11-28:21:10": "575218903:22299211492"
+    "2026-11-28:21:10": "575218903:22299211492",
+    "2026-11-28:21:20": "1648852901:58269816274"
   },
-  "cursor": 10
+  "cursor": 12
 }

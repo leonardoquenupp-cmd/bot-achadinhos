@@ -20041,9 +20041,9 @@
       "messageId": 1029
     },
     "1819546185:40684581273": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:10:50",
-      "at": "2026-11-29T13:51:35.277Z",
+      "at": "2026-11-29T13:51:38.135Z",
       "fingerprint": [
         "vestido",
         "camisetao",
@@ -20066,7 +20066,8 @@
       "receipt": {
         "captionHash": "7ccb13d46caa26afaccafe8f25f82f3b4e6bad4684e8b15eaae63e27c98a5547",
         "affiliateLink": "https://s.shopee.com.br/7VILh1Aqe1"
-      }
+      },
+      "messageId": 1030
     }
   },
   "slots": {

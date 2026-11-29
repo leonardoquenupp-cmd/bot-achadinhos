@@ -20014,6 +20014,30 @@
         "affiliateLink": "https://s.shopee.com.br/5fqeRP96iE"
       },
       "messageId": 1028
+    },
+    "1909374590:58219167027": {
+      "status": "pending",
+      "slot": "2026-11-29:10:40",
+      "at": "2026-11-29T13:41:59.693Z",
+      "fingerprint": [
+        "suporte",
+        "tag",
+        "sem",
+        "parar",
+        "pedagio",
+        "veicular",
+        "acrilico",
+        "ventosas",
+        "transparente"
+      ],
+      "imageIdentity": "/file/sg-11134201-82587-mto4z0u8gutk24",
+      "family": "suporte-tag",
+      "department": "outros",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "581b6c4985d467119d47858c98e318390d3e4f5d6db6b4a6d3329b0c287bcd79",
+        "affiliateLink": "https://s.shopee.com.br/114nN52krN"
+      }
     }
   },
   "slots": {
@@ -20870,7 +20894,8 @@
     "2026-11-29:10:00": "404780588:23794011229",
     "2026-11-29:10:10": "1794533612:58216648204",
     "2026-11-29:10:20": "1259086167:22793173024",
-    "2026-11-29:10:30": "1795268131:58258562285"
+    "2026-11-29:10:30": "1795268131:58258562285",
+    "2026-11-29:10:40": "1909374590:58219167027"
   },
-  "cursor": 0
+  "cursor": 1
 }

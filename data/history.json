@@ -21125,6 +21125,27 @@
         "affiliateLink": "https://s.shopee.com.br/2VtftSV3QE"
       },
       "messageId": 1071
+    },
+    "489001115:15848213372": {
+      "status": "pending",
+      "slot": "2026-11-29:18:50",
+      "at": "2026-11-29T21:51:52.170Z",
+      "fingerprint": [
+        "ventilador",
+        "mesa",
+        "pas",
+        "velocidades",
+        "vsp",
+        "mondial"
+      ],
+      "imageIdentity": "/file/sg-11134201-825a1-mtxw00fm6fwl7c",
+      "family": "ventilador-mesa",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "ce53688413925ba09da3a3c8a91bc7f25f1690546c4179e5483a9bb45a765c8f",
+        "affiliateLink": "https://s.shopee.com.br/4fyAU7sJ36"
+      }
     }
   },
   "slots": {
@@ -22024,7 +22045,8 @@
     "2026-11-29:18:00": "1621999277:58214897667",
     "2026-11-29:18:20": "1789740063:58208488518",
     "2026-11-29:18:30": "1388709282:22893854531",
-    "2026-11-29:18:40": "1169146045:22393226536"
+    "2026-11-29:18:40": "1169146045:22393226536",
+    "2026-11-29:18:50": "489001115:15848213372"
   },
-  "cursor": 2
+  "cursor": 4
 }

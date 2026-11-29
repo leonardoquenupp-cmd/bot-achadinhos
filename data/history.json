@@ -20179,6 +20179,30 @@
         "affiliateLink": "https://s.shopee.com.br/8pnjUVRIx9"
       },
       "messageId": 1034
+    },
+    "1062544851:23798229513": {
+      "status": "pending",
+      "slot": "2026-11-29:12:00",
+      "at": "2026-11-29T15:01:55.502Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "boombox",
+        "aiwa",
+        "bluetooth",
+        "vias",
+        "ip66",
+        "aws",
+        "bbs"
+      ],
+      "imageIdentity": "/file/sg-11134201-821f6-mgmgc84dqebxe9",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "e3417345aecc5c4dc38806f55fb0ae979096460b06f80c8988fb1a7fb41cd77d",
+        "affiliateLink": "https://s.shopee.com.br/40iTWZgAvu"
+      }
     }
   },
   "slots": {
@@ -21041,7 +21065,8 @@
     "2026-11-29:11:10": "561955327:20699665137",
     "2026-11-29:11:20": "863968451:57008381938",
     "2026-11-29:11:30": "1558363731:58202799198",
-    "2026-11-29:11:50": "1446748153:23298129536"
+    "2026-11-29:11:50": "1446748153:23298129536",
+    "2026-11-29:12:00": "1062544851:23798229513"
   },
-  "cursor": 14
+  "cursor": 17
 }

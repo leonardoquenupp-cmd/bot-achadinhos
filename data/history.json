@@ -19715,9 +19715,9 @@
       "messageId": 1016
     },
     "1183719086:22998858410": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:08:30",
-      "at": "2026-11-29T11:31:57.683Z",
+      "at": "2026-11-29T11:32:00.152Z",
       "fingerprint": [
         "suporte",
         "carro",
@@ -19739,7 +19739,8 @@
       "receipt": {
         "captionHash": "595ee8e5e7fc05c3946d1b3dd95f508a2e79d1dbec81c614986b2d5b7730abb0",
         "affiliateLink": "https://s.shopee.com.br/5fqcvfGGjS"
-      }
+      },
+      "messageId": 1017
     }
   },
   "slots": {

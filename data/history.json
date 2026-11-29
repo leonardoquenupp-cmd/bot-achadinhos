@@ -20360,9 +20360,9 @@
       "messageId": 1041
     },
     "348566408:58210979880": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:13:10",
-      "at": "2026-11-29T16:12:14.872Z",
+      "at": "2026-11-29T16:12:17.074Z",
       "fingerprint": [
         "conjunto",
         "fitness",
@@ -20385,7 +20385,8 @@
       "receipt": {
         "captionHash": "c611600a0667f858a33de30311785a24788a66e8f981d0ce04800f3771379a2a",
         "affiliateLink": "https://s.shopee.com.br/80EXxNqJeR"
-      }
+      },
+      "messageId": 1042
     }
   },
   "slots": {

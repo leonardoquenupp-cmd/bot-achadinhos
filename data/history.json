@@ -21234,6 +21234,36 @@
         "affiliateLink": "https://s.shopee.com.br/2VtgEhrUOj"
       },
       "messageId": 1075
+    },
+    "1828605917:58267424698": {
+      "status": "pending",
+      "slot": "2026-11-29:19:40",
+      "at": "2026-11-29T22:41:53.375Z",
+      "fingerprint": [
+        "conjunto",
+        "feminino",
+        "elegante",
+        "canelado",
+        "anarruga",
+        "blusa",
+        "manga",
+        "curta",
+        "short",
+        "moda",
+        "verao",
+        "casual",
+        "confortavel",
+        "pecas",
+        "estilosa"
+      ],
+      "imageIdentity": "/file/br-11134207-820ll-mt9q2cxdzqww16",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "345404f62ca3e18bdbbae777854ab834da580c83f629fd9b4d9ab59256682da9",
+        "affiliateLink": "https://s.shopee.com.br/8fUJKINp31"
+      }
     }
   },
   "slots": {
@@ -22137,7 +22167,8 @@
     "2026-11-29:18:50": "489001115:15848213372",
     "2026-11-29:19:10": "313176132:22793412477",
     "2026-11-29:19:20": "1534000949:58215552398",
-    "2026-11-29:19:30": "518283021:58267628214"
+    "2026-11-29:19:30": "518283021:58267628214",
+    "2026-11-29:19:40": "1828605917:58267424698"
   },
-  "cursor": 13
+  "cursor": 16
 }

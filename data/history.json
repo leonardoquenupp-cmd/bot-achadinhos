@@ -20490,6 +20490,32 @@
         "affiliateLink": "https://s.shopee.com.br/5qA83FLA0h"
       },
       "messageId": 1046
+    },
+    "1294737459:19899587464": {
+      "status": "pending",
+      "slot": "2026-11-29:14:00",
+      "at": "2026-11-29T17:02:11.358Z",
+      "fingerprint": [
+        "suporte",
+        "magnetico",
+        "poderoso",
+        "ima",
+        "neodimio",
+        "celular",
+        "universal",
+        "potente",
+        "automotivo",
+        "carro",
+        "anjin"
+      ],
+      "imageIdentity": "/file/sg-11134201-7ra0y-m4ngznu2sly300",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "5b063c0928df51da2ff02c23215ffa40fca508851b6b480810d068bd1089555e",
+        "affiliateLink": "https://s.shopee.com.br/114sJ1izvJ"
+      }
     }
   },
   "slots": {
@@ -21364,7 +21390,8 @@
     "2026-11-29:13:20": "1537868696:55765892810",
     "2026-11-29:13:30": "734901834:58268781432",
     "2026-11-29:13:40": "1459307687:18199657078",
-    "2026-11-29:13:50": "344381236:51551740372"
+    "2026-11-29:13:50": "344381236:51551740372",
+    "2026-11-29:14:00": "1294737459:19899587464"
   },
-  "cursor": 3
+  "cursor": 5
 }

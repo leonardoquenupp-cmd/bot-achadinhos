@@ -19963,9 +19963,9 @@
       "messageId": 1026
     },
     "1259086167:22793173024": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:10:20",
-      "at": "2026-11-29T13:21:50.046Z",
+      "at": "2026-11-29T13:21:52.935Z",
       "fingerprint": [
         "bastao",
         "pau",
@@ -19985,7 +19985,8 @@
       "receipt": {
         "captionHash": "43e2a7f4c199dbf557031da6bc3189eacb9e3b9e68740ca904a37a2e11e20352",
         "affiliateLink": "https://s.shopee.com.br/2BGkg5LvI7"
-      }
+      },
+      "messageId": 1027
     }
   },
   "slots": {

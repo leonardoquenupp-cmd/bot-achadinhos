@@ -20151,9 +20151,9 @@
       "messageId": 1033
     },
     "1446748153:23298129536": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:11:50",
-      "at": "2026-11-29T14:51:39.897Z",
+      "at": "2026-11-29T14:51:42.391Z",
       "fingerprint": [
         "par",
         "lampada",
@@ -20177,7 +20177,8 @@
       "receipt": {
         "captionHash": "a87b71bd96014fa8f4b2b6e0d3d9563f9b3fd3069840e0046f1163feb84c2316",
         "affiliateLink": "https://s.shopee.com.br/8pnjUVRIx9"
-      }
+      },
+      "messageId": 1034
     }
   },
   "slots": {

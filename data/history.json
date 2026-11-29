@@ -20546,9 +20546,9 @@
       "messageId": 1048
     },
     "1007375842:22997292672": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:14:20",
-      "at": "2026-11-29T17:21:51.803Z",
+      "at": "2026-11-29T17:21:54.711Z",
       "fingerprint": [
         "protetor",
         "sapato",
@@ -20567,7 +20567,8 @@
       "receipt": {
         "captionHash": "6fbe69eff9bfa656ceda9704fb14294d14d2b732722a338759d4dca2d6722b36",
         "affiliateLink": "https://s.shopee.com.br/7fbm7kNXej"
-      }
+      },
+      "messageId": 1049
     }
   },
   "slots": {

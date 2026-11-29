@@ -19442,9 +19442,9 @@
       "messageId": 1006
     },
     "1068759438:58217292873": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:21:30",
-      "at": "2026-11-29T00:32:00.606Z",
+      "at": "2026-11-29T00:32:03.661Z",
       "fingerprint": [
         "cera",
         "carnauba",
@@ -19468,7 +19468,8 @@
       "receipt": {
         "captionHash": "acd18dfce8b54f016ce571cff198da551ab40874325b5995e7a8302a1960dc02",
         "affiliateLink": "https://s.shopee.com.br/9AQUzsiPGE"
-      }
+      },
+      "messageId": 1007
     }
   },
   "slots": {

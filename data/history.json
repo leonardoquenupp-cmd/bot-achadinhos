@@ -20852,6 +20852,28 @@
         "affiliateLink": "https://s.shopee.com.br/8KrTCqzJl9"
       },
       "messageId": 1060
+    },
+    "1009394736:22595908195": {
+      "status": "pending",
+      "slot": "2026-11-29:16:40",
+      "at": "2026-11-29T19:42:00.926Z",
+      "fingerprint": [
+        "baby",
+        "doll",
+        "short",
+        "regata",
+        "adulto",
+        "snoop",
+        "rosa"
+      ],
+      "imageIdentity": "/file/sg-11134201-7qvcy-lhnklv4pvnawd5",
+      "family": "baby-doll",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "96995cfe1cc6d20241ef90c74f52780a44c8c2450896fa4cce54b65c46e638b0",
+        "affiliateLink": "https://s.shopee.com.br/7pv85gyLAp"
+      }
     }
   },
   "slots": {
@@ -21740,7 +21762,8 @@
     "2026-11-29:15:50": "451332066:58261263365",
     "2026-11-29:16:00": "1725125758:58203680742",
     "2026-11-29:16:10": "1203364276:22198855663",
-    "2026-11-29:16:30": "1027455252:58268395873"
+    "2026-11-29:16:30": "1027455252:58268395873",
+    "2026-11-29:16:40": "1009394736:22595908195"
   },
-  "cursor": 0
+  "cursor": 1
 }

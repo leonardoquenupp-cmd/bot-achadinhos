@@ -19631,6 +19631,32 @@
         "affiliateLink": "https://s.shopee.com.br/30prXLnzH3"
       },
       "messageId": 1013
+    },
+    "501264351:58268310936": {
+      "status": "pending",
+      "slot": "2026-11-29:08:00",
+      "at": "2026-11-29T11:01:54.749Z",
+      "fingerprint": [
+        "bermudas",
+        "dry",
+        "fit",
+        "alto",
+        "padrao",
+        "premium",
+        "casual",
+        "academia",
+        "treinamento",
+        "externos",
+        "internos"
+      ],
+      "imageIdentity": "/file/br-11134207-820m9-mt8b1up8yvib9e",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "c0041445dbca471eab0f8f2999af21965d48459bcc8940add787a39a2bab3fc5",
+        "affiliateLink": "https://s.shopee.com.br/40iOjBkBF9"
+      }
     }
   },
   "slots": {
@@ -20472,7 +20498,8 @@
     "2026-11-28:22:10": "1525644073:58259537206",
     "2026-11-28:22:20": "1293271124:21198316548",
     "2026-11-28:22:40": "1558233660:22594276889",
-    "2026-11-28:22:50": "441252200:58268255011"
+    "2026-11-28:22:50": "441252200:58268255011",
+    "2026-11-29:08:00": "501264351:58268310936"
   },
-  "cursor": 6
+  "cursor": 7
 }

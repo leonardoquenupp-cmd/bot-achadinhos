@@ -20544,6 +20544,30 @@
         "affiliateLink": "https://s.shopee.com.br/7fblry9MNT"
       },
       "messageId": 1048
+    },
+    "1007375842:22997292672": {
+      "status": "pending",
+      "slot": "2026-11-29:14:20",
+      "at": "2026-11-29T17:21:51.803Z",
+      "fingerprint": [
+        "protetor",
+        "sapato",
+        "calcado",
+        "silicone",
+        "impermeavel",
+        "chuva",
+        "tenis",
+        "antiderrapante",
+        "reutilizavel"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztx-mkm3m4hen9xf29",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "6fbe69eff9bfa656ceda9704fb14294d14d2b732722a338759d4dca2d6722b36",
+        "affiliateLink": "https://s.shopee.com.br/7fbm7kNXej"
+      }
     }
   },
   "slots": {
@@ -21420,7 +21444,8 @@
     "2026-11-29:13:40": "1459307687:18199657078",
     "2026-11-29:13:50": "344381236:51551740372",
     "2026-11-29:14:00": "1294737459:19899587464",
-    "2026-11-29:14:10": "1127030290:18499254227"
+    "2026-11-29:14:10": "1127030290:18499254227",
+    "2026-11-29:14:20": "1007375842:22997292672"
   },
-  "cursor": 7
+  "cursor": 9
 }

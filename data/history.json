@@ -20949,6 +20949,31 @@
         "affiliateLink": "https://s.shopee.com.br/9pgDGofGOA"
       },
       "messageId": 1064
+    },
+    "400311012:58251910129": {
+      "status": "pending",
+      "slot": "2026-11-29:17:30",
+      "at": "2026-11-29T20:32:02.349Z",
+      "fingerprint": [
+        "microfone",
+        "sem",
+        "fio",
+        "profissional",
+        "uhf",
+        "conjunto",
+        "microfones",
+        "receptor",
+        "recarregavel",
+        "marisa"
+      ],
+      "imageIdentity": "/file/sg-11134201-825a1-mtv6gkywb0n8e6",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "3cbf86bc7cc068b7f8142738d9be7d5e04c497efc8de614d7425d7be9f857601",
+        "affiliateLink": "https://s.shopee.com.br/2BGpJsBspK"
+      }
     }
   },
   "slots": {
@@ -21841,7 +21866,8 @@
     "2026-11-29:16:40": "1009394736:22595908195",
     "2026-11-29:17:00": "1502260568:58265845078",
     "2026-11-29:17:10": "1310381126:22394455386",
-    "2026-11-29:17:20": "398188570:23994770919"
+    "2026-11-29:17:20": "398188570:23994770919",
+    "2026-11-29:17:30": "400311012:58251910129"
   },
-  "cursor": 5
+  "cursor": 8
 }

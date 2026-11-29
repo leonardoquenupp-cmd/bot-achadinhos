@@ -20877,9 +20877,9 @@
       "messageId": 1061
     },
     "1502260568:58265845078": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:17:00",
-      "at": "2026-11-29T20:01:40.013Z",
+      "at": "2026-11-29T20:01:42.602Z",
       "fingerprint": [
         "luteina",
         "zeaxantina",
@@ -20898,7 +20898,8 @@
       "receipt": {
         "captionHash": "aa78b447e03ac0123a7a4376d3949f47da6dc9b859e56f8c07c18ba46abd5b1c",
         "affiliateLink": "https://s.shopee.com.br/BVl0FoZxV"
-      }
+      },
+      "messageId": 1062
     }
   },
   "slots": {

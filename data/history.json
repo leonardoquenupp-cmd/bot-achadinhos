@@ -19366,6 +19366,33 @@
         "affiliateLink": "https://s.shopee.com.br/7pv7QUVYLb"
       },
       "messageId": 1003
+    },
+    "1398321074:58201876118": {
+      "status": "pending",
+      "slot": "2026-11-28:21:00",
+      "at": "2026-11-29T00:01:58.524Z",
+      "fingerprint": [
+        "capas",
+        "almofada",
+        "40x40",
+        "suede",
+        "luxo",
+        "ziper",
+        "invisivel",
+        "decoracao",
+        "sala",
+        "sofa",
+        "quarto",
+        "enxoval"
+      ],
+      "imageIdentity": "/file/br-11134207-820lj-mruhornqtu6d89",
+      "family": "pets",
+      "department": "pets",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "62afd7463e8bd5162a7ae222a777350cda1846f5871a19b27f46d7e4dfcfc583",
+        "affiliateLink": "https://s.shopee.com.br/9pgFLuxSX6"
+      }
     }
   },
   "slots": {
@@ -20197,7 +20224,8 @@
     "2026-11-28:20:20": "1045932166:22694963227",
     "2026-11-28:20:30": "811879342:20298661096",
     "2026-11-28:20:40": "823664460:22698073313",
-    "2026-11-28:20:50": "1121630519:21997921467"
+    "2026-11-28:20:50": "1121630519:21997921467",
+    "2026-11-28:21:00": "1398321074:58201876118"
   },
-  "cursor": 4
+  "cursor": 7
 }

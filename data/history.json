@@ -21370,6 +21370,34 @@
         "affiliateLink": "https://s.shopee.com.br/80EcKgJoR4"
       },
       "messageId": 1080
+    },
+    "1840665987:23394999678": {
+      "status": "pending",
+      "slot": "2026-11-29:20:50",
+      "at": "2026-11-29T23:52:05.617Z",
+      "fingerprint": [
+        "conjunto",
+        "fitness",
+        "bicolor",
+        "calca",
+        "legging",
+        "top",
+        "alca",
+        "tecido",
+        "tubular",
+        "reforcada",
+        "nao",
+        "desbota",
+        "premium"
+      ],
+      "imageIdentity": "/file/br-11134207-820la-mpcqlnbgqz2951",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "084ba7e31c9f0fe74cdaaba8ef2afaf4077bc517f9284c00643f288471036930",
+        "affiliateLink": "https://s.shopee.com.br/1qdzhyKkfv"
+      }
     }
   },
   "slots": {
@@ -22278,7 +22306,8 @@
     "2026-11-29:19:50": "1006215031:45754796089",
     "2026-11-29:20:10": "1522265240:18698152309",
     "2026-11-29:20:20": "1334945356:41573420120",
-    "2026-11-29:20:40": "811879342:20199206047"
+    "2026-11-29:20:40": "811879342:20199206047",
+    "2026-11-29:20:50": "1840665987:23394999678"
   },
-  "cursor": 7
+  "cursor": 8
 }

@@ -19863,6 +19863,31 @@
         "affiliateLink": "https://s.shopee.com.br/2qWWBtLqV2"
       },
       "messageId": 1022
+    },
+    "1823236335:23199664952": {
+      "status": "pending",
+      "slot": "2026-11-29:09:40",
+      "at": "2026-11-29T12:41:36.153Z",
+      "fingerprint": [
+        "cabo",
+        "carregador",
+        "carregamento",
+        "rapido",
+        "zhike",
+        "adaptador",
+        "gan",
+        "tipo",
+        "silicone",
+        "dados"
+      ],
+      "imageIdentity": "/file/br-11134207-820lg-mt4n4tzcpm2s1e",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "d889f934006cef2599c21e762fba6bf5565f74a803a5dee71a99ba8ecbc19f71",
+        "affiliateLink": "https://s.shopee.com.br/30pt8G5HFT"
+      }
     }
   },
   "slots": {
@@ -20713,7 +20738,8 @@
     "2026-11-29:08:50": "518283021:58268011021",
     "2026-11-29:09:10": "1918533349:58217979473",
     "2026-11-29:09:20": "504997224:22398860479",
-    "2026-11-29:09:30": "1408983950:23899688536"
+    "2026-11-29:09:30": "1408983950:23899688536",
+    "2026-11-29:09:40": "1823236335:23199664952"
   },
-  "cursor": 7
+  "cursor": 10
 }

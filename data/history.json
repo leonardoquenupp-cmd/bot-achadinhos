@@ -21080,9 +21080,9 @@
       "messageId": 1069
     },
     "1388709282:22893854531": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:18:30",
-      "at": "2026-11-29T21:31:57.845Z",
+      "at": "2026-11-29T21:32:00.821Z",
       "fingerprint": [
         "smart",
         "tela",
@@ -21101,7 +21101,8 @@
       "receipt": {
         "captionHash": "153989c7aaa4ffe4297d890159f8e46d4dec858d5db6c2144764a6f043af6c04",
         "affiliateLink": "https://s.shopee.com.br/6Amy9JQn9P"
-      }
+      },
+      "messageId": 1070
     }
   },
   "slots": {

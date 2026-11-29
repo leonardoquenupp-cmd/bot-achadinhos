@@ -20627,9 +20627,9 @@
       "messageId": 1051
     },
     "1824003005:58212426414": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:14:50",
-      "at": "2026-11-29T17:52:13.567Z",
+      "at": "2026-11-29T17:52:16.366Z",
       "fingerprint": [
         "churrasqueira",
         "eletrica",
@@ -20646,7 +20646,8 @@
       "receipt": {
         "captionHash": "58810ae908a46570a92d5104a92d7ec0e427bbe32a79d25ae39a6b3d5fa9eb08",
         "affiliateLink": "https://s.shopee.com.br/7Kyvf1i9dP"
-      }
+      },
+      "messageId": 1052
     }
   },
   "slots": {

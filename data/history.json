@@ -21103,6 +21103,27 @@
         "affiliateLink": "https://s.shopee.com.br/6Amy9JQn9P"
       },
       "messageId": 1070
+    },
+    "1169146045:22393226536": {
+      "status": "pending",
+      "slot": "2026-11-29:18:40",
+      "at": "2026-11-29T21:41:56.680Z",
+      "fingerprint": [
+        "bermuda",
+        "esportiva",
+        "masculina",
+        "short",
+        "corridas",
+        "academia"
+      ],
+      "imageIdentity": "/file/br-11134207-820me-mtyn8u6v2i9u93",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "60a4eeb9bc46fbaf5d876e6e8b6d501925d7bd7db648ebb0a84df6ecdae934b0",
+        "affiliateLink": "https://s.shopee.com.br/2VtftSV3QE"
+      }
     }
   },
   "slots": {
@@ -22001,7 +22022,8 @@
     "2026-11-29:17:50": "1662989296:58200253216",
     "2026-11-29:18:00": "1621999277:58214897667",
     "2026-11-29:18:20": "1789740063:58208488518",
-    "2026-11-29:18:30": "1388709282:22893854531"
+    "2026-11-29:18:30": "1388709282:22893854531",
+    "2026-11-29:18:40": "1169146045:22393226536"
   },
-  "cursor": 0
+  "cursor": 2
 }

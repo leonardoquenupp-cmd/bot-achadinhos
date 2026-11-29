@@ -20149,6 +20149,35 @@
         "affiliateLink": "https://s.shopee.com.br/30pwWSL6n1"
       },
       "messageId": 1033
+    },
+    "1446748153:23298129536": {
+      "status": "pending",
+      "slot": "2026-11-29:11:50",
+      "at": "2026-11-29T14:51:39.897Z",
+      "fingerprint": [
+        "par",
+        "lampada",
+        "led",
+        "sem",
+        "fio",
+        "carro",
+        "projetor",
+        "luz",
+        "laser",
+        "bem",
+        "vindo",
+        "marca",
+        "universal",
+        "decorativo"
+      ],
+      "imageIdentity": "/file/sg-11134201-7ra2h-m4urnwawt3zo85",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "a87b71bd96014fa8f4b2b6e0d3d9563f9b3fd3069840e0046f1163feb84c2316",
+        "affiliateLink": "https://s.shopee.com.br/8pnjUVRIx9"
+      }
     }
   },
   "slots": {
@@ -21010,7 +21039,8 @@
     "2026-11-29:10:50": "1819546185:40684581273",
     "2026-11-29:11:10": "561955327:20699665137",
     "2026-11-29:11:20": "863968451:57008381938",
-    "2026-11-29:11:30": "1558363731:58202799198"
+    "2026-11-29:11:30": "1558363731:58202799198",
+    "2026-11-29:11:50": "1446748153:23298129536"
   },
-  "cursor": 11
+  "cursor": 14
 }

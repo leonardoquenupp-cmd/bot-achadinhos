@@ -20924,6 +20924,30 @@
         "affiliateLink": "https://s.shopee.com.br/8fUJG7eS1V"
       },
       "messageId": 1063
+    },
+    "398188570:23994770919": {
+      "status": "pending",
+      "slot": "2026-11-29:17:20",
+      "at": "2026-11-29T20:22:17.586Z",
+      "fingerprint": [
+        "carregador",
+        "portatil",
+        "power",
+        "bank",
+        "5000",
+        "10000mah",
+        "adaptador",
+        "iphone",
+        "android"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mjj3xrsefx8j9c",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fe6a306b1a8f3d1e5ab64ca3aa70d995f00d48e744d14ed060442d97a763691d",
+        "affiliateLink": "https://s.shopee.com.br/9pgDGofGOA"
+      }
     }
   },
   "slots": {
@@ -21815,7 +21839,8 @@
     "2026-11-29:16:30": "1027455252:58268395873",
     "2026-11-29:16:40": "1009394736:22595908195",
     "2026-11-29:17:00": "1502260568:58265845078",
-    "2026-11-29:17:10": "1310381126:22394455386"
+    "2026-11-29:17:10": "1310381126:22394455386",
+    "2026-11-29:17:20": "398188570:23994770919"
   },
-  "cursor": 3
+  "cursor": 5
 }

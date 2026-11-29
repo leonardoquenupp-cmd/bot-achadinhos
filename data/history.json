@@ -21003,9 +21003,9 @@
       "messageId": 1066
     },
     "1662989296:58200253216": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:17:50",
-      "at": "2026-11-29T20:52:05.604Z",
+      "at": "2026-11-29T20:52:08.092Z",
       "fingerprint": [
         "kitc",
         "travesseiro",
@@ -21023,7 +21023,8 @@
       "receipt": {
         "captionHash": "289bf79a24838295164c457c469e5abc97339bbb0db5f7ab58809b98fccfebfd",
         "affiliateLink": "https://s.shopee.com.br/2gD1luXk9q"
-      }
+      },
+      "messageId": 1067
     }
   },
   "slots": {

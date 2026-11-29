@@ -19394,6 +19394,29 @@
         "affiliateLink": "https://s.shopee.com.br/9pgFLuxSX6"
       },
       "messageId": 1004
+    },
+    "575218903:22299211492": {
+      "status": "pending",
+      "slot": "2026-11-28:21:10",
+      "at": "2026-11-29T00:11:43.869Z",
+      "fingerprint": [
+        "protetor",
+        "pedal",
+        "passador",
+        "marcha",
+        "moto",
+        "protege",
+        "tenis",
+        "universal"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-milx7r74vpq937",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "557a1a0885717840695b8c00168fa01af1e48535f38e2fa31de6a9a0981d6ba0",
+        "affiliateLink": "https://s.shopee.com.br/7VIHTgvcsZ"
+      }
     }
   },
   "slots": {
@@ -20226,7 +20249,8 @@
     "2026-11-28:20:30": "811879342:20298661096",
     "2026-11-28:20:40": "823664460:22698073313",
     "2026-11-28:20:50": "1121630519:21997921467",
-    "2026-11-28:21:00": "1398321074:58201876118"
+    "2026-11-28:21:00": "1398321074:58201876118",
+    "2026-11-28:21:10": "575218903:22299211492"
   },
-  "cursor": 7
+  "cursor": 10
 }

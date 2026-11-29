@@ -19603,6 +19603,33 @@
         "affiliateLink": "https://s.shopee.com.br/AKcSqr8OY0"
       },
       "messageId": 1012
+    },
+    "441252200:58268255011": {
+      "status": "pending",
+      "slot": "2026-11-28:22:50",
+      "at": "2026-11-29T01:53:10.493Z",
+      "fingerprint": [
+        "shorts",
+        "saida",
+        "praia",
+        "feminino",
+        "tricot",
+        "listrado",
+        "colorido",
+        "cordao",
+        "roupa",
+        "feminina",
+        "verao",
+        "moda"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mt71ogscsu84c4",
+      "family": "shorts-saida",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "2c819a68e588ca364c40de8561adfd58ebb99b738d0cb450d2788aff604767b1",
+        "affiliateLink": "https://s.shopee.com.br/30prXLnzH3"
+      }
     }
   },
   "slots": {
@@ -20443,7 +20470,8 @@
     "2026-11-28:22:00": "993911400:22599442803",
     "2026-11-28:22:10": "1525644073:58259537206",
     "2026-11-28:22:20": "1293271124:21198316548",
-    "2026-11-28:22:40": "1558233660:22594276889"
+    "2026-11-28:22:40": "1558233660:22594276889",
+    "2026-11-28:22:50": "441252200:58268255011"
   },
-  "cursor": 5
+  "cursor": 6
 }

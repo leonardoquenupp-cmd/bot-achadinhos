@@ -20625,6 +20625,28 @@
         "affiliateLink": "https://s.shopee.com.br/9V3QFebHKS"
       },
       "messageId": 1051
+    },
+    "1824003005:58212426414": {
+      "status": "pending",
+      "slot": "2026-11-29:14:50",
+      "at": "2026-11-29T17:52:13.567Z",
+      "fingerprint": [
+        "churrasqueira",
+        "eletrica",
+        "mesa",
+        "grelha",
+        "removivel",
+        "eps",
+        "3091"
+      ],
+      "imageIdentity": "/file/sg-11134201-824gu-mpe5e7x5ul8ue3",
+      "family": "churrasqueira-eletrica",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "58810ae908a46570a92d5104a92d7ec0e427bbe32a79d25ae39a6b3d5fa9eb08",
+        "affiliateLink": "https://s.shopee.com.br/7Kyvf1i9dP"
+      }
     }
   },
   "slots": {
@@ -21504,7 +21526,8 @@
     "2026-11-29:14:10": "1127030290:18499254227",
     "2026-11-29:14:20": "1007375842:22997292672",
     "2026-11-29:14:30": "1252857157:58204813363",
-    "2026-11-29:14:40": "375110670:19698263918"
+    "2026-11-29:14:40": "375110670:19698263918",
+    "2026-11-29:14:50": "1824003005:58212426414"
   },
-  "cursor": 14
+  "cursor": 17
 }

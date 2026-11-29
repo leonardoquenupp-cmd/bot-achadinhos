@@ -19658,6 +19658,28 @@
         "affiliateLink": "https://s.shopee.com.br/40iOjBkBF9"
       },
       "messageId": 1014
+    },
+    "1363055219:40931737338": {
+      "status": "pending",
+      "slot": "2026-11-29:08:10",
+      "at": "2026-11-29T11:12:31.258Z",
+      "fingerprint": [
+        "projetor",
+        "hy300",
+        "bivolt",
+        "bluetooth",
+        "compativel",
+        "android",
+        "ios"
+      ],
+      "imageIdentity": "/file/sg-11134201-824ib-mpijkctweuwx01",
+      "family": "projetor-hy300",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "1a607c3a10c86ed775d9143f371008de27343685fbb2d0d0a437ac5198c9dd8d",
+        "affiliateLink": "https://s.shopee.com.br/20xNcnvNjY"
+      }
     }
   },
   "slots": {
@@ -20500,7 +20522,8 @@
     "2026-11-28:22:20": "1293271124:21198316548",
     "2026-11-28:22:40": "1558233660:22594276889",
     "2026-11-28:22:50": "441252200:58268255011",
-    "2026-11-29:08:00": "501264351:58268310936"
+    "2026-11-29:08:00": "501264351:58268310936",
+    "2026-11-29:08:10": "1363055219:40931737338"
   },
-  "cursor": 7
+  "cursor": 8
 }

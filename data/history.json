@@ -20289,6 +20289,33 @@
         "affiliateLink": "https://s.shopee.com.br/5qA3IE4cvH"
       },
       "messageId": 1038
+    },
+    "1339888238:22398814488": {
+      "status": "pending",
+      "slot": "2026-11-29:12:40",
+      "at": "2026-11-29T15:41:15.463Z",
+      "fingerprint": [
+        "inova",
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "toque",
+        "impressao",
+        "digital",
+        "15h",
+        "autonomia",
+        "anc",
+        "cancelando",
+        "ruido"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mvl4y5onr75v8f",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "d720bb34919bbb3217f428efedafdebf17453c6dfb8161443974096c5bd8c31f",
+        "affiliateLink": "https://s.shopee.com.br/1CKjtK8Dj"
+      }
     }
   },
   "slots": {
@@ -21155,7 +21182,8 @@
     "2026-11-29:12:00": "1062544851:23798229513",
     "2026-11-29:12:10": "1240425443:22794306940",
     "2026-11-29:12:20": "1515990805:58207087479",
-    "2026-11-29:12:30": "379007262:23994838925"
+    "2026-11-29:12:30": "379007262:23994838925",
+    "2026-11-29:12:40": "1339888238:22398814488"
   },
-  "cursor": 5
+  "cursor": 6
 }

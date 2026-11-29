@@ -19713,6 +19713,33 @@
         "affiliateLink": "https://s.shopee.com.br/80EcGa85i4"
       },
       "messageId": 1016
+    },
+    "1183719086:22998858410": {
+      "status": "pending",
+      "slot": "2026-11-29:08:30",
+      "at": "2026-11-29T11:31:57.683Z",
+      "fingerprint": [
+        "suporte",
+        "carro",
+        "celular",
+        "gps",
+        "universal",
+        "painel",
+        "parabrisa",
+        "resistente",
+        "ventosa",
+        "ajustavel",
+        "rotacao",
+        "360"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mffzfmqrzh1c47",
+      "family": "garrafas",
+      "department": "cozinha",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "595ee8e5e7fc05c3946d1b3dd95f508a2e79d1dbec81c614986b2d5b7730abb0",
+        "affiliateLink": "https://s.shopee.com.br/5fqcvfGGjS"
+      }
     }
   },
   "slots": {
@@ -20557,7 +20584,8 @@
     "2026-11-28:22:50": "441252200:58268255011",
     "2026-11-29:08:00": "501264351:58268310936",
     "2026-11-29:08:10": "1363055219:40931737338",
-    "2026-11-29:08:20": "1723929524:46604680202"
+    "2026-11-29:08:20": "1723929524:46604680202",
+    "2026-11-29:08:30": "1183719086:22998858410"
   },
-  "cursor": 11
+  "cursor": 13
 }

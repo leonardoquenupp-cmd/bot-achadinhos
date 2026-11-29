@@ -21048,6 +21048,35 @@
         "affiliateLink": "https://s.shopee.com.br/50b0j5HU6X"
       },
       "messageId": 1068
+    },
+    "1789740063:58208488518": {
+      "status": "pending",
+      "slot": "2026-11-29:18:20",
+      "at": "2026-11-29T21:22:25.503Z",
+      "fingerprint": [
+        "short",
+        "esportivo",
+        "feminino",
+        "cintura",
+        "alta",
+        "compressao",
+        "bolso",
+        "empina",
+        "bumbum",
+        "zero",
+        "transparencia",
+        "corrida",
+        "treino",
+        "academia"
+      ],
+      "imageIdentity": "/file/br-11134201-820l5-mrk015o1kao432",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "845e8b903aa8b2dd983103c663dd7e7f74447bc179cf88dad54bf9e74d5b6853",
+        "affiliateLink": "https://s.shopee.com.br/9pgGVMlnl3"
+      }
     }
   },
   "slots": {
@@ -21944,7 +21973,8 @@
     "2026-11-29:17:30": "400311012:58251910129",
     "2026-11-29:17:40": "1856353080:58265679573",
     "2026-11-29:17:50": "1662989296:58200253216",
-    "2026-11-29:18:00": "1621999277:58214897667"
+    "2026-11-29:18:00": "1621999277:58214897667",
+    "2026-11-29:18:20": "1789740063:58208488518"
   },
-  "cursor": 12
+  "cursor": 15
 }

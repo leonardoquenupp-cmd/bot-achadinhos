@@ -20319,9 +20319,9 @@
       "messageId": 1039
     },
     "1293439067:55066412374": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:12:50",
-      "at": "2026-11-29T15:51:42.346Z",
+      "at": "2026-11-29T15:51:45.056Z",
       "fingerprint": [
         "shorts",
         "academia",
@@ -20335,7 +20335,8 @@
       "receipt": {
         "captionHash": "cd78f0a7303cf30a9d8077eee972c6ea35afa86007e92fb54699df8ecc1730c0",
         "affiliateLink": "https://s.shopee.com.br/8VAt3of5MQ"
-      }
+      },
+      "messageId": 1040
     }
   },
   "slots": {

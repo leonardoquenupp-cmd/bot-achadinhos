@@ -20803,6 +20803,28 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ6rv0hEn"
       },
       "messageId": 1058
+    },
+    "1203364276:22198855663": {
+      "status": "pending",
+      "slot": "2026-11-29:16:10",
+      "at": "2026-11-29T19:11:53.441Z",
+      "fingerprint": [
+        "tenis",
+        "casual",
+        "masculino",
+        "preto",
+        "unissex",
+        "conforto",
+        "qualidade"
+      ],
+      "imageIdentity": "/file/br-11134207-820lh-mpwcp3tkwvlt39",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "d4cc79994ddabe77e98da971ae668c19925fbd8cf2fdeea0e192ce5d3cdd054c",
+        "affiliateLink": "https://s.shopee.com.br/qlSFdxpmJ"
+      }
     }
   },
   "slots": {
@@ -21689,7 +21711,8 @@
     "2026-11-29:15:30": "1774623537:58259749592",
     "2026-11-29:15:40": "291174073:18974006220",
     "2026-11-29:15:50": "451332066:58261263365",
-    "2026-11-29:16:00": "1725125758:58203680742"
+    "2026-11-29:16:00": "1725125758:58203680742",
+    "2026-11-29:16:10": "1203364276:22198855663"
   },
-  "cursor": 13
+  "cursor": 15
 }

@@ -19497,6 +19497,27 @@
         "affiliateLink": "https://s.shopee.com.br/9zzdaJEs4g"
       },
       "messageId": 1008
+    },
+    "993911400:22599442803": {
+      "status": "pending",
+      "slot": "2026-11-28:22:00",
+      "at": "2026-11-29T01:01:29.684Z",
+      "fingerprint": [
+        "bermuda",
+        "linho",
+        "bolso",
+        "cinto",
+        "couro",
+        "marron"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mm6scitmrcw604",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "2de0ee2033a27cc49492536193a522022b3439e64c5deb27a019f9365082d20e",
+        "affiliateLink": "https://s.shopee.com.br/3Vm8NjCkDs"
+      }
     }
   },
   "slots": {
@@ -20333,7 +20354,8 @@
     "2026-11-28:21:10": "575218903:22299211492",
     "2026-11-28:21:20": "1648852901:58269816274",
     "2026-11-28:21:30": "1068759438:58217292873",
-    "2026-11-28:21:40": "411261868:58215575965"
+    "2026-11-28:21:40": "411261868:58215575965",
+    "2026-11-28:22:00": "993911400:22599442803"
   },
-  "cursor": 16
+  "cursor": 0
 }

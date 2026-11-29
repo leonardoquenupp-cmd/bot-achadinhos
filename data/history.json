@@ -21025,6 +21025,28 @@
         "affiliateLink": "https://s.shopee.com.br/2gD1luXk9q"
       },
       "messageId": 1067
+    },
+    "1621999277:58214897667": {
+      "status": "pending",
+      "slot": "2026-11-29:18:00",
+      "at": "2026-11-29T21:01:59.271Z",
+      "fingerprint": [
+        "tenis",
+        "casual",
+        "masculino",
+        "feminino",
+        "mantec",
+        "preto",
+        "branco"
+      ],
+      "imageIdentity": "/file/br-11134207-820lj-mpme81j436kie8",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "66ec5723dcc23cfdf2635808fc6a7f292e1b68e9a191ce73bcf8d3205f08315d",
+        "affiliateLink": "https://s.shopee.com.br/50b0j5HU6X"
+      }
     }
   },
   "slots": {
@@ -21920,7 +21942,8 @@
     "2026-11-29:17:20": "398188570:23994770919",
     "2026-11-29:17:30": "400311012:58251910129",
     "2026-11-29:17:40": "1856353080:58265679573",
-    "2026-11-29:17:50": "1662989296:58200253216"
+    "2026-11-29:17:50": "1662989296:58200253216",
+    "2026-11-29:18:00": "1621999277:58214897667"
   },
-  "cursor": 10
+  "cursor": 12
 }

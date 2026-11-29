@@ -19368,9 +19368,9 @@
       "messageId": 1003
     },
     "1398321074:58201876118": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:21:00",
-      "at": "2026-11-29T00:01:58.524Z",
+      "at": "2026-11-29T00:02:01.070Z",
       "fingerprint": [
         "capas",
         "almofada",
@@ -19392,7 +19392,8 @@
       "receipt": {
         "captionHash": "62afd7463e8bd5162a7ae222a777350cda1846f5871a19b27f46d7e4dfcfc583",
         "affiliateLink": "https://s.shopee.com.br/9pgFLuxSX6"
-      }
+      },
+      "messageId": 1004
     }
   },
   "slots": {

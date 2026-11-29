@@ -20039,6 +20039,34 @@
         "affiliateLink": "https://s.shopee.com.br/114nN52krN"
       },
       "messageId": 1029
+    },
+    "1819546185:40684581273": {
+      "status": "pending",
+      "slot": "2026-11-29:10:50",
+      "at": "2026-11-29T13:51:35.277Z",
+      "fingerprint": [
+        "vestido",
+        "camisetao",
+        "feminino",
+        "oversized",
+        "estampa",
+        "coracao",
+        "duplo",
+        "manga",
+        "curta",
+        "soltinho",
+        "lazer",
+        "passeio",
+        "verao"
+      ],
+      "imageIdentity": "/file/sg-11134201-825a1-mtdkhkherthd79",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "7ccb13d46caa26afaccafe8f25f82f3b4e6bad4684e8b15eaae63e27c98a5547",
+        "affiliateLink": "https://s.shopee.com.br/7VILh1Aqe1"
+      }
     }
   },
   "slots": {
@@ -20896,7 +20924,8 @@
     "2026-11-29:10:10": "1794533612:58216648204",
     "2026-11-29:10:20": "1259086167:22793173024",
     "2026-11-29:10:30": "1795268131:58258562285",
-    "2026-11-29:10:40": "1909374590:58219167027"
+    "2026-11-29:10:40": "1909374590:58219167027",
+    "2026-11-29:10:50": "1819546185:40684581273"
   },
-  "cursor": 1
+  "cursor": 3
 }

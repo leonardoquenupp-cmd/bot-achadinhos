@@ -19660,9 +19660,9 @@
       "messageId": 1014
     },
     "1363055219:40931737338": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:08:10",
-      "at": "2026-11-29T11:12:31.258Z",
+      "at": "2026-11-29T11:12:33.715Z",
       "fingerprint": [
         "projetor",
         "hy300",
@@ -19679,7 +19679,8 @@
       "receipt": {
         "captionHash": "1a607c3a10c86ed775d9143f371008de27343685fbb2d0d0a437ac5198c9dd8d",
         "affiliateLink": "https://s.shopee.com.br/20xNcnvNjY"
-      }
+      },
+      "messageId": 1015
     }
   },
   "slots": {

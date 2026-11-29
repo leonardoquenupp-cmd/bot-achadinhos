@@ -20096,6 +20096,32 @@
         "affiliateLink": "https://s.shopee.com.br/5qA7sGnrfs"
       },
       "messageId": 1031
+    },
+    "863968451:57008381938": {
+      "status": "pending",
+      "slot": "2026-11-29:11:20",
+      "at": "2026-11-29T14:21:43.549Z",
+      "fingerprint": [
+        "tenis",
+        "corrida",
+        "profissional",
+        "ultraleve",
+        "placa",
+        "carbono",
+        "sola",
+        "completa",
+        "maratona",
+        "masculino",
+        "feminino"
+      ],
+      "imageIdentity": "/file/sg-11134201-81zvj-mmsdueupko3q35",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "50c53042fd9079e6566762899c8128631fb37a90770efdd2db9392fd2da9edc6",
+        "affiliateLink": "https://s.shopee.com.br/2BGpWB3CDN"
+      }
     }
   },
   "slots": {
@@ -20955,7 +20981,8 @@
     "2026-11-29:10:30": "1795268131:58258562285",
     "2026-11-29:10:40": "1909374590:58219167027",
     "2026-11-29:10:50": "1819546185:40684581273",
-    "2026-11-29:11:10": "561955327:20699665137"
+    "2026-11-29:11:10": "561955327:20699665137",
+    "2026-11-29:11:20": "863968451:57008381938"
   },
-  "cursor": 6
+  "cursor": 8
 }

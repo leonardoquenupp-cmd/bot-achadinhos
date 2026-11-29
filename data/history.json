@@ -21296,9 +21296,9 @@
       "messageId": 1077
     },
     "1522265240:18698152309": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:20:10",
-      "at": "2026-11-29T23:11:39.873Z",
+      "at": "2026-11-29T23:11:42.928Z",
       "fingerprint": [
         "colchonete",
         "futon",
@@ -21317,7 +21317,8 @@
       "receipt": {
         "captionHash": "8a17b139ad460ab90538263f7f4bd4caaa3c089204ae9c8be4c3b29edbf5b84d",
         "affiliateLink": "https://s.shopee.com.br/5AuRg683uF"
-      }
+      },
+      "messageId": 1078
     }
   },
   "slots": {

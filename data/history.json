@@ -21127,9 +21127,9 @@
       "messageId": 1071
     },
     "489001115:15848213372": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:18:50",
-      "at": "2026-11-29T21:51:52.170Z",
+      "at": "2026-11-29T21:51:55.223Z",
       "fingerprint": [
         "ventilador",
         "mesa",
@@ -21145,7 +21145,8 @@
       "receipt": {
         "captionHash": "ce53688413925ba09da3a3c8a91bc7f25f1690546c4179e5483a9bb45a765c8f",
         "affiliateLink": "https://s.shopee.com.br/4fyAU7sJ36"
-      }
+      },
+      "messageId": 1072
     }
   },
   "slots": {

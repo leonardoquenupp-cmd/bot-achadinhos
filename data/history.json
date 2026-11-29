@@ -20975,6 +20975,31 @@
         "affiliateLink": "https://s.shopee.com.br/2BGpJsBspK"
       },
       "messageId": 1065
+    },
+    "1856353080:58265679573": {
+      "status": "pending",
+      "slot": "2026-11-29:17:40",
+      "at": "2026-11-29T20:42:10.875Z",
+      "fingerprint": [
+        "cabo",
+        "lightning",
+        "20w",
+        "carga",
+        "rapida",
+        "iphone",
+        "pro",
+        "max",
+        "usb",
+        "reforcado"
+      ],
+      "imageIdentity": "/file/br-11134207-820lo-mrjpkktqunetf0",
+      "family": "cabo-lightning",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "8153e0774ca09e43e933a3845cb309d179ffb5e885c755ea163db33a86279c88",
+        "affiliateLink": "https://s.shopee.com.br/6q2f5V6W1M"
+      }
     }
   },
   "slots": {
@@ -21868,7 +21893,8 @@
     "2026-11-29:17:00": "1502260568:58265845078",
     "2026-11-29:17:10": "1310381126:22394455386",
     "2026-11-29:17:20": "398188570:23994770919",
-    "2026-11-29:17:30": "400311012:58251910129"
+    "2026-11-29:17:30": "400311012:58251910129",
+    "2026-11-29:17:40": "1856353080:58265679573"
   },
-  "cursor": 8
+  "cursor": 9
 }

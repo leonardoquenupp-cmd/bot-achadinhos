@@ -20465,6 +20465,30 @@
         "affiliateLink": "https://s.shopee.com.br/80EcUzY81f"
       },
       "messageId": 1045
+    },
+    "344381236:51551740372": {
+      "status": "pending",
+      "slot": "2026-11-29:13:50",
+      "at": "2026-11-29T16:51:37.068Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "bluetooth",
+        "jbl",
+        "boombox",
+        "auracast",
+        "ip68",
+        "bivolt",
+        "preta"
+      ],
+      "imageIdentity": "/file/sg-11134201-821cy-mh9ayg1zfa4s4a",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "9966305d957a7e8518bf94bd8aa38532ba0cb43dcd74b7aed412c1b2a3a95172",
+        "affiliateLink": "https://s.shopee.com.br/5qA83FLA0h"
+      }
     }
   },
   "slots": {
@@ -21338,7 +21362,8 @@
     "2026-11-29:13:10": "348566408:58210979880",
     "2026-11-29:13:20": "1537868696:55765892810",
     "2026-11-29:13:30": "734901834:58268781432",
-    "2026-11-29:13:40": "1459307687:18199657078"
+    "2026-11-29:13:40": "1459307687:18199657078",
+    "2026-11-29:13:50": "344381236:51551740372"
   },
-  "cursor": 0
+  "cursor": 3
 }

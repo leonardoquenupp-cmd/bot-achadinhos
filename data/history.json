@@ -19396,9 +19396,9 @@
       "messageId": 1004
     },
     "575218903:22299211492": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-28:21:10",
-      "at": "2026-11-29T00:11:43.869Z",
+      "at": "2026-11-29T00:11:46.186Z",
       "fingerprint": [
         "protetor",
         "pedal",
@@ -19416,7 +19416,8 @@
       "receipt": {
         "captionHash": "557a1a0885717840695b8c00168fa01af1e48535f38e2fa31de6a9a0981d6ba0",
         "affiliateLink": "https://s.shopee.com.br/7VIHTgvcsZ"
-      }
+      },
+      "messageId": 1005
     }
   },
   "slots": {

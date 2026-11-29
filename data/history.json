@@ -21175,6 +21175,35 @@
         "affiliateLink": "https://s.shopee.com.br/1gKYxLRvF7"
       },
       "messageId": 1073
+    },
+    "1534000949:58215552398": {
+      "status": "pending",
+      "slot": "2026-11-29:19:20",
+      "at": "2026-11-29T22:21:50.016Z",
+      "fingerprint": [
+        "fones",
+        "ouvido",
+        "bluetooth",
+        "x55",
+        "dormir",
+        "sem",
+        "entrar",
+        "orelha",
+        "fio",
+        "estereo",
+        "display",
+        "bateria",
+        "longa",
+        "duracao"
+      ],
+      "imageIdentity": "/file/br-11134207-820ma-mrh1dnnj7xfo42",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "24a679ecad691ba9c6b0eab6d4b222248a1af26cdc3f1a4d2add5a2706dd7b2d",
+        "affiliateLink": "https://s.shopee.com.br/W8bKoIECm"
+      }
     }
   },
   "slots": {
@@ -22076,7 +22105,8 @@
     "2026-11-29:18:30": "1388709282:22893854531",
     "2026-11-29:18:40": "1169146045:22393226536",
     "2026-11-29:18:50": "489001115:15848213372",
-    "2026-11-29:19:10": "313176132:22793412477"
+    "2026-11-29:19:10": "313176132:22793412477",
+    "2026-11-29:19:20": "1534000949:58215552398"
   },
-  "cursor": 7
+  "cursor": 10
 }

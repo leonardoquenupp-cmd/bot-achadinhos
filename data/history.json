@@ -20754,6 +20754,29 @@
         "affiliateLink": "https://s.shopee.com.br/1W18tHbenB"
       },
       "messageId": 1056
+    },
+    "451332066:58261263365": {
+      "status": "pending",
+      "slot": "2026-11-29:15:50",
+      "at": "2026-11-29T18:52:26.680Z",
+      "fingerprint": [
+        "capa",
+        "silicone",
+        "volante",
+        "carro",
+        "automoveis",
+        "multicolorida",
+        "elastica",
+        "40cm"
+      ],
+      "imageIdentity": "/file/br-11134207-820lp-moo3d18b553955",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "f7f87cb4619100cc14e802c450dd908bcdd460dc0699c3f7e283a68b6e527e6f",
+        "affiliateLink": "https://s.shopee.com.br/9zzgsewCKR"
+      }
     }
   },
   "slots": {
@@ -21638,7 +21661,8 @@
     "2026-11-29:15:10": "816161995:22798478118",
     "2026-11-29:15:20": "1464111759:50417311717",
     "2026-11-29:15:30": "1774623537:58259749592",
-    "2026-11-29:15:40": "291174073:18974006220"
+    "2026-11-29:15:40": "291174073:18974006220",
+    "2026-11-29:15:50": "451332066:58261263365"
   },
-  "cursor": 8
+  "cursor": 10
 }

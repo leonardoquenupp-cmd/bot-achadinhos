@@ -20648,6 +20648,32 @@
         "affiliateLink": "https://s.shopee.com.br/7Kyvf1i9dP"
       },
       "messageId": 1052
+    },
+    "816161995:22798478118": {
+      "status": "pending",
+      "slot": "2026-11-29:15:10",
+      "at": "2026-11-29T18:11:43.010Z",
+      "fingerprint": [
+        "mini",
+        "lampada",
+        "mesa",
+        "led",
+        "livro",
+        "leitura",
+        "clipe",
+        "suporte",
+        "luz",
+        "ajustavel",
+        "portatil"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m9rn23r05o1uf3",
+      "family": "mini-lampada",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "5884f12f20eb7e452225dcfce436f674529842836e6631d20ff298258ef3f575",
+        "affiliateLink": "https://s.shopee.com.br/1W18jhQopo"
+      }
     }
   },
   "slots": {
@@ -21528,7 +21554,8 @@
     "2026-11-29:14:20": "1007375842:22997292672",
     "2026-11-29:14:30": "1252857157:58204813363",
     "2026-11-29:14:40": "375110670:19698263918",
-    "2026-11-29:14:50": "1824003005:58212426414"
+    "2026-11-29:14:50": "1824003005:58212426414",
+    "2026-11-29:15:10": "816161995:22798478118"
   },
-  "cursor": 17
+  "cursor": 2
 }

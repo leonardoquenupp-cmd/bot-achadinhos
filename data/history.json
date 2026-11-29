@@ -20264,6 +20264,30 @@
         "affiliateLink": "https://s.shopee.com.br/7KyvjqStkt"
       },
       "messageId": 1037
+    },
+    "379007262:23994838925": {
+      "status": "pending",
+      "slot": "2026-11-29:12:30",
+      "at": "2026-11-29T15:32:02.216Z",
+      "fingerprint": [
+        "tenis",
+        "casual",
+        "masculino",
+        "street",
+        "original",
+        "leve",
+        "confortavel",
+        "sapatenis",
+        "r1721"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztu-mkmyiyrc6dxce6",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "a42665c27a8358c430273e2ad39a59746c1c13da0d44f2e3a09c36e951bb9e05",
+        "affiliateLink": "https://s.shopee.com.br/5qA3IE4cvH"
+      }
     }
   },
   "slots": {
@@ -21129,7 +21153,8 @@
     "2026-11-29:11:50": "1446748153:23298129536",
     "2026-11-29:12:00": "1062544851:23798229513",
     "2026-11-29:12:10": "1240425443:22794306940",
-    "2026-11-29:12:20": "1515990805:58207087479"
+    "2026-11-29:12:20": "1515990805:58207087479",
+    "2026-11-29:12:30": "379007262:23994838925"
   },
-  "cursor": 3
+  "cursor": 5
 }

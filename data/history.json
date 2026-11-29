@@ -20204,6 +20204,34 @@
         "affiliateLink": "https://s.shopee.com.br/40iTWZgAvu"
       },
       "messageId": 1035
+    },
+    "1240425443:22794306940": {
+      "status": "pending",
+      "slot": "2026-11-29:12:10",
+      "at": "2026-11-29T15:12:01.559Z",
+      "fingerprint": [
+        "power",
+        "bank",
+        "solar",
+        "10000mah",
+        "carregador",
+        "portatil",
+        "bateria",
+        "externa",
+        "xiaomi",
+        "android",
+        "ios",
+        "tipo",
+        "carreg"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfo0hjxy73lsd5",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "72c233a80c2029069a1786c201985ca351ee99cd9cb113cb87c11effc54e1178",
+        "affiliateLink": "https://s.shopee.com.br/3qOyvbqOOf"
+      }
     }
   },
   "slots": {
@@ -21067,7 +21095,8 @@
     "2026-11-29:11:20": "863968451:57008381938",
     "2026-11-29:11:30": "1558363731:58202799198",
     "2026-11-29:11:50": "1446748153:23298129536",
-    "2026-11-29:12:00": "1062544851:23798229513"
+    "2026-11-29:12:00": "1062544851:23798229513",
+    "2026-11-29:12:10": "1240425443:22794306940"
   },
-  "cursor": 17
+  "cursor": 0
 }

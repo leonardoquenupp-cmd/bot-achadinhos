@@ -20926,9 +20926,9 @@
       "messageId": 1063
     },
     "398188570:23994770919": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:17:20",
-      "at": "2026-11-29T20:22:17.586Z",
+      "at": "2026-11-29T20:22:19.558Z",
       "fingerprint": [
         "carregador",
         "portatil",
@@ -20947,7 +20947,8 @@
       "receipt": {
         "captionHash": "fe6a306b1a8f3d1e5ab64ca3aa70d995f00d48e744d14ed060442d97a763691d",
         "affiliateLink": "https://s.shopee.com.br/9pgDGofGOA"
-      }
+      },
+      "messageId": 1064
     }
   },
   "slots": {

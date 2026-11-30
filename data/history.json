@@ -22001,9 +22001,9 @@
       "messageId": 1105
     },
     "1333163329:58265721230": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:10:50",
-      "at": "2026-11-30T13:52:30.728Z",
+      "at": "2026-11-30T13:52:33.728Z",
       "fingerprint": [
         "tenis",
         "mocassim",
@@ -22025,7 +22025,8 @@
       "receipt": {
         "captionHash": "9d3cdf8f337491ed89bb894982ee21c358545c987289e6c23c159722e957ed89",
         "affiliateLink": "https://s.shopee.com.br/3B9MXiOSpE"
-      }
+      },
+      "messageId": 1106
     }
   },
   "slots": {

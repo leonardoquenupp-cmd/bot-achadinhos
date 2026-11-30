@@ -22774,9 +22774,9 @@
       "messageId": 1134
     },
     "564429563:9495737745": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:19:20",
-      "at": "2026-11-30T22:22:09.080Z",
+      "at": "2026-11-30T22:22:11.715Z",
       "fingerprint": [
         "sapatenis",
         "casual",
@@ -22797,7 +22797,8 @@
       "receipt": {
         "captionHash": "4ce265dd65d3c4b6ee7ce50221e03cb8cd823c61fe46402d6db19ac342bc6278",
         "affiliateLink": "https://s.shopee.com.br/5VXHK0Fa4w"
-      }
+      },
+      "messageId": 1135
     }
   },
   "slots": {

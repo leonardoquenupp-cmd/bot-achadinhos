@@ -22325,6 +22325,30 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ8Q48YRo"
       },
       "messageId": 1117
+    },
+    "751256827:58206364649": {
+      "status": "pending",
+      "slot": "2026-11-30:14:00",
+      "at": "2026-11-30T17:01:54.057Z",
+      "fingerprint": [
+        "blusa",
+        "regata",
+        "alcinha",
+        "casual",
+        "verao",
+        "confortavel",
+        "suplex",
+        "poliamida",
+        "forro"
+      ],
+      "imageIdentity": "/file/br-11134207-820lh-mrgp2tovku115a",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "f7bc0a6af3e3bb9da8bae73f4ae8c8c1ba916ae6d3d4f05d73348eedd4b2813f",
+        "affiliateLink": "https://s.shopee.com.br/2LaFgRwKZQ"
+      }
     }
   },
   "slots": {
@@ -23270,7 +23294,8 @@
     "2026-11-30:13:20": "296363855:40522858975",
     "2026-11-30:13:30": "1627969128:58202004642",
     "2026-11-30:13:40": "1620481153:58255641529",
-    "2026-11-30:13:50": "1856353080:58266112732"
+    "2026-11-30:13:50": "1856353080:58266112732",
+    "2026-11-30:14:00": "751256827:58206364649"
   },
-  "cursor": 17
+  "cursor": 2
 }

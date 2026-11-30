@@ -21822,9 +21822,9 @@
       "messageId": 1098
     },
     "1368787663:20298028495": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:09:30",
-      "at": "2026-11-30T12:31:59.947Z",
+      "at": "2026-11-30T12:32:02.508Z",
       "fingerprint": [
         "power",
         "bank",
@@ -21843,7 +21843,8 @@
       "receipt": {
         "captionHash": "fca39266fd551c21c1fafe01dd934e2a64c9dd3c655ffb0ad5ae41726515a15a",
         "affiliateLink": "https://s.shopee.com.br/8AY2nVaqTF"
-      }
+      },
+      "messageId": 1099
     }
   },
   "slots": {

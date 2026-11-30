@@ -22399,6 +22399,32 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ8XZeMR0"
       },
       "messageId": 1120
+    },
+    "1755681505:58269499294": {
+      "status": "pending",
+      "slot": "2026-11-30:15:10",
+      "at": "2026-11-30T18:12:19.311Z",
+      "fingerprint": [
+        "potes",
+        "800ml",
+        "tampa",
+        "trava",
+        "marmita",
+        "fitness",
+        "lavavel",
+        "freezer",
+        "microondas",
+        "duravel",
+        "bpafree"
+      ],
+      "imageIdentity": "/file/br-11134207-820lz-mv7cmqnyqcjn23",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7bac6383affc7e77690b98bdd6317ab6c760169ee81ca3adf10d4887bc553773",
+        "affiliateLink": "https://s.shopee.com.br/9AQbbXiH43"
+      }
     }
   },
   "slots": {
@@ -23347,7 +23373,8 @@
     "2026-11-30:13:50": "1856353080:58266112732",
     "2026-11-30:14:00": "751256827:58206364649",
     "2026-11-30:14:10": "1246015756:20199249608",
-    "2026-11-30:15:00": "811034337:58210633518"
+    "2026-11-30:15:00": "811034337:58210633518",
+    "2026-11-30:15:10": "1755681505:58269499294"
   },
-  "cursor": 6
+  "cursor": 9
 }

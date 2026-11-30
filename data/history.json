@@ -21924,6 +21924,31 @@
         "affiliateLink": "https://s.shopee.com.br/3qP105kPPi"
       },
       "messageId": 1102
+    },
+    "1637952581:22499563905": {
+      "status": "pending",
+      "slot": "2026-11-30:10:10",
+      "at": "2026-11-30T13:12:28.524Z",
+      "fingerprint": [
+        "protetor",
+        "lente",
+        "camera",
+        "metal",
+        "iphone",
+        "pro",
+        "max",
+        "air",
+        "anti",
+        "risco"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mprepks0ho1vbe",
+      "family": "protetor-lente",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "41d6b4752af685abb12badf900e630d09298158501e80f4694aed4b81d4b981c",
+        "affiliateLink": "https://s.shopee.com.br/9AQZzLX2RP"
+      }
     }
   },
   "slots": {
@@ -22854,7 +22879,8 @@
     "2026-11-30:09:30": "1368787663:20298028495",
     "2026-11-30:09:40": "1866023234:58267143317",
     "2026-11-30:09:50": "409164022:58259845662",
-    "2026-11-30:10:00": "832040275:23096150316"
+    "2026-11-30:10:00": "832040275:23096150316",
+    "2026-11-30:10:10": "1637952581:22499563905"
   },
-  "cursor": 1
+  "cursor": 2
 }

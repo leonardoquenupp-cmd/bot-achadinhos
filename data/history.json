@@ -22058,6 +22058,32 @@
         "affiliateLink": "https://s.shopee.com.br/4B1vTQbbG1"
       },
       "messageId": 1107
+    },
+    "1273515080:22494524620": {
+      "status": "pending",
+      "slot": "2026-11-30:11:20",
+      "at": "2026-11-30T14:22:00.992Z",
+      "fingerprint": [
+        "cabo",
+        "adaptador",
+        "otg",
+        "tipo",
+        "pendrive",
+        "celular",
+        "tablet",
+        "usb",
+        "femea",
+        "escolha",
+        "seu"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mkil673kq3gg2d",
+      "family": "computador",
+      "department": "informatica",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "01bb5d91dbc99c0118b508938fd6e17be540194e680368eaab7731b43ec0c203",
+        "affiliateLink": "https://s.shopee.com.br/5LDsfBQxGD"
+      }
     }
   },
   "slots": {
@@ -22993,7 +23019,8 @@
     "2026-11-30:10:20": "1003085235:23798128210",
     "2026-11-30:10:40": "438141773:20999848095",
     "2026-11-30:10:50": "1333163329:58265721230",
-    "2026-11-30:11:00": "1509822171:58269002597"
+    "2026-11-30:11:00": "1509822171:58269002597",
+    "2026-11-30:11:20": "1273515080:22494524620"
   },
-  "cursor": 9
+  "cursor": 12
 }

@@ -21898,6 +21898,31 @@
         "affiliateLink": "https://s.shopee.com.br/70M6lkqPrB"
       },
       "messageId": 1101
+    },
+    "832040275:23096150316": {
+      "status": "pending",
+      "slot": "2026-11-30:10:00",
+      "at": "2026-11-30T13:02:19.017Z",
+      "fingerprint": [
+        "suporte",
+        "parede",
+        "multifuncional",
+        "caixa",
+        "armazenamento",
+        "casa",
+        "carregar",
+        "remoto",
+        "slot",
+        "organizadores"
+      ],
+      "imageIdentity": "/file/sg-11134201-8258x-msf4mu1o9q1124",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "9bbdf7e5316b7fca356311244678c3e1680cc0441152e8b660d96ced2efafd46",
+        "affiliateLink": "https://s.shopee.com.br/3qP105kPPi"
+      }
     }
   },
   "slots": {
@@ -22827,7 +22852,8 @@
     "2026-11-30:09:20": "240923659:54456408163",
     "2026-11-30:09:30": "1368787663:20298028495",
     "2026-11-30:09:40": "1866023234:58267143317",
-    "2026-11-30:09:50": "409164022:58259845662"
+    "2026-11-30:09:50": "409164022:58259845662",
+    "2026-11-30:10:00": "832040275:23096150316"
   },
-  "cursor": 17
+  "cursor": 1
 }

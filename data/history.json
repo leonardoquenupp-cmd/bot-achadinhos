@@ -21472,6 +21472,33 @@
         "affiliateLink": "https://s.shopee.com.br/8VAt5uWE0i"
       },
       "messageId": 1084
+    },
+    "471432321:50205584073": {
+      "status": "pending",
+      "slot": "2026-11-29:21:30",
+      "at": "2026-11-30T00:32:19.471Z",
+      "fingerprint": [
+        "conjunto",
+        "feminino",
+        "canelado",
+        "calca",
+        "wide",
+        "leg",
+        "pantalona",
+        "bolsos",
+        "regata",
+        "moda",
+        "verao",
+        "frio"
+      ],
+      "imageIdentity": "/file/br-11134207-820mh-mqhklo0catj7ba",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "2d36e52fcbab2414f5affe43d4dd1d4ef47d0b46d7cc238c42120e47f06192db",
+        "affiliateLink": "https://s.shopee.com.br/W8bbHsuc4"
+      }
     }
   },
   "slots": {
@@ -22384,7 +22411,8 @@
     "2026-11-29:20:50": "1840665987:23394999678",
     "2026-11-29:21:00": "238078335:7258027487",
     "2026-11-29:21:10": "987393610:22892686035",
-    "2026-11-29:21:20": "386263059:20797743913"
+    "2026-11-29:21:20": "386263059:20797743913",
+    "2026-11-29:21:30": "471432321:50205584073"
   },
-  "cursor": 15
+  "cursor": 0
 }

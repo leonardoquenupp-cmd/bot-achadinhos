@@ -22060,9 +22060,9 @@
       "messageId": 1107
     },
     "1273515080:22494524620": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:11:20",
-      "at": "2026-11-30T14:22:00.992Z",
+      "at": "2026-11-30T14:22:03.882Z",
       "fingerprint": [
         "cabo",
         "adaptador",
@@ -22083,7 +22083,8 @@
       "receipt": {
         "captionHash": "01bb5d91dbc99c0118b508938fd6e17be540194e680368eaab7731b43ec0c203",
         "affiliateLink": "https://s.shopee.com.br/5LDsfBQxGD"
-      }
+      },
+      "messageId": 1108
     }
   },
   "slots": {

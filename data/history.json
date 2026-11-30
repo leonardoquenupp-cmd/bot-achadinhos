@@ -22480,9 +22480,9 @@
       "messageId": 1123
     },
     "324642050:22792570787": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:15:40",
-      "at": "2026-11-30T18:42:25.818Z",
+      "at": "2026-11-30T18:42:31.800Z",
       "fingerprint": [
         "bota",
         "botina",
@@ -22500,7 +22500,8 @@
       "receipt": {
         "captionHash": "4d6f17c2f916d063387bfe69fb06cafa2c862bf5c45da630c232aadf07df3c0b",
         "affiliateLink": "https://s.shopee.com.br/2gD5wmzy7P"
-      }
+      },
+      "messageId": 1124
     }
   },
   "slots": {

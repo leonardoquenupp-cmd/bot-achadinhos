@@ -21999,6 +21999,33 @@
         "affiliateLink": "https://s.shopee.com.br/8VAtAfab5v"
       },
       "messageId": 1105
+    },
+    "1333163329:58265721230": {
+      "status": "pending",
+      "slot": "2026-11-30:10:50",
+      "at": "2026-11-30T13:52:30.728Z",
+      "fingerprint": [
+        "tenis",
+        "mocassim",
+        "masculino",
+        "casual",
+        "adventure",
+        "trilha",
+        "reforcado",
+        "impermeavel",
+        "solado",
+        "leve",
+        "resistente",
+        "lancamento"
+      ],
+      "imageIdentity": "/file/sg-11134201-8258m-mrkhmo72zh8g3a",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "9d3cdf8f337491ed89bb894982ee21c358545c987289e6c23c159722e957ed89",
+        "affiliateLink": "https://s.shopee.com.br/3B9MXiOSpE"
+      }
     }
   },
   "slots": {
@@ -22932,7 +22959,8 @@
     "2026-11-30:10:00": "832040275:23096150316",
     "2026-11-30:10:10": "1637952581:22499563905",
     "2026-11-30:10:20": "1003085235:23798128210",
-    "2026-11-30:10:40": "438141773:20999848095"
+    "2026-11-30:10:40": "438141773:20999848095",
+    "2026-11-30:10:50": "1333163329:58265721230"
   },
-  "cursor": 5
+  "cursor": 6
 }

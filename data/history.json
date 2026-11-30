@@ -22502,6 +22502,32 @@
         "affiliateLink": "https://s.shopee.com.br/2gD5wmzy7P"
       },
       "messageId": 1124
+    },
+    "1147903950:44553066762": {
+      "status": "pending",
+      "slot": "2026-11-30:15:50",
+      "at": "2026-11-30T18:52:32.628Z",
+      "fingerprint": [
+        "regata",
+        "feminina",
+        "blusa",
+        "alca",
+        "fina",
+        "poliamida",
+        "premium",
+        "fitness",
+        "casual",
+        "bojo",
+        "removivel"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mjughleg1zwic3",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "090735bc6a79d00200063285f41f4c4242c5b5dedd3385e6d0b13f69f5c9a2ab",
+        "affiliateLink": "https://s.shopee.com.br/2VtfskvhET"
+      }
     }
   },
   "slots": {
@@ -23454,7 +23480,8 @@
     "2026-11-30:15:10": "1755681505:58269499294",
     "2026-11-30:15:20": "1756298054:58256179175",
     "2026-11-30:15:30": "1566977006:58203749906",
-    "2026-11-30:15:40": "324642050:22792570787"
+    "2026-11-30:15:40": "324642050:22792570787",
+    "2026-11-30:15:50": "1147903950:44553066762"
   },
-  "cursor": 17
+  "cursor": 2
 }

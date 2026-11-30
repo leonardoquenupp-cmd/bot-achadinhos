@@ -22504,9 +22504,9 @@
       "messageId": 1124
     },
     "1147903950:44553066762": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:15:50",
-      "at": "2026-11-30T18:52:32.628Z",
+      "at": "2026-11-30T18:52:35.692Z",
       "fingerprint": [
         "regata",
         "feminina",
@@ -22527,7 +22527,8 @@
       "receipt": {
         "captionHash": "090735bc6a79d00200063285f41f4c4242c5b5dedd3385e6d0b13f69f5c9a2ab",
         "affiliateLink": "https://s.shopee.com.br/2VtfskvhET"
-      }
+      },
+      "messageId": 1125
     }
   },
   "slots": {

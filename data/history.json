@@ -21598,9 +21598,9 @@
       "messageId": 1089
     },
     "325091759:58253791872": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:22:40",
-      "at": "2026-11-30T01:41:44.475Z",
+      "at": "2026-11-30T01:41:47.073Z",
       "fingerprint": [
         "combo",
         "camiseta",
@@ -21621,7 +21621,8 @@
       "receipt": {
         "captionHash": "4ee0a59b8ae8cd13ebbdd308cc5eab54bb1007070e39e38f3556b7e478fdf1d0",
         "affiliateLink": "https://s.shopee.com.br/7Kyw2LDzzZ"
-      }
+      },
+      "messageId": 1090
     }
   },
   "slots": {

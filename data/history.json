@@ -22660,6 +22660,38 @@
         "affiliateLink": "https://s.shopee.com.br/70M5LEUAQj"
       },
       "messageId": 1130
+    },
+    "1760899979:58268533339": {
+      "status": "pending",
+      "slot": "2026-11-30:18:40",
+      "at": "2026-11-30T21:41:40.531Z",
+      "fingerprint": [
+        "cabo",
+        "usb",
+        "240w",
+        "carregamento",
+        "super",
+        "rapido",
+        "iphone",
+        "samsung",
+        "a15",
+        "a16",
+        "a56",
+        "a07",
+        "a17",
+        "s24",
+        "xiaomi",
+        "redmi",
+        "14c"
+      ],
+      "imageIdentity": "/file/br-11134207-820m1-mtc8k4gyo1ky98",
+      "family": "cabo-usb",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "a84afbd74f5a1a8d79a774b3f0ce23d8ecabe86edbc9eaa0cd962180a9fc5b22",
+        "affiliateLink": "https://s.shopee.com.br/AUvxZnRxjn"
+      }
     }
   },
   "slots": {
@@ -23618,7 +23650,8 @@
     "2026-11-30:17:10": "606255024:58251702956",
     "2026-11-30:17:20": "1127030290:23098648575",
     "2026-11-30:17:30": "1445936348:23293613884",
-    "2026-11-30:17:40": "1521733034:58205873852"
+    "2026-11-30:17:40": "1521733034:58205873852",
+    "2026-11-30:18:40": "1760899979:58268533339"
   },
-  "cursor": 16
+  "cursor": 1
 }

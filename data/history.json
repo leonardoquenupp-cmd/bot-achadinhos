@@ -22772,6 +22772,32 @@
         "affiliateLink": "https://s.shopee.com.br/5qA9PgvtDz"
       },
       "messageId": 1134
+    },
+    "564429563:9495737745": {
+      "status": "pending",
+      "slot": "2026-11-30:19:20",
+      "at": "2026-11-30T22:22:09.080Z",
+      "fingerprint": [
+        "sapatenis",
+        "casual",
+        "masculino",
+        "sapato",
+        "esportivo",
+        "tenis",
+        "confortavel",
+        "ideal",
+        "trabalho",
+        "festas",
+        "casamentos"
+      ],
+      "imageIdentity": "/file/314c8defe81bf73489f3c051677941c1",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "4ce265dd65d3c4b6ee7ce50221e03cb8cd823c61fe46402d6db19ac342bc6278",
+        "affiliateLink": "https://s.shopee.com.br/5VXHK0Fa4w"
+      }
     }
   },
   "slots": {
@@ -23734,7 +23760,8 @@
     "2026-11-30:18:40": "1760899979:58268533339",
     "2026-11-30:18:50": "1398191070:29028867072",
     "2026-11-30:19:00": "811034337:23796064307",
-    "2026-11-30:19:10": "1604777172:53155312119"
+    "2026-11-30:19:10": "1604777172:53155312119",
+    "2026-11-30:19:20": "564429563:9495737745"
   },
-  "cursor": 8
+  "cursor": 11
 }

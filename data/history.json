@@ -21871,6 +21871,32 @@
         "affiliateLink": "https://s.shopee.com.br/qlTOOPfnI"
       },
       "messageId": 1100
+    },
+    "409164022:58259845662": {
+      "status": "pending",
+      "slot": "2026-11-30:09:50",
+      "at": "2026-11-30T12:52:03.281Z",
+      "fingerprint": [
+        "unidades",
+        "filtro",
+        "universal",
+        "booster",
+        "torneira",
+        "rotativa",
+        "remover",
+        "cloro",
+        "purificador",
+        "agua",
+        "cozinha"
+      ],
+      "imageIdentity": "/file/br-11134207-820ll-mnn3rjcbkbuo0f",
+      "family": "unidades-filtro",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7596dd9d1c3d3e67683385b8ce61a1333d4d4e07a15c1641f3535bdac0eb263e",
+        "affiliateLink": "https://s.shopee.com.br/70M6lkqPrB"
+      }
     }
   },
   "slots": {
@@ -22799,7 +22825,8 @@
     "2026-11-30:08:50": "898761179:58206236149",
     "2026-11-30:09:20": "240923659:54456408163",
     "2026-11-30:09:30": "1368787663:20298028495",
-    "2026-11-30:09:40": "1866023234:58267143317"
+    "2026-11-30:09:40": "1866023234:58267143317",
+    "2026-11-30:09:50": "409164022:58259845662"
   },
-  "cursor": 16
+  "cursor": 17
 }

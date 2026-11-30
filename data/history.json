@@ -22853,9 +22853,9 @@
       "messageId": 1137
     },
     "1074025557:23499011933": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:20:50",
-      "at": "2026-11-30T23:52:15.525Z",
+      "at": "2026-11-30T23:52:17.668Z",
       "fingerprint": [
         "suporte",
         "magnetico",
@@ -22876,7 +22876,8 @@
       "receipt": {
         "captionHash": "39ecabc152a0f3b892a856bcd42991f77375a119e8d65ef47806e9e83dd6e52e",
         "affiliateLink": "https://s.shopee.com.br/LpBVnlXH7"
-      }
+      },
+      "messageId": 1138
     }
   },
   "slots": {

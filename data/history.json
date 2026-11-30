@@ -21847,9 +21847,9 @@
       "messageId": 1099
     },
     "1866023234:58267143317": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:09:40",
-      "at": "2026-11-30T12:41:54.775Z",
+      "at": "2026-11-30T12:41:57.601Z",
       "fingerprint": [
         "tenis",
         "academia",
@@ -21869,7 +21869,8 @@
       "receipt": {
         "captionHash": "1622b697751961d1f9f656d353203636d2095fcb7014b6ba5e20d1766b2378fe",
         "affiliateLink": "https://s.shopee.com.br/qlTOOPfnI"
-      }
+      },
+      "messageId": 1100
     }
   },
   "slots": {

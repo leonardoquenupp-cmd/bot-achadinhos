@@ -22145,9 +22145,9 @@
       "messageId": 1110
     },
     "1869983290:58215862625": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:12:00",
-      "at": "2026-11-30T15:02:10.149Z",
+      "at": "2026-11-30T15:02:12.980Z",
       "fingerprint": [
         "tenis",
         "tesla",
@@ -22164,7 +22164,8 @@
       "receipt": {
         "captionHash": "91f200629b00c7a32b771a0b07d1515d390520c0d8600af3a8e58207478058d2",
         "affiliateLink": "https://s.shopee.com.br/5VXHoDg4Je"
-      }
+      },
+      "messageId": 1111
     }
   },
   "slots": {

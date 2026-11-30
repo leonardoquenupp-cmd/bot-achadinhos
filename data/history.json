@@ -21820,6 +21820,30 @@
         "affiliateLink": "https://s.shopee.com.br/5fqhXi1fD6"
       },
       "messageId": 1098
+    },
+    "1368787663:20298028495": {
+      "status": "pending",
+      "slot": "2026-11-30:09:30",
+      "at": "2026-11-30T12:31:59.947Z",
+      "fingerprint": [
+        "power",
+        "bank",
+        "carregador",
+        "portatil",
+        "000mah",
+        "digital",
+        "compativel",
+        "iphone",
+        "samsung"
+      ],
+      "imageIdentity": "/file/br-11134207-820li-msv16qb1v6km38",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fca39266fd551c21c1fafe01dd934e2a64c9dd3c655ffb0ad5ae41726515a15a",
+        "affiliateLink": "https://s.shopee.com.br/8AY2nVaqTF"
+      }
     }
   },
   "slots": {
@@ -22746,7 +22770,8 @@
     "2026-11-30:08:30": "1483626750:23293978804",
     "2026-11-30:08:40": "412483148:58219535504",
     "2026-11-30:08:50": "898761179:58206236149",
-    "2026-11-30:09:20": "240923659:54456408163"
+    "2026-11-30:09:20": "240923659:54456408163",
+    "2026-11-30:09:30": "1368787663:20298028495"
   },
-  "cursor": 12
+  "cursor": 15
 }

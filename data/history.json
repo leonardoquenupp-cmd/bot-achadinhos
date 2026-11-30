@@ -22350,6 +22350,32 @@
         "affiliateLink": "https://s.shopee.com.br/2LaFgRwKZQ"
       },
       "messageId": 1118
+    },
+    "1246015756:20199249608": {
+      "status": "pending",
+      "slot": "2026-11-30:14:10",
+      "at": "2026-11-30T17:12:26.295Z",
+      "fingerprint": [
+        "tenis",
+        "sapatilha",
+        "masculino",
+        "casual",
+        "aquatico",
+        "trilha",
+        "impermeavel",
+        "solado",
+        "costurado",
+        "elastico",
+        "ajustavel"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lv25ejj4lz1958",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "190515e62ae6a0b20bc327d554f7c7d118f4b30be2e145fc9adf8a95947b9115",
+        "affiliateLink": "https://s.shopee.com.br/9Kjzt30zIp"
+      }
     }
   },
   "slots": {
@@ -23296,7 +23322,8 @@
     "2026-11-30:13:30": "1627969128:58202004642",
     "2026-11-30:13:40": "1620481153:58255641529",
     "2026-11-30:13:50": "1856353080:58266112732",
-    "2026-11-30:14:00": "751256827:58206364649"
+    "2026-11-30:14:00": "751256827:58206364649",
+    "2026-11-30:14:10": "1246015756:20199249608"
   },
-  "cursor": 2
+  "cursor": 4
 }

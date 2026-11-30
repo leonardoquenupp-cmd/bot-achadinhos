@@ -22087,9 +22087,9 @@
       "messageId": 1108
     },
     "1367489513:23293853330": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:11:40",
-      "at": "2026-11-30T14:41:54.157Z",
+      "at": "2026-11-30T14:41:56.600Z",
       "fingerprint": [
         "jogo",
         "palhetas",
@@ -22112,7 +22112,8 @@
       "receipt": {
         "captionHash": "1a584e8d0e87bb6c224ef331c4cdf8a8b0748c0923711dc9476b83da86f39f4d",
         "affiliateLink": "https://s.shopee.com.br/7pvCfNPegP"
-      }
+      },
+      "messageId": 1109
     }
   },
   "slots": {

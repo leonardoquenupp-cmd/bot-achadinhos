@@ -21445,6 +21445,32 @@
         "affiliateLink": "https://s.shopee.com.br/5qA7o9lHHQ"
       },
       "messageId": 1083
+    },
+    "386263059:20797743913": {
+      "status": "pending",
+      "slot": "2026-11-29:21:20",
+      "at": "2026-11-30T00:21:51.184Z",
+      "fingerprint": [
+        "cera",
+        "carnauba",
+        "automotiva",
+        "renove",
+        "120g",
+        "brilho",
+        "profundo",
+        "toque",
+        "liso",
+        "repelencia",
+        "agua"
+      ],
+      "imageIdentity": "/file/br-11134207-820lr-mvc6ysyhpp1da0",
+      "family": "cera-carnauba",
+      "department": "outros",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "980df79e77071952d07aa1e2e7dadfe07a7f9897c414c8cbd371b0549d111ee9",
+        "affiliateLink": "https://s.shopee.com.br/8VAt5uWE0i"
+      }
     }
   },
   "slots": {
@@ -22356,7 +22382,8 @@
     "2026-11-29:20:40": "811879342:20199206047",
     "2026-11-29:20:50": "1840665987:23394999678",
     "2026-11-29:21:00": "238078335:7258027487",
-    "2026-11-29:21:10": "987393610:22892686035"
+    "2026-11-29:21:10": "987393610:22892686035",
+    "2026-11-29:21:20": "386263059:20797743913"
   },
-  "cursor": 13
+  "cursor": 15
 }

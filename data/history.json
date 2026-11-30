@@ -22746,9 +22746,9 @@
       "messageId": 1133
     },
     "1604777172:53155312119": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:19:10",
-      "at": "2026-11-30T22:11:47.804Z",
+      "at": "2026-11-30T22:11:50.336Z",
       "fingerprint": [
         "x15",
         "fone",
@@ -22770,7 +22770,8 @@
       "receipt": {
         "captionHash": "3d9ba3b2a8d48cf67c0a5149b42d15e6075bbf80d8cad020324dd70d56e74f56",
         "affiliateLink": "https://s.shopee.com.br/5qA9PgvtDz"
-      }
+      },
+      "messageId": 1134
     }
   },
   "slots": {

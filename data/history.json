@@ -21976,6 +21976,28 @@
         "affiliateLink": "https://s.shopee.com.br/2Vtcfb7Yk8"
       },
       "messageId": 1104
+    },
+    "438141773:20999848095": {
+      "status": "pending",
+      "slot": "2026-11-30:10:40",
+      "at": "2026-11-30T13:41:20.936Z",
+      "fingerprint": [
+        "conjunto",
+        "alfaiataria",
+        "social",
+        "feminino",
+        "calca",
+        "blusa",
+        "linho"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mcgzccjhlnghb9",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "cfefb5e120804d1720ed4914caaeb7f4cb98951b00bba1cf9083408e3ce1f483",
+        "affiliateLink": "https://s.shopee.com.br/8VAtAfab5v"
+      }
     }
   },
   "slots": {
@@ -22908,7 +22930,8 @@
     "2026-11-30:09:50": "409164022:58259845662",
     "2026-11-30:10:00": "832040275:23096150316",
     "2026-11-30:10:10": "1637952581:22499563905",
-    "2026-11-30:10:20": "1003085235:23798128210"
+    "2026-11-30:10:20": "1003085235:23798128210",
+    "2026-11-30:10:40": "438141773:20999848095"
   },
-  "cursor": 3
+  "cursor": 5
 }

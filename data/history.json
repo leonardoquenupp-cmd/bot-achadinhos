@@ -21952,9 +21952,9 @@
       "messageId": 1103
     },
     "1003085235:23798128210": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:10:20",
-      "at": "2026-11-30T13:21:32.093Z",
+      "at": "2026-11-30T13:21:35.762Z",
       "fingerprint": [
         "torneira",
         "inox",
@@ -21974,7 +21974,8 @@
       "receipt": {
         "captionHash": "84ea4ab074dc30805655ef66dc4df3e4ef6f9b9e41ad4bc7dbf267a4af714eb9",
         "affiliateLink": "https://s.shopee.com.br/2Vtcfb7Yk8"
-      }
+      },
+      "messageId": 1104
     }
   },
   "slots": {

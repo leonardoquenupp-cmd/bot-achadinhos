@@ -22531,9 +22531,9 @@
       "messageId": 1125
     },
     "332059670:54557028525": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:16:50",
-      "at": "2026-11-30T19:52:05.504Z",
+      "at": "2026-11-30T19:52:08.641Z",
       "fingerprint": [
         "chaleira",
         "eletrica",
@@ -22556,7 +22556,8 @@
       "receipt": {
         "captionHash": "479386880a769fa82d16c2b19e671215cfcc20a872af0b121158aa6f8dc6deb1",
         "affiliateLink": "https://s.shopee.com.br/2gD7bn6ueF"
-      }
+      },
+      "messageId": 1126
     }
   },
   "slots": {

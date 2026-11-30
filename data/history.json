@@ -21447,9 +21447,9 @@
       "messageId": 1083
     },
     "386263059:20797743913": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:21:20",
-      "at": "2026-11-30T00:21:51.184Z",
+      "at": "2026-11-30T00:21:54.174Z",
       "fingerprint": [
         "cera",
         "carnauba",
@@ -21470,7 +21470,8 @@
       "receipt": {
         "captionHash": "980df79e77071952d07aa1e2e7dadfe07a7f9897c414c8cbd371b0549d111ee9",
         "affiliateLink": "https://s.shopee.com.br/8VAt5uWE0i"
-      }
+      },
+      "messageId": 1084
     }
   },
   "slots": {

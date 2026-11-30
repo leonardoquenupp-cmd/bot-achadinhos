@@ -21524,9 +21524,9 @@
       "messageId": 1086
     },
     "1494297971:57205646686": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-29:22:10",
-      "at": "2026-11-30T01:11:46.593Z",
+      "at": "2026-11-30T01:11:48.949Z",
       "fingerprint": [
         "fritadeira",
         "air",
@@ -21544,7 +21544,8 @@
       "receipt": {
         "captionHash": "7bd430c5d4d367c9987a6a31f1faf5efde9e5ac91b4872398eb4216054de915f",
         "affiliateLink": "https://s.shopee.com.br/2qWWIkzHlZ"
-      }
+      },
+      "messageId": 1087
     }
   },
   "slots": {

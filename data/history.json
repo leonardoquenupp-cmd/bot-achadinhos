@@ -22851,6 +22851,32 @@
         "affiliateLink": "https://s.shopee.com.br/9Kk1QXBj8b"
       },
       "messageId": 1137
+    },
+    "1074025557:23499011933": {
+      "status": "pending",
+      "slot": "2026-11-30:20:50",
+      "at": "2026-11-30T23:52:15.525Z",
+      "fingerprint": [
+        "suporte",
+        "magnetico",
+        "360",
+        "dobravel",
+        "celular",
+        "succao",
+        "vacuo",
+        "forte",
+        "carro",
+        "mesa",
+        "parede"
+      ],
+      "imageIdentity": "/file/sg-11134201-824gc-mfprp3yzdrm497",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "39ecabc152a0f3b892a856bcd42991f77375a119e8d65ef47806e9e83dd6e52e",
+        "affiliateLink": "https://s.shopee.com.br/LpBVnlXH7"
+      }
     }
   },
   "slots": {
@@ -23816,7 +23842,8 @@
     "2026-11-30:19:10": "1604777172:53155312119",
     "2026-11-30:19:20": "564429563:9495737745",
     "2026-11-30:19:30": "1537151130:58250157929",
-    "2026-11-30:20:30": "1259086167:22793522469"
+    "2026-11-30:20:30": "1259086167:22793522469",
+    "2026-11-30:20:50": "1074025557:23499011933"
   },
-  "cursor": 17
+  "cursor": 2
 }

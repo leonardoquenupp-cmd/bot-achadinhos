@@ -22744,6 +22744,33 @@
         "affiliateLink": "https://s.shopee.com.br/3B9OCi50dI"
       },
       "messageId": 1133
+    },
+    "1604777172:53155312119": {
+      "status": "pending",
+      "slot": "2026-11-30:19:10",
+      "at": "2026-11-30T22:11:47.804Z",
+      "fingerprint": [
+        "x15",
+        "fone",
+        "ouvido",
+        "jogos",
+        "bluetooth",
+        "tws",
+        "stereo",
+        "ultra",
+        "baixa",
+        "latency",
+        "gaming",
+        "headset"
+      ],
+      "imageIdentity": "/file/cn-11134207-820l4-mu3b61m8txq9aa",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "3d9ba3b2a8d48cf67c0a5149b42d15e6075bbf80d8cad020324dd70d56e74f56",
+        "affiliateLink": "https://s.shopee.com.br/5qA9PgvtDz"
+      }
     }
   },
   "slots": {
@@ -23705,7 +23732,8 @@
     "2026-11-30:17:40": "1521733034:58205873852",
     "2026-11-30:18:40": "1760899979:58268533339",
     "2026-11-30:18:50": "1398191070:29028867072",
-    "2026-11-30:19:00": "811034337:23796064307"
+    "2026-11-30:19:00": "811034337:23796064307",
+    "2026-11-30:19:10": "1604777172:53155312119"
   },
-  "cursor": 5
+  "cursor": 8
 }

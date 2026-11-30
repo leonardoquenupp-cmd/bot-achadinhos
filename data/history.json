@@ -22224,9 +22224,9 @@
       "messageId": 1113
     },
     "296363855:40522858975": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:13:20",
-      "at": "2026-11-30T16:22:16.607Z",
+      "at": "2026-11-30T16:22:19.389Z",
       "fingerprint": [
         "tapete",
         "felpudo",
@@ -22245,7 +22245,8 @@
       "receipt": {
         "captionHash": "1cc50c72ddd12af1b1c55204a112be3f3567360dd30bba47f57494a9f7396ba2",
         "affiliateLink": "https://s.shopee.com.br/1LhiZPlM4p"
-      }
+      },
+      "messageId": 1114
     }
   },
   "slots": {

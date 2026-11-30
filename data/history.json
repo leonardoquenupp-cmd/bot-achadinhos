@@ -21596,6 +21596,32 @@
         "affiliateLink": "https://s.shopee.com.br/7AfVyJ5OWl"
       },
       "messageId": 1089
+    },
+    "325091759:58253791872": {
+      "status": "pending",
+      "slot": "2026-11-29:22:40",
+      "at": "2026-11-30T01:41:44.475Z",
+      "fingerprint": [
+        "combo",
+        "camiseta",
+        "feminina",
+        "long",
+        "dry",
+        "fit",
+        "baby",
+        "look",
+        "yoga",
+        "crossfit",
+        "crosfiteira"
+      ],
+      "imageIdentity": "/file/br-11134207-820mb-mqpmozx6dwjl9f",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "4ee0a59b8ae8cd13ebbdd308cc5eab54bb1007070e39e38f3556b7e478fdf1d0",
+        "affiliateLink": "https://s.shopee.com.br/7Kyw2LDzzZ"
+      }
     }
   },
   "slots": {
@@ -22513,7 +22539,8 @@
     "2026-11-29:21:40": "1005323812:22699456902",
     "2026-11-29:22:10": "1494297971:57205646686",
     "2026-11-29:22:20": "1175999222:58210105679",
-    "2026-11-29:22:30": "865315775:23395158497"
+    "2026-11-29:22:30": "865315775:23395158497",
+    "2026-11-29:22:40": "325091759:58253791872"
   },
-  "cursor": 10
+  "cursor": 11
 }

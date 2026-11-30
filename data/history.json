@@ -21570,6 +21570,31 @@
         "affiliateLink": "https://s.shopee.com.br/7fblvNu39Q"
       },
       "messageId": 1088
+    },
+    "865315775:23395158497": {
+      "status": "pending",
+      "slot": "2026-11-29:22:30",
+      "at": "2026-11-30T01:32:11.109Z",
+      "fingerprint": [
+        "cabo",
+        "tipo",
+        "carregador",
+        "usb",
+        "ultra",
+        "rapido",
+        "reforcado",
+        "metros",
+        "anti",
+        "quebra"
+      ],
+      "imageIdentity": "/file/br-11134207-820lj-mra4vfqyy49175",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "56ec0bdff674f8bcb38948cc18d3b3ad290020d7b4f4fdc1bf40f490452afbf9",
+        "affiliateLink": "https://s.shopee.com.br/7AfVyJ5OWl"
+      }
     }
   },
   "slots": {
@@ -22486,7 +22511,8 @@
     "2026-11-29:21:30": "471432321:50205584073",
     "2026-11-29:21:40": "1005323812:22699456902",
     "2026-11-29:22:10": "1494297971:57205646686",
-    "2026-11-29:22:20": "1175999222:58210105679"
+    "2026-11-29:22:20": "1175999222:58210105679",
+    "2026-11-29:22:30": "865315775:23395158497"
   },
-  "cursor": 7
+  "cursor": 10
 }

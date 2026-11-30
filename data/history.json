@@ -22085,6 +22085,34 @@
         "affiliateLink": "https://s.shopee.com.br/5LDsfBQxGD"
       },
       "messageId": 1108
+    },
+    "1367489513:23293853330": {
+      "status": "pending",
+      "slot": "2026-11-30:11:40",
+      "at": "2026-11-30T14:41:54.157Z",
+      "fingerprint": [
+        "jogo",
+        "palhetas",
+        "limpador",
+        "parabrisa",
+        "silicone",
+        "chuva",
+        "gol",
+        "fox",
+        "polo",
+        "virtus",
+        "nivus",
+        "cros",
+        "parati"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m7qsqzn75w76fa",
+      "family": "jogo-palhetas",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "1a584e8d0e87bb6c224ef331c4cdf8a8b0748c0923711dc9476b83da86f39f4d",
+        "affiliateLink": "https://s.shopee.com.br/7pvCfNPegP"
+      }
     }
   },
   "slots": {
@@ -23021,7 +23049,8 @@
     "2026-11-30:10:40": "438141773:20999848095",
     "2026-11-30:10:50": "1333163329:58265721230",
     "2026-11-30:11:00": "1509822171:58269002597",
-    "2026-11-30:11:20": "1273515080:22494524620"
+    "2026-11-30:11:20": "1273515080:22494524620",
+    "2026-11-30:11:40": "1367489513:23293853330"
   },
-  "cursor": 12
+  "cursor": 15
 }

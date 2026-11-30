@@ -21745,6 +21745,28 @@
         "affiliateLink": "https://s.shopee.com.br/6L6ORnh6Rp"
       },
       "messageId": 1095
+    },
+    "412483148:58219535504": {
+      "status": "pending",
+      "slot": "2026-11-30:08:40",
+      "at": "2026-11-30T11:41:48.226Z",
+      "fingerprint": [
+        "suporte",
+        "tag",
+        "veicular",
+        "brisa",
+        "sem",
+        "parar",
+        "conectcar"
+      ],
+      "imageIdentity": "/file/br-11134207-820l5-mtsibcdll0qq46",
+      "family": "suporte-tag",
+      "department": "outros",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "4e14d8d4d4f10a17a4e52771cfa15c34a06ab15361182aa218cc05fba63a68d9",
+        "affiliateLink": "https://s.shopee.com.br/114sA7USb3"
+      }
     }
   },
   "slots": {
@@ -22668,7 +22690,8 @@
     "2026-11-30:08:00": "1374236048:58264114760",
     "2026-11-30:08:10": "1289216526:28758577108",
     "2026-11-30:08:20": "1584688386:20198263323",
-    "2026-11-30:08:30": "1483626750:23293978804"
+    "2026-11-30:08:30": "1483626750:23293978804",
+    "2026-11-30:08:40": "412483148:58219535504"
   },
-  "cursor": 8
+  "cursor": 9
 }

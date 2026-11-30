@@ -21721,6 +21721,29 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ6sZXPtX"
       },
       "messageId": 1094
+    },
+    "1483626750:23293978804": {
+      "status": "pending",
+      "slot": "2026-11-30:08:30",
+      "at": "2026-11-30T11:32:09.613Z",
+      "fingerprint": [
+        "calca",
+        "pantalona",
+        "linho",
+        "cinto",
+        "fake",
+        "cintura",
+        "alta",
+        "bolsos"
+      ],
+      "imageIdentity": "/file/br-11134207-820lo-mmnkmlovsk5j27",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b161fdc77f88f22627f3ae5c6ef9def1c02423b0f8367f81854963c089971f49",
+        "affiliateLink": "https://s.shopee.com.br/6L6ORnh6Rp"
+      }
     }
   },
   "slots": {
@@ -22643,7 +22666,8 @@
     "2026-11-29:22:50": "1177319319:23497385891",
     "2026-11-30:08:00": "1374236048:58264114760",
     "2026-11-30:08:10": "1289216526:28758577108",
-    "2026-11-30:08:20": "1584688386:20198263323"
+    "2026-11-30:08:20": "1584688386:20198263323",
+    "2026-11-30:08:30": "1483626750:23293978804"
   },
-  "cursor": 5
+  "cursor": 8
 }

@@ -21399,6 +21399,28 @@
         "affiliateLink": "https://s.shopee.com.br/1qdzhyKkfv"
       },
       "messageId": 1081
+    },
+    "238078335:7258027487": {
+      "status": "pending",
+      "slot": "2026-11-29:21:00",
+      "at": "2026-11-30T00:01:59.212Z",
+      "fingerprint": [
+        "peliculas",
+        "vidro",
+        "iphone",
+        "todos",
+        "modelos",
+        "ios",
+        "max"
+      ],
+      "imageIdentity": "/file/br-11134207-820lt-mw07m0likoozfc",
+      "family": "peliculas-vidro",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "f261a8201f1f09c38140ecd0cd2f2cc0ca15fea2ce39e113dfb69eb9c8002721",
+        "affiliateLink": "https://s.shopee.com.br/60TY5y9giH"
+      }
     }
   },
   "slots": {
@@ -22308,7 +22330,8 @@
     "2026-11-29:20:10": "1522265240:18698152309",
     "2026-11-29:20:20": "1334945356:41573420120",
     "2026-11-29:20:40": "811879342:20199206047",
-    "2026-11-29:20:50": "1840665987:23394999678"
+    "2026-11-29:20:50": "1840665987:23394999678",
+    "2026-11-29:21:00": "238078335:7258027487"
   },
-  "cursor": 8
+  "cursor": 10
 }

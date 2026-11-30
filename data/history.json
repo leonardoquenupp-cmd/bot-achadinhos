@@ -21522,6 +21522,29 @@
         "affiliateLink": "https://s.shopee.com.br/4LLJvrK1SL"
       },
       "messageId": 1086
+    },
+    "1494297971:57205646686": {
+      "status": "pending",
+      "slot": "2026-11-29:22:10",
+      "at": "2026-11-30T01:11:46.593Z",
+      "fingerprint": [
+        "fritadeira",
+        "air",
+        "fryer",
+        "itatiaia",
+        "litros",
+        "127v",
+        "sem",
+        "oleo"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mk41p3nwui9tca",
+      "family": "fritadeira-air",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7bd430c5d4d367c9987a6a31f1faf5efde9e5ac91b4872398eb4216054de915f",
+        "affiliateLink": "https://s.shopee.com.br/2qWWIkzHlZ"
+      }
     }
   },
   "slots": {
@@ -22436,7 +22459,8 @@
     "2026-11-29:21:10": "987393610:22892686035",
     "2026-11-29:21:20": "386263059:20797743913",
     "2026-11-29:21:30": "471432321:50205584073",
-    "2026-11-29:21:40": "1005323812:22699456902"
+    "2026-11-29:21:40": "1005323812:22699456902",
+    "2026-11-29:22:10": "1494297971:57205646686"
   },
-  "cursor": 2
+  "cursor": 5
 }

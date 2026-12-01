@@ -23873,9 +23873,9 @@
       "messageId": 1175
     },
     "1171941844:46667420780": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:16:40",
-      "at": "2026-12-01T19:41:54.693Z",
+      "at": "2026-12-01T19:41:57.687Z",
       "fingerprint": [
         "powerbank",
         "novo",
@@ -23898,7 +23898,8 @@
       "receipt": {
         "captionHash": "6c098421a0616aed68104bc2d595fcc2310b211ff81effc1b4302c724f551c7e",
         "affiliateLink": "https://s.shopee.com.br/6AmzeiNmZQ"
-      }
+      },
+      "messageId": 1176
     }
   },
   "slots": {

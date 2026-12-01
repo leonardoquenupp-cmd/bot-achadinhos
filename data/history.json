@@ -23203,6 +23203,31 @@
         "affiliateLink": "https://s.shopee.com.br/4fyDZg8JkP"
       },
       "messageId": 1150
+    },
+    "430146238:23099658391": {
+      "status": "pending",
+      "slot": "2026-12-01:09:50",
+      "at": "2026-12-01T12:51:31.821Z",
+      "fingerprint": [
+        "ganchos",
+        "adesivos",
+        "varao",
+        "cortina",
+        "que",
+        "nao",
+        "precisa",
+        "furar",
+        "suporte",
+        "parede"
+      ],
+      "imageIdentity": "/file/sg-11134201-825ax-ms4e8xuwkhza09",
+      "family": "ganchos-adesivos",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "a88f753d58a109e6676cc3fd3d9de808ba5a17c4eace285ae54e172d5a7e7e1a",
+        "affiliateLink": "https://s.shopee.com.br/8KrSuHKhsG"
+      }
     }
   },
   "slots": {
@@ -24181,7 +24206,8 @@
     "2026-12-01:08:20": "453420996:29042426965",
     "2026-12-01:08:30": "1883939804:40883119882",
     "2026-12-01:09:20": "1062544851:58217401385",
-    "2026-12-01:09:40": "1371998281:23294401445"
+    "2026-12-01:09:40": "1371998281:23294401445",
+    "2026-12-01:09:50": "430146238:23099658391"
   },
-  "cursor": 14
+  "cursor": 16
 }

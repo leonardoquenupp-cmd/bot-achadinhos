@@ -23074,9 +23074,9 @@
       "messageId": 1145
     },
     "1177319319:58257139840": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:08:10",
-      "at": "2026-12-01T11:11:38.768Z",
+      "at": "2026-12-01T11:11:41.230Z",
       "fingerprint": [
         "compressor",
         "portatil",
@@ -23098,7 +23098,8 @@
       "receipt": {
         "captionHash": "416ac366a6ae6142565a369d646a96dc1e8bbfd94c4105964dd8006644ec550d",
         "affiliateLink": "https://s.shopee.com.br/9pgGpGBMzo"
-      }
+      },
+      "messageId": 1146
     }
   },
   "slots": {

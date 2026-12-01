@@ -23786,6 +23786,34 @@
         "affiliateLink": "https://s.shopee.com.br/2qWWeg0HlT"
       },
       "messageId": 1172
+    },
+    "838651758:57957265444": {
+      "status": "pending",
+      "slot": "2026-12-01:15:40",
+      "at": "2026-12-01T18:41:17.273Z",
+      "fingerprint": [
+        "senbenbao",
+        "fones",
+        "ouvido",
+        "bluetooth",
+        "q10",
+        "novos",
+        "conjunto",
+        "duplo",
+        "enc",
+        "cancelamento",
+        "ruido",
+        "bateria",
+        "longa"
+      ],
+      "imageIdentity": "/file/sg-11134201-82609-mlvn4us2rzt137",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "90bfdedba882420bcdb1059a4c4984bde0509e1fecb202ad5bf4b3fc5550a077",
+        "affiliateLink": "https://s.shopee.com.br/1BOLSfsNsZ"
+      }
     }
   },
   "slots": {
@@ -24786,7 +24814,8 @@
     "2026-12-01:15:00": "1526576446:53616416772",
     "2026-12-01:15:10": "369083764:8007966844",
     "2026-12-01:15:20": "1760490898:58216221817",
-    "2026-12-01:15:30": "307449273:19698143966"
+    "2026-12-01:15:30": "307449273:19698143966",
+    "2026-12-01:15:40": "838651758:57957265444"
   },
-  "cursor": 2
+  "cursor": 4
 }

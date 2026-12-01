@@ -23100,6 +23100,31 @@
         "affiliateLink": "https://s.shopee.com.br/9pgGpGBMzo"
       },
       "messageId": 1146
+    },
+    "453420996:29042426965": {
+      "status": "pending",
+      "slot": "2026-12-01:08:20",
+      "at": "2026-12-01T11:21:28.530Z",
+      "fingerprint": [
+        "vestido",
+        "midi",
+        "linho",
+        "feminino",
+        "elegante",
+        "casual",
+        "alfaiataria",
+        "bolsos",
+        "laterais",
+        "atemporal"
+      ],
+      "imageIdentity": "/file/br-11134207-820lm-mnn3ubx5q1og78",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "8954b330762211cde779d757494990c3cf3a87bf5c05733770c46369ace4e8d5",
+        "affiliateLink": "https://s.shopee.com.br/8AY2m3brlp"
+      }
     }
   },
   "slots": {
@@ -24074,7 +24099,8 @@
     "2026-11-30:22:40": "832040275:23091546001",
     "2026-11-30:22:50": "507645665:23194055670",
     "2026-12-01:08:00": "1607577276:23799171599",
-    "2026-12-01:08:10": "1177319319:58257139840"
+    "2026-12-01:08:10": "1177319319:58257139840",
+    "2026-12-01:08:20": "453420996:29042426965"
   },
-  "cursor": 5
+  "cursor": 8
 }

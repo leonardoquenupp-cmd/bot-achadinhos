@@ -24192,6 +24192,28 @@
         "affiliateLink": "https://s.shopee.com.br/8KrShD4nKj"
       },
       "messageId": 1187
+    },
+    "1091963030:43410928108": {
+      "status": "pending",
+      "slot": "2026-12-01:19:20",
+      "at": "2026-12-01T22:22:08.544Z",
+      "fingerprint": [
+        "vestido",
+        "midi",
+        "regata",
+        "fenda",
+        "lateral",
+        "canelado",
+        "feminino"
+      ],
+      "imageIdentity": "/file/br-11134207-820me-mobvutqdf9qbdb",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "6cdafc566d7aa45242d2616d81c9da3abb20d2cc6e18a32126ced31cdb5f7267",
+        "affiliateLink": "https://s.shopee.com.br/3LSnbastTA"
+      }
     }
   },
   "slots": {
@@ -25207,7 +25229,8 @@
     "2026-12-01:18:40": "625559139:23294797242",
     "2026-12-01:18:50": "1446748153:23398189306",
     "2026-12-01:19:00": "1658165638:58267793785",
-    "2026-12-01:19:10": "302406941:23607260615"
+    "2026-12-01:19:10": "302406941:23607260615",
+    "2026-12-01:19:20": "1091963030:43410928108"
   },
-  "cursor": 4
+  "cursor": 7
 }

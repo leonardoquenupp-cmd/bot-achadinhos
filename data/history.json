@@ -23495,6 +23495,31 @@
         "affiliateLink": "https://s.shopee.com.br/9Kk045wzwb"
       },
       "messageId": 1161
+    },
+    "1661007426:58267485793": {
+      "status": "pending",
+      "slot": "2026-12-01:13:10",
+      "at": "2026-12-01T16:11:43.687Z",
+      "fingerprint": [
+        "potes",
+        "mantimentos",
+        "vidro",
+        "hermeticos",
+        "tampa",
+        "bambu",
+        "alta",
+        "resistencia",
+        "epsilon",
+        "transparente"
+      ],
+      "imageIdentity": "/file/br-11134207-820ld-mso4uf7pu0p11c",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "355719594815414031f0b39ff48ea235667afc5a37749f2af97c4a7c2cf381a1",
+        "affiliateLink": "https://s.shopee.com.br/2qWY2adzQc"
+      }
     }
   },
   "slots": {
@@ -24484,7 +24509,8 @@
     "2026-12-01:11:40": "1022889520:29058857695",
     "2026-12-01:11:50": "1097148583:23298100712",
     "2026-12-01:12:00": "1236031003:40276461675",
-    "2026-12-01:13:00": "1930975536:58268896831"
+    "2026-12-01:13:00": "1930975536:58268896831",
+    "2026-12-01:13:10": "1661007426:58267485793"
   },
-  "cursor": 6
+  "cursor": 9
 }

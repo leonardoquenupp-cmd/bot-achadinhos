@@ -23205,9 +23205,9 @@
       "messageId": 1150
     },
     "430146238:23099658391": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:09:50",
-      "at": "2026-12-01T12:51:31.821Z",
+      "at": "2026-12-01T12:51:34.766Z",
       "fingerprint": [
         "ganchos",
         "adesivos",
@@ -23227,7 +23227,8 @@
       "receipt": {
         "captionHash": "a88f753d58a109e6676cc3fd3d9de808ba5a17c4eace285ae54e172d5a7e7e1a",
         "affiliateLink": "https://s.shopee.com.br/8KrSuHKhsG"
-      }
+      },
+      "messageId": 1151
     }
   },
   "slots": {

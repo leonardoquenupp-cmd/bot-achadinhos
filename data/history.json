@@ -23411,6 +23411,32 @@
         "affiliateLink": "https://s.shopee.com.br/AAJ7DD4fDB"
       },
       "messageId": 1158
+    },
+    "1097148583:23298100712": {
+      "status": "pending",
+      "slot": "2026-12-01:11:50",
+      "at": "2026-12-01T14:52:08.145Z",
+      "fingerprint": [
+        "protetor",
+        "sapato",
+        "impermeavel",
+        "silicone",
+        "capa",
+        "chuva",
+        "tenis",
+        "colorido",
+        "unisex",
+        "joven",
+        "adulto"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m4cwg1jdhpv913",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "c464558633e1a8aa27ee83da1cfdad2dff38378589d30a08406526be23c2ac70",
+        "affiliateLink": "https://s.shopee.com.br/114rxj6JUr"
+      }
     }
   },
   "slots": {
@@ -24397,7 +24423,8 @@
     "2026-12-01:11:10": "238078335:19077759813",
     "2026-12-01:11:20": "1040937017:51905027232",
     "2026-12-01:11:30": "346352973:22298759200",
-    "2026-12-01:11:40": "1022889520:29058857695"
+    "2026-12-01:11:40": "1022889520:29058857695",
+    "2026-12-01:11:50": "1097148583:23298100712"
   },
-  "cursor": 15
+  "cursor": 0
 }

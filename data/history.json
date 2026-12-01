@@ -24236,6 +24236,32 @@
         "affiliateLink": "https://s.shopee.com.br/7VIM991vpb"
       },
       "messageId": 1189
+    },
+    "1731657310:58204057552": {
+      "status": "pending",
+      "slot": "2026-12-01:20:30",
+      "at": "2026-12-01T23:31:59.062Z",
+      "fingerprint": [
+        "marmitas",
+        "travas",
+        "900ml",
+        "bpafree",
+        "pote",
+        "plastico",
+        "freezer",
+        "microondas",
+        "fitness",
+        "refeicao",
+        "alimento"
+      ],
+      "imageIdentity": "/file/br-11134207-820lu-mll8f3buh347a6",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "72c5978038fa0802c749a4cc66b338b820faacf9f50a516e904f3b4b62c96861",
+        "affiliateLink": "https://s.shopee.com.br/3g5geziHmM"
+      }
     }
   },
   "slots": {
@@ -25253,7 +25279,8 @@
     "2026-12-01:19:00": "1658165638:58267793785",
     "2026-12-01:19:10": "302406941:23607260615",
     "2026-12-01:19:20": "1091963030:43410928108",
-    "2026-12-01:20:20": "1572491828:22094298275"
+    "2026-12-01:20:20": "1572491828:22094298275",
+    "2026-12-01:20:30": "1731657310:58204057552"
   },
-  "cursor": 10
+  "cursor": 13
 }

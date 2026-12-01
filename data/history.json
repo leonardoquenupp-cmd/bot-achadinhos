@@ -23653,6 +23653,28 @@
         "affiliateLink": "https://s.shopee.com.br/1LhlvVrgnJ"
       },
       "messageId": 1167
+    },
+    "397644531:58261874519": {
+      "status": "pending",
+      "slot": "2026-12-01:14:50",
+      "at": "2026-12-01T17:51:37.226Z",
+      "fingerprint": [
+        "cartao",
+        "memoria",
+        "micro",
+        "celular",
+        "camera",
+        "drone",
+        "classe"
+      ],
+      "imageIdentity": "/file/br-11134207-820le-mp0v03fulkat2e",
+      "family": "cartao-memoria",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "999b9807da22147e47cc1130a2e64664c1d0f99ab149892ac5d3faf32a4f78d2",
+        "affiliateLink": "https://s.shopee.com.br/2qWWi8fMcl"
+      }
     }
   },
   "slots": {
@@ -24648,7 +24670,8 @@
     "2026-12-01:13:30": "283185672:20397786258",
     "2026-12-01:13:40": "1783515830:58257600358",
     "2026-12-01:13:50": "1415032509:58267993808",
-    "2026-12-01:14:30": "359168917:50858131149"
+    "2026-12-01:14:30": "359168917:50858131149",
+    "2026-12-01:14:50": "397644531:58261874519"
   },
-  "cursor": 6
+  "cursor": 9
 }

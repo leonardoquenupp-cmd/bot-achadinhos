@@ -23258,9 +23258,9 @@
       "messageId": 1152
     },
     "530370669:12096591605": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:10:20",
-      "at": "2026-12-01T13:22:22.308Z",
+      "at": "2026-12-01T13:22:25.121Z",
       "fingerprint": [
         "capa",
         "chuva",
@@ -23281,7 +23281,8 @@
       "receipt": {
         "captionHash": "d1d9007cb1587e7d27c2e30a48617e4f800410fb50efc0fce41398f9b6ffe9ba",
         "affiliateLink": "https://s.shopee.com.br/4fyAKTIkmV"
-      }
+      },
+      "messageId": 1153
     }
   },
   "slots": {

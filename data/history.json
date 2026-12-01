@@ -23676,6 +23676,37 @@
         "affiliateLink": "https://s.shopee.com.br/2qWWi8fMcl"
       },
       "messageId": 1168
+    },
+    "1526576446:53616416772": {
+      "status": "pending",
+      "slot": "2026-12-01:15:00",
+      "at": "2026-12-01T18:01:58.932Z",
+      "fingerprint": [
+        "toalha",
+        "banhao",
+        "gigante",
+        "rosto",
+        "100",
+        "algodao",
+        "alta",
+        "absorcao",
+        "toque",
+        "macio",
+        "aveludada",
+        "enxuga",
+        "bem",
+        "wave",
+        "premier",
+        "habitat"
+      ],
+      "imageIdentity": "/file/br-11134207-820lm-mv3ffh8i3vghf8",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "0768dec16911e111407d6c7bf9cac925c06928f5b6e97d80260304c6c7e98156",
+        "affiliateLink": "https://s.shopee.com.br/6An00iRIew"
+      }
     }
   },
   "slots": {
@@ -24672,7 +24703,8 @@
     "2026-12-01:13:40": "1783515830:58257600358",
     "2026-12-01:13:50": "1415032509:58267993808",
     "2026-12-01:14:30": "359168917:50858131149",
-    "2026-12-01:14:50": "397644531:58261874519"
+    "2026-12-01:14:50": "397644531:58261874519",
+    "2026-12-01:15:00": "1526576446:53616416772"
   },
-  "cursor": 9
+  "cursor": 12
 }

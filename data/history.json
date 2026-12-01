@@ -23017,9 +23017,9 @@
       "messageId": 1143
     },
     "507645665:23194055670": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:22:50",
-      "at": "2026-12-01T01:51:38.587Z",
+      "at": "2026-12-01T01:51:41.552Z",
       "fingerprint": [
         "marmitas",
         "potes",
@@ -23040,7 +23040,8 @@
       "receipt": {
         "captionHash": "841d0c2218f793c10514a23b0153264defd4039c052a53ff988207be0ca896a4",
         "affiliateLink": "https://s.shopee.com.br/3qP3ufkaLf"
-      }
+      },
+      "messageId": 1144
     }
   },
   "slots": {

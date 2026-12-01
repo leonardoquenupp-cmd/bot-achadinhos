@@ -23576,6 +23576,30 @@
         "affiliateLink": "https://s.shopee.com.br/1W1Bw95uz6"
       },
       "messageId": 1164
+    },
+    "1783515830:58257600358": {
+      "status": "pending",
+      "slot": "2026-12-01:13:40",
+      "at": "2026-12-01T16:42:16.570Z",
+      "fingerprint": [
+        "sapatenis",
+        "tenis",
+        "kinit",
+        "masculino",
+        "palmilhas",
+        "gel",
+        "estiloso",
+        "todas",
+        "ocasioes"
+      ],
+      "imageIdentity": "/file/br-11134207-820m1-mm7p9n6pxdl2e4",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "79182ab9838e1684cad932e0073be077c2f28b85f343925c33112269a97be0fe",
+        "affiliateLink": "https://s.shopee.com.br/20xPf93SSk"
+      }
     }
   },
   "slots": {
@@ -24568,7 +24592,8 @@
     "2026-12-01:13:00": "1930975536:58268896831",
     "2026-12-01:13:10": "1661007426:58267485793",
     "2026-12-01:13:20": "1423693653:23398840189",
-    "2026-12-01:13:30": "283185672:20397786258"
+    "2026-12-01:13:30": "283185672:20397786258",
+    "2026-12-01:13:40": "1783515830:58257600358"
   },
-  "cursor": 15
+  "cursor": 0
 }

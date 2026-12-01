@@ -23548,6 +23548,33 @@
         "affiliateLink": "https://s.shopee.com.br/7VIPC20aUW"
       },
       "messageId": 1163
+    },
+    "283185672:20397786258": {
+      "status": "pending",
+      "slot": "2026-12-01:13:30",
+      "at": "2026-12-01T16:32:01.928Z",
+      "fingerprint": [
+        "a31",
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "sem",
+        "fio",
+        "graves",
+        "potentes",
+        "cancelamento",
+        "ruido",
+        "display",
+        "digital"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfy607bb29l07c",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "c035016de94d143ab9d7fb2df398fba8be84cdf86d2bcb6bd45b1df11e55db39",
+        "affiliateLink": "https://s.shopee.com.br/1W1Bw95uz6"
+      }
     }
   },
   "slots": {
@@ -24539,7 +24566,8 @@
     "2026-12-01:12:00": "1236031003:40276461675",
     "2026-12-01:13:00": "1930975536:58268896831",
     "2026-12-01:13:10": "1661007426:58267485793",
-    "2026-12-01:13:20": "1423693653:23398840189"
+    "2026-12-01:13:20": "1423693653:23398840189",
+    "2026-12-01:13:30": "283185672:20397786258"
   },
-  "cursor": 12
+  "cursor": 15
 }

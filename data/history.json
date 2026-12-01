@@ -24056,6 +24056,32 @@
         "affiliateLink": "https://s.shopee.com.br/8VAstVdlGz"
       },
       "messageId": 1182
+    },
+    "1371911195:23093480302": {
+      "status": "pending",
+      "slot": "2026-12-01:18:30",
+      "at": "2026-12-01T21:32:17.781Z",
+      "fingerprint": [
+        "basike",
+        "carregador",
+        "portatil",
+        "power",
+        "bank",
+        "20000mah",
+        "bateria",
+        "externa",
+        "iphone",
+        "samsung",
+        "pow079"
+      ],
+      "imageIdentity": "/file/br-11134207-820l7-mvclbo1ynim94e",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "e9c6dde27cc804e7b21f5603499d9efc3ab5a954c571cc151b9e17a53db5b724",
+        "affiliateLink": "https://s.shopee.com.br/7AfVU75FLS"
+      }
     }
   },
   "slots": {
@@ -25066,7 +25092,8 @@
     "2026-12-01:17:10": "1658165638:58210329086",
     "2026-12-01:17:20": "1097151802:40984146784",
     "2026-12-01:17:30": "441206033:58251974520",
-    "2026-12-01:17:40": "908041635:23398336644"
+    "2026-12-01:17:40": "908041635:23398336644",
+    "2026-12-01:18:30": "1371911195:23093480302"
   },
-  "cursor": 7
+  "cursor": 10
 }

@@ -23150,6 +23150,31 @@
         "affiliateLink": "https://s.shopee.com.br/1qdyxG38o4"
       },
       "messageId": 1148
+    },
+    "1062544851:58217401385": {
+      "status": "pending",
+      "slot": "2026-12-01:09:20",
+      "at": "2026-12-01T12:22:26.862Z",
+      "fingerprint": [
+        "smart",
+        "aiwa",
+        "android",
+        "full",
+        "borda",
+        "ultrafina",
+        "hdr10",
+        "dolby",
+        "audio",
+        "aws"
+      ],
+      "imageIdentity": "/file/sg-11134201-8259y-msmm0pl9fy82a6",
+      "family": "smart-aiwa",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "6b5ab89b241ee2000b99a0455de18433ab30bca0bdda9b02032a1025ccff25ec",
+        "affiliateLink": "https://s.shopee.com.br/1qdz6v35nn"
+      }
     }
   },
   "slots": {
@@ -24126,7 +24151,8 @@
     "2026-12-01:08:00": "1607577276:23799171599",
     "2026-12-01:08:10": "1177319319:58257139840",
     "2026-12-01:08:20": "453420996:29042426965",
-    "2026-12-01:08:30": "1883939804:40883119882"
+    "2026-12-01:08:30": "1883939804:40883119882",
+    "2026-12-01:09:20": "1062544851:58217401385"
   },
-  "cursor": 10
+  "cursor": 12
 }

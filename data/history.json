@@ -23283,6 +23283,30 @@
         "affiliateLink": "https://s.shopee.com.br/4fyAKTIkmV"
       },
       "messageId": 1153
+    },
+    "1239041434:18997669654": {
+      "status": "pending",
+      "slot": "2026-12-01:10:30",
+      "at": "2026-12-01T13:31:28.358Z",
+      "fingerprint": [
+        "conjunto",
+        "alfaiataria",
+        "calca",
+        "pantalona",
+        "colete",
+        "social",
+        "escritorio",
+        "plus",
+        "size"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mh6lnpjrx2x137",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "61230c33d8e094e0fafeef312ec8ad1be2ec000f19dc644a7bfebab9b6a0a0b6",
+        "affiliateLink": "https://s.shopee.com.br/40iTWaOAk8"
+      }
     }
   },
   "slots": {
@@ -24264,7 +24288,8 @@
     "2026-12-01:09:40": "1371998281:23294401445",
     "2026-12-01:09:50": "430146238:23099658391",
     "2026-12-01:10:10": "694125365:23493849040",
-    "2026-12-01:10:20": "530370669:12096591605"
+    "2026-12-01:10:20": "530370669:12096591605",
+    "2026-12-01:10:30": "1239041434:18997669654"
   },
-  "cursor": 1
+  "cursor": 3
 }

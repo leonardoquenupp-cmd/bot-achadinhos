@@ -23128,9 +23128,9 @@
       "messageId": 1147
     },
     "1883939804:40883119882": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:08:30",
-      "at": "2026-12-01T11:32:09.415Z",
+      "at": "2026-12-01T11:32:13.844Z",
       "fingerprint": [
         "nova",
         "placa",
@@ -23148,7 +23148,8 @@
       "receipt": {
         "captionHash": "648e323ce017ac419c24b0a27091dc7ff26e5173ef57d41fa94a8c9469a36bc6",
         "affiliateLink": "https://s.shopee.com.br/1qdyxG38o4"
-      }
+      },
+      "messageId": 1148
     }
   },
   "slots": {

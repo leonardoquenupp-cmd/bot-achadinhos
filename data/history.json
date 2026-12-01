@@ -23735,6 +23735,31 @@
         "affiliateLink": "https://s.shopee.com.br/1LhlqhO40n"
       },
       "messageId": 1170
+    },
+    "1760490898:58216221817": {
+      "status": "pending",
+      "slot": "2026-12-01:15:20",
+      "at": "2026-12-01T18:22:15.269Z",
+      "fingerprint": [
+        "clipes",
+        "cabide",
+        "antiderrapante",
+        "multicolor",
+        "ganchos",
+        "economia",
+        "espaco",
+        "organizacao",
+        "guarda",
+        "roupa"
+      ],
+      "imageIdentity": "/file/sg-11134201-825ak-mrvpcsbuacjl61",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "d38a8451e183927e9c26c793d6d3dd4d564b872f6aa4849660aa4dab9bffee94",
+        "affiliateLink": "https://s.shopee.com.br/1BOLlH6Xur"
+      }
     }
   },
   "slots": {
@@ -24733,7 +24758,8 @@
     "2026-12-01:14:30": "359168917:50858131149",
     "2026-12-01:14:50": "397644531:58261874519",
     "2026-12-01:15:00": "1526576446:53616416772",
-    "2026-12-01:15:10": "369083764:8007966844"
+    "2026-12-01:15:10": "369083764:8007966844",
+    "2026-12-01:15:20": "1760490898:58216221817"
   },
-  "cursor": 15
+  "cursor": 17
 }

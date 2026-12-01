@@ -23902,9 +23902,9 @@
       "messageId": 1176
     },
     "1614843797:58255087763": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:16:50",
-      "at": "2026-12-01T19:52:20.786Z",
+      "at": "2026-12-01T19:52:25.018Z",
       "fingerprint": [
         "manta",
         "sofa",
@@ -23921,7 +23921,8 @@
       "receipt": {
         "captionHash": "3f00fd91e6c81eb51ba0ea4d01872b7f27b9d02ddd6638acf0d28c8f528ece64",
         "affiliateLink": "https://s.shopee.com.br/6fjHzPofE4"
-      }
+      },
+      "messageId": 1177
     }
   },
   "slots": {

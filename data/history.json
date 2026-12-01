@@ -23355,6 +23355,34 @@
         "affiliateLink": "https://s.shopee.com.br/8VAwAmhgVb"
       },
       "messageId": 1156
+    },
+    "346352973:22298759200": {
+      "status": "pending",
+      "slot": "2026-12-01:11:30",
+      "at": "2026-12-01T14:31:48.741Z",
+      "fingerprint": [
+        "escova",
+        "limpeza",
+        "filme",
+        "oleo",
+        "automotivo",
+        "limpador",
+        "vidro",
+        "carro",
+        "brisa",
+        "evita",
+        "chuva",
+        "nevoeiro",
+        "capacidad"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdxt-mcgup18fzck45f",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "34a952bfcabf11f2457e24e656122edd9a6f043b89ce203070392097eeb17c9f",
+        "affiliateLink": "https://s.shopee.com.br/2gD69BsQr9"
+      }
     }
   },
   "slots": {
@@ -24339,7 +24367,8 @@
     "2026-12-01:10:20": "530370669:12096591605",
     "2026-12-01:10:30": "1239041434:18997669654",
     "2026-12-01:11:10": "238078335:19077759813",
-    "2026-12-01:11:20": "1040937017:51905027232"
+    "2026-12-01:11:20": "1040937017:51905027232",
+    "2026-12-01:11:30": "346352973:22298759200"
   },
-  "cursor": 9
+  "cursor": 12
 }

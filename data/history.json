@@ -23788,9 +23788,9 @@
       "messageId": 1172
     },
     "838651758:57957265444": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:15:40",
-      "at": "2026-12-01T18:41:17.273Z",
+      "at": "2026-12-01T18:41:20.205Z",
       "fingerprint": [
         "senbenbao",
         "fones",
@@ -23813,7 +23813,8 @@
       "receipt": {
         "captionHash": "90bfdedba882420bcdb1059a4c4984bde0509e1fecb202ad5bf4b3fc5550a077",
         "affiliateLink": "https://s.shopee.com.br/1BOLSfsNsZ"
-      }
+      },
+      "messageId": 1173
     }
   },
   "slots": {

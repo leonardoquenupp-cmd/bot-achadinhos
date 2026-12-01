@@ -23438,6 +23438,36 @@
         "affiliateLink": "https://s.shopee.com.br/114rxj6JUr"
       },
       "messageId": 1159
+    },
+    "1236031003:40276461675": {
+      "status": "pending",
+      "slot": "2026-12-01:12:00",
+      "at": "2026-12-01T15:02:19.636Z",
+      "fingerprint": [
+        "vestido",
+        "feminino",
+        "midi",
+        "rodado",
+        "evangelico",
+        "detalhes",
+        "botao",
+        "blazer",
+        "fake",
+        "casual",
+        "elegante",
+        "manga",
+        "bufante",
+        "malha",
+        "canelada"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mjssnlzv2ux282",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "0def58183662d5721568d47c286bf155a3f0f4d6aeecebf195ba4d75beef7546",
+        "affiliateLink": "https://s.shopee.com.br/3B9MmBilCK"
+      }
     }
   },
   "slots": {
@@ -24425,7 +24455,8 @@
     "2026-12-01:11:20": "1040937017:51905027232",
     "2026-12-01:11:30": "346352973:22298759200",
     "2026-12-01:11:40": "1022889520:29058857695",
-    "2026-12-01:11:50": "1097148583:23298100712"
+    "2026-12-01:11:50": "1097148583:23298100712",
+    "2026-12-01:12:00": "1236031003:40276461675"
   },
-  "cursor": 0
+  "cursor": 3
 }

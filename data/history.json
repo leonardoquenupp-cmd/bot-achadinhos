@@ -23845,9 +23845,9 @@
       "messageId": 1174
     },
     "1720809462:58203889025": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:16:00",
-      "at": "2026-12-01T19:01:38.392Z",
+      "at": "2026-12-01T19:01:41.472Z",
       "fingerprint": [
         "conjunto",
         "feminino",
@@ -23869,7 +23869,8 @@
       "receipt": {
         "captionHash": "5f3dd7ed7061bff9351d1728df9f84a9f0863952f8eafe700fa283e74a99e629",
         "affiliateLink": "https://s.shopee.com.br/3LSmyUi7rT"
-      }
+      },
+      "messageId": 1175
     }
   },
   "slots": {

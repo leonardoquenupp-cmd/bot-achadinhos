@@ -23176,6 +23176,32 @@
         "affiliateLink": "https://s.shopee.com.br/1qdz6v35nn"
       },
       "messageId": 1149
+    },
+    "1371998281:23294401445": {
+      "status": "pending",
+      "slot": "2026-12-01:09:40",
+      "at": "2026-12-01T12:41:45.433Z",
+      "fingerprint": [
+        "carregador",
+        "portatil",
+        "grande",
+        "50000mah",
+        "30000",
+        "20000",
+        "10000mah",
+        "turbo",
+        "carregamento",
+        "ultrarrapido",
+        "tecno"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mf96kkc9pvd2f2",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "bb545deb3820df4f6d91634864f051d875d3d2ac67b58a305ba44ee61b8c365d",
+        "affiliateLink": "https://s.shopee.com.br/4fyDZg8JkP"
+      }
     }
   },
   "slots": {
@@ -24153,7 +24179,8 @@
     "2026-12-01:08:10": "1177319319:58257139840",
     "2026-12-01:08:20": "453420996:29042426965",
     "2026-12-01:08:30": "1883939804:40883119882",
-    "2026-12-01:09:20": "1062544851:58217401385"
+    "2026-12-01:09:20": "1062544851:58217401385",
+    "2026-12-01:09:40": "1371998281:23294401445"
   },
-  "cursor": 12
+  "cursor": 14
 }

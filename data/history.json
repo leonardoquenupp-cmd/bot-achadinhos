@@ -23601,6 +23601,31 @@
         "affiliateLink": "https://s.shopee.com.br/20xPf93SSk"
       },
       "messageId": 1165
+    },
+    "1415032509:58267993808": {
+      "status": "pending",
+      "slot": "2026-12-01:13:50",
+      "at": "2026-12-01T16:51:33.069Z",
+      "fingerprint": [
+        "vestido",
+        "casual",
+        "jeans",
+        "tencel",
+        "botoes",
+        "bolsos",
+        "mulheres",
+        "moda",
+        "verao",
+        "confortavel"
+      ],
+      "imageIdentity": "/file/br-11134207-820lu-mt0ftram874440",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "87a445625d0b6162e1be8599cd74a3fc338334901e4916d73c37802cf921179e",
+        "affiliateLink": "https://s.shopee.com.br/20xQ18xyBZ"
+      }
     }
   },
   "slots": {
@@ -24594,7 +24619,8 @@
     "2026-12-01:13:10": "1661007426:58267485793",
     "2026-12-01:13:20": "1423693653:23398840189",
     "2026-12-01:13:30": "283185672:20397786258",
-    "2026-12-01:13:40": "1783515830:58257600358"
+    "2026-12-01:13:40": "1783515830:58257600358",
+    "2026-12-01:13:50": "1415032509:58267993808"
   },
-  "cursor": 0
+  "cursor": 3
 }

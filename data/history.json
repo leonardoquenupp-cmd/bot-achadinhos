@@ -24085,9 +24085,9 @@
       "messageId": 1183
     },
     "625559139:23294797242": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:18:40",
-      "at": "2026-12-01T21:42:00.294Z",
+      "at": "2026-12-01T21:42:02.845Z",
       "fingerprint": [
         "saco",
         "lixo",
@@ -24110,7 +24110,8 @@
       "receipt": {
         "captionHash": "a2429dfc63f2fcc39ef60ff57adcae41509e0edf5759573e6a48aae18259ed6e",
         "affiliateLink": "https://s.shopee.com.br/gS2F5PVNa"
-      }
+      },
+      "messageId": 1184
     }
   },
   "slots": {

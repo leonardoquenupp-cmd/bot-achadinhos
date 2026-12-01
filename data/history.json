@@ -23925,9 +23925,9 @@
       "messageId": 1177
     },
     "1617399193:22298975499": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:17:00",
-      "at": "2026-12-01T20:02:26.356Z",
+      "at": "2026-12-01T20:02:30.346Z",
       "fingerprint": [
         "lampadas",
         "led",
@@ -23949,7 +23949,8 @@
       "receipt": {
         "captionHash": "f99246e96158b68749285fd71b3b4432b219bf3824a1fd65d9c9c193ec79391e",
         "affiliateLink": "https://s.shopee.com.br/6VPoiDaBgP"
-      }
+      },
+      "messageId": 1178
     }
   },
   "slots": {

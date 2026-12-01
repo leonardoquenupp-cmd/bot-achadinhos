@@ -23015,6 +23015,32 @@
         "affiliateLink": "https://s.shopee.com.br/W8boHSa1c"
       },
       "messageId": 1143
+    },
+    "507645665:23194055670": {
+      "status": "pending",
+      "slot": "2026-11-30:22:50",
+      "at": "2026-12-01T01:51:38.587Z",
+      "fingerprint": [
+        "marmitas",
+        "potes",
+        "800ml",
+        "travas",
+        "laterais",
+        "bpa",
+        "free",
+        "alimentos",
+        "organizadores",
+        "congelador",
+        "plasticos"
+      ],
+      "imageIdentity": "/file/br-11134207-820l4-mrzweol0dfk5ee",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "841d0c2218f793c10514a23b0153264defd4039c052a53ff988207be0ca896a4",
+        "affiliateLink": "https://s.shopee.com.br/3qP3ufkaLf"
+      }
     }
   },
   "slots": {
@@ -23986,7 +24012,8 @@
     "2026-11-30:21:10": "324642050:19397295042",
     "2026-11-30:21:20": "1338539055:58251446697",
     "2026-11-30:22:20": "1679475953:23894229861",
-    "2026-11-30:22:40": "832040275:23091546001"
+    "2026-11-30:22:40": "832040275:23091546001",
+    "2026-11-30:22:50": "507645665:23194055670"
   },
-  "cursor": 16
+  "cursor": 0
 }

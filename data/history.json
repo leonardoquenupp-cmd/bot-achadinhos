@@ -24215,6 +24215,26 @@
         "affiliateLink": "https://s.shopee.com.br/3LSnbastTA"
       },
       "messageId": 1188
+    },
+    "1572491828:22094298275": {
+      "status": "pending",
+      "slot": "2026-12-01:20:20",
+      "at": "2026-12-01T23:22:01.805Z",
+      "fingerprint": [
+        "carregador",
+        "168w",
+        "celular",
+        "type",
+        "tipo"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdx6-mcrf8b13w0qfda",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "9bb201df6e4ac7c7adf9e5e77de99899a7e94374ef85f1166b5a689498f9c32b",
+        "affiliateLink": "https://s.shopee.com.br/7VIM991vpb"
+      }
     }
   },
   "slots": {
@@ -25231,7 +25251,8 @@
     "2026-12-01:18:50": "1446748153:23398189306",
     "2026-12-01:19:00": "1658165638:58267793785",
     "2026-12-01:19:10": "302406941:23607260615",
-    "2026-12-01:19:20": "1091963030:43410928108"
+    "2026-12-01:19:20": "1091963030:43410928108",
+    "2026-12-01:20:20": "1572491828:22094298275"
   },
-  "cursor": 7
+  "cursor": 10
 }

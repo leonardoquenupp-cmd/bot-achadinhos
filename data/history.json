@@ -24263,6 +24263,28 @@
         "affiliateLink": "https://s.shopee.com.br/3g5geziHmM"
       },
       "messageId": 1190
+    },
+    "1567170120:23698655366": {
+      "status": "pending",
+      "slot": "2026-12-01:20:40",
+      "at": "2026-12-01T23:41:54.343Z",
+      "fingerprint": [
+        "pneu",
+        "traseiro",
+        "moto",
+        "aro",
+        "cg125",
+        "150",
+        "ybr125"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mb59cra255h50b",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "9b50e12a5b225b1c6efbf13b817c3f7bd9f0469a942341b42ccfbe41d7633df8",
+        "affiliateLink": "https://s.shopee.com.br/1BOIVKiMaK"
+      }
     }
   },
   "slots": {
@@ -25281,7 +25303,8 @@
     "2026-12-01:19:10": "302406941:23607260615",
     "2026-12-01:19:20": "1091963030:43410928108",
     "2026-12-01:20:20": "1572491828:22094298275",
-    "2026-12-01:20:30": "1731657310:58204057552"
+    "2026-12-01:20:30": "1731657310:58204057552",
+    "2026-12-01:20:40": "1567170120:23698655366"
   },
-  "cursor": 13
+  "cursor": 16
 }

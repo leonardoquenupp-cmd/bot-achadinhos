@@ -24035,9 +24035,9 @@
       "messageId": 1181
     },
     "908041635:23398336644": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:17:40",
-      "at": "2026-12-01T20:42:28.597Z",
+      "at": "2026-12-01T20:42:31.696Z",
       "fingerprint": [
         "tenis",
         "esportivo",
@@ -24054,7 +24054,8 @@
       "receipt": {
         "captionHash": "d6023620466da1c67deb2e739284943ceb52fdd645f6d7ee4118067d9d3e3e73",
         "affiliateLink": "https://s.shopee.com.br/8VAstVdlGz"
-      }
+      },
+      "messageId": 1182
     }
   },
   "slots": {

@@ -23229,6 +23229,32 @@
         "affiliateLink": "https://s.shopee.com.br/8KrSuHKhsG"
       },
       "messageId": 1151
+    },
+    "694125365:23493849040": {
+      "status": "pending",
+      "slot": "2026-12-01:10:10",
+      "at": "2026-12-01T13:11:45.561Z",
+      "fingerprint": [
+        "lencol",
+        "queen",
+        "400",
+        "fios",
+        "micropercal",
+        "cama",
+        "casal",
+        "solteiro",
+        "tecido",
+        "super",
+        "macio"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m7s2u8qjaf841d",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "cb22842021916a5eb0c797a05f7c753f1f61fd3cebaf3adc6bc64c73d722bd6c",
+        "affiliateLink": "https://s.shopee.com.br/3B9ORCcike"
+      }
     }
   },
   "slots": {
@@ -24208,7 +24234,8 @@
     "2026-12-01:08:30": "1883939804:40883119882",
     "2026-12-01:09:20": "1062544851:58217401385",
     "2026-12-01:09:40": "1371998281:23294401445",
-    "2026-12-01:09:50": "430146238:23099658391"
+    "2026-12-01:09:50": "430146238:23099658391",
+    "2026-12-01:10:10": "694125365:23493849040"
   },
-  "cursor": 16
+  "cursor": 17
 }

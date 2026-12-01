@@ -23042,6 +23042,35 @@
         "affiliateLink": "https://s.shopee.com.br/3qP3ufkaLf"
       },
       "messageId": 1144
+    },
+    "1607577276:23799171599": {
+      "status": "pending",
+      "slot": "2026-12-01:08:00",
+      "at": "2026-12-01T11:02:04.313Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "novo",
+        "ruido",
+        "cancelando",
+        "earbuds",
+        "bluetooth",
+        "sem",
+        "fio",
+        "hifi",
+        "stereo",
+        "carregamento",
+        "visor",
+        "digital"
+      ],
+      "imageIdentity": "/file/sg-11134201-8224o-mhjfql4zsydg80",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "55002588fe4a3e2f215f7b763a605b266cc155041403c9eecb2692c743d2083d",
+        "affiliateLink": "https://s.shopee.com.br/6q2ezzhTFm"
+      }
     }
   },
   "slots": {
@@ -24014,7 +24043,8 @@
     "2026-11-30:21:20": "1338539055:58251446697",
     "2026-11-30:22:20": "1679475953:23894229861",
     "2026-11-30:22:40": "832040275:23091546001",
-    "2026-11-30:22:50": "507645665:23194055670"
+    "2026-11-30:22:50": "507645665:23194055670",
+    "2026-12-01:08:00": "1607577276:23799171599"
   },
-  "cursor": 0
+  "cursor": 3
 }

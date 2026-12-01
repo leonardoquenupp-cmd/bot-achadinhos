@@ -23386,9 +23386,9 @@
       "messageId": 1157
     },
     "1022889520:29058857695": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:11:40",
-      "at": "2026-12-01T14:41:44.159Z",
+      "at": "2026-12-01T14:41:46.734Z",
       "fingerprint": [
         "lenovo",
         "gm2",
@@ -23409,7 +23409,8 @@
       "receipt": {
         "captionHash": "7bf7ea8c0dcedc3650761f8554a4ff8d7f69a5dab70bef11e4afd68961edfc53",
         "affiliateLink": "https://s.shopee.com.br/AAJ7DD4fDB"
-      }
+      },
+      "messageId": 1158
     }
   },
   "slots": {

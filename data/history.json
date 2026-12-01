@@ -23900,6 +23900,28 @@
         "affiliateLink": "https://s.shopee.com.br/6AmzeiNmZQ"
       },
       "messageId": 1176
+    },
+    "1614843797:58255087763": {
+      "status": "pending",
+      "slot": "2026-12-01:16:50",
+      "at": "2026-12-01T19:52:20.786Z",
+      "fingerprint": [
+        "manta",
+        "sofa",
+        "artesanal",
+        "100",
+        "algodao",
+        "envio",
+        "imediato"
+      ],
+      "imageIdentity": "/file/br-11134207-820m8-ms1lrns1lfr8f3",
+      "family": "manta-sofa",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "3f00fd91e6c81eb51ba0ea4d01872b7f27b9d02ddd6638acf0d28c8f528ece64",
+        "affiliateLink": "https://s.shopee.com.br/6fjHzPofE4"
+      }
     }
   },
   "slots": {
@@ -24904,7 +24926,8 @@
     "2026-12-01:15:40": "838651758:57957265444",
     "2026-12-01:15:50": "396995627:18997751900",
     "2026-12-01:16:00": "1720809462:58203889025",
-    "2026-12-01:16:40": "1171941844:46667420780"
+    "2026-12-01:16:40": "1171941844:46667420780",
+    "2026-12-01:16:50": "1614843797:58255087763"
   },
-  "cursor": 10
+  "cursor": 13
 }

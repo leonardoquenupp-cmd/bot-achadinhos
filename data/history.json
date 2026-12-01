@@ -23469,6 +23469,31 @@
         "affiliateLink": "https://s.shopee.com.br/3B9MmBilCK"
       },
       "messageId": 1160
+    },
+    "1930975536:58268896831": {
+      "status": "pending",
+      "slot": "2026-12-01:13:00",
+      "at": "2026-12-01T16:01:52.363Z",
+      "fingerprint": [
+        "power",
+        "bank",
+        "solar",
+        "20000mah",
+        "cabos",
+        "embutidos",
+        "display",
+        "digital",
+        "lanterna",
+        "emergencia"
+      ],
+      "imageIdentity": "/file/sg-11134201-825ao-mthvlmej7nyd4f",
+      "family": "power-bank",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "26fc9f732120f50de36f38e233f161c6fdc80f0afc7d0f818d1511e6619b9c76",
+        "affiliateLink": "https://s.shopee.com.br/9Kk045wzwb"
+      }
     }
   },
   "slots": {
@@ -24457,7 +24482,8 @@
     "2026-12-01:11:30": "346352973:22298759200",
     "2026-12-01:11:40": "1022889520:29058857695",
     "2026-12-01:11:50": "1097148583:23298100712",
-    "2026-12-01:12:00": "1236031003:40276461675"
+    "2026-12-01:12:00": "1236031003:40276461675",
+    "2026-12-01:13:00": "1930975536:58268896831"
   },
-  "cursor": 3
+  "cursor": 6
 }

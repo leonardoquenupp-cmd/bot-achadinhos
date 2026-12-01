@@ -23126,6 +23126,29 @@
         "affiliateLink": "https://s.shopee.com.br/8AY2m3brlp"
       },
       "messageId": 1147
+    },
+    "1883939804:40883119882": {
+      "status": "pending",
+      "slot": "2026-12-01:08:30",
+      "at": "2026-12-01T11:32:09.415Z",
+      "fingerprint": [
+        "nova",
+        "placa",
+        "carbono",
+        "profissional",
+        "tenis",
+        "moda",
+        "homem",
+        "mulher"
+      ],
+      "imageIdentity": "/file/cn-11134207-820l4-mw6s224lvr495b",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "648e323ce017ac419c24b0a27091dc7ff26e5173ef57d41fa94a8c9469a36bc6",
+        "affiliateLink": "https://s.shopee.com.br/1qdyxG38o4"
+      }
     }
   },
   "slots": {
@@ -24101,7 +24124,8 @@
     "2026-11-30:22:50": "507645665:23194055670",
     "2026-12-01:08:00": "1607577276:23799171599",
     "2026-12-01:08:10": "1177319319:58257139840",
-    "2026-12-01:08:20": "453420996:29042426965"
+    "2026-12-01:08:20": "453420996:29042426965",
+    "2026-12-01:08:30": "1883939804:40883119882"
   },
-  "cursor": 8
+  "cursor": 10
 }

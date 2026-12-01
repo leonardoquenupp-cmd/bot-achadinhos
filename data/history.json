@@ -22994,9 +22994,9 @@
       "messageId": 1142
     },
     "832040275:23091546001": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-11-30:22:40",
-      "at": "2026-12-01T01:42:25.267Z",
+      "at": "2026-12-01T01:42:28.030Z",
       "fingerprint": [
         "amplificador",
         "imagem",
@@ -23013,7 +23013,8 @@
       "receipt": {
         "captionHash": "c0f194786ea4d9fca943e3e1a2b2a392a9c22757576200da57138381aa4b667d",
         "affiliateLink": "https://s.shopee.com.br/W8boHSa1c"
-      }
+      },
+      "messageId": 1143
     }
   },
   "slots": {

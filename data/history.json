@@ -23817,9 +23817,9 @@
       "messageId": 1173
     },
     "396995627:18997751900": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:15:50",
-      "at": "2026-12-01T18:51:49.603Z",
+      "at": "2026-12-01T18:51:52.546Z",
       "fingerprint": [
         "lixeira",
         "automotiva",
@@ -23841,7 +23841,8 @@
       "receipt": {
         "captionHash": "720ef6a7b336698956ea5ba25073afa92aa5d03ecabbe8665da13aad2670d7b3",
         "affiliateLink": "https://s.shopee.com.br/7fbpOKzx9b"
-      }
+      },
+      "messageId": 1174
     }
   },
   "slots": {

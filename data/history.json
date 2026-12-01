@@ -23308,6 +23308,28 @@
         "affiliateLink": "https://s.shopee.com.br/40iTWaOAk8"
       },
       "messageId": 1154
+    },
+    "238078335:19077759813": {
+      "status": "pending",
+      "slot": "2026-12-01:11:10",
+      "at": "2026-12-01T14:12:12.686Z",
+      "fingerprint": [
+        "cabo",
+        "ios",
+        "usb",
+        "carregamento",
+        "rapido",
+        "compativel",
+        "iphone"
+      ],
+      "imageIdentity": "/file/br-11134207-820ma-mw070kz5xywy9e",
+      "family": "cabo-ios",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "d03282c0e5d8643297d674f49e490762561c79c7eb107422a04548b5d432505f",
+        "affiliateLink": "https://s.shopee.com.br/BVoJeDtmy"
+      }
     }
   },
   "slots": {
@@ -24290,7 +24312,8 @@
     "2026-12-01:09:50": "430146238:23099658391",
     "2026-12-01:10:10": "694125365:23493849040",
     "2026-12-01:10:20": "530370669:12096591605",
-    "2026-12-01:10:30": "1239041434:18997669654"
+    "2026-12-01:10:30": "1239041434:18997669654",
+    "2026-12-01:11:10": "238078335:19077759813"
   },
-  "cursor": 3
+  "cursor": 6
 }

@@ -23152,9 +23152,9 @@
       "messageId": 1148
     },
     "1062544851:58217401385": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:09:20",
-      "at": "2026-12-01T12:22:26.862Z",
+      "at": "2026-12-01T12:22:29.208Z",
       "fingerprint": [
         "smart",
         "aiwa",
@@ -23174,7 +23174,8 @@
       "receipt": {
         "captionHash": "6b5ab89b241ee2000b99a0455de18433ab30bca0bdda9b02032a1025ccff25ec",
         "affiliateLink": "https://s.shopee.com.br/1qdz6v35nn"
-      }
+      },
+      "messageId": 1149
     }
   },
   "slots": {

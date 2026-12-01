@@ -23678,9 +23678,9 @@
       "messageId": 1168
     },
     "1526576446:53616416772": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:15:00",
-      "at": "2026-12-01T18:01:58.932Z",
+      "at": "2026-12-01T18:02:01.696Z",
       "fingerprint": [
         "toalha",
         "banhao",
@@ -23706,7 +23706,8 @@
       "receipt": {
         "captionHash": "0768dec16911e111407d6c7bf9cac925c06928f5b6e97d80260304c6c7e98156",
         "affiliateLink": "https://s.shopee.com.br/6An00iRIew"
-      }
+      },
+      "messageId": 1169
     }
   },
   "slots": {

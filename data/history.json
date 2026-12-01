@@ -23357,9 +23357,9 @@
       "messageId": 1156
     },
     "346352973:22298759200": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:11:30",
-      "at": "2026-12-01T14:31:48.741Z",
+      "at": "2026-12-01T14:31:51.222Z",
       "fingerprint": [
         "escova",
         "limpeza",
@@ -23382,7 +23382,8 @@
       "receipt": {
         "captionHash": "34a952bfcabf11f2457e24e656122edd9a6f043b89ce203070392097eeb17c9f",
         "affiliateLink": "https://s.shopee.com.br/2gD69BsQr9"
-      }
+      },
+      "messageId": 1157
     }
   },
   "slots": {

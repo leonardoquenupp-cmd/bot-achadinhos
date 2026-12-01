@@ -24286,6 +24286,36 @@
         "affiliateLink": "https://s.shopee.com.br/1BOIVKiMaK"
       },
       "messageId": 1191
+    },
+    "1553736756:58266561904": {
+      "status": "pending",
+      "slot": "2026-12-01:20:50",
+      "at": "2026-12-01T23:51:41.317Z",
+      "fingerprint": [
+        "microfone",
+        "lapela",
+        "sem",
+        "fio",
+        "duplo",
+        "mcf",
+        "38d",
+        "magnetico",
+        "tradicional",
+        "lightning",
+        "type",
+        "iphone",
+        "android",
+        "live",
+        "gravacao"
+      ],
+      "imageIdentity": "/file/sg-11134201-825ao-mv1a1qh3lk3le8",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "493f294ca2df830445cdbad6185d450ccff28245ba4149d669b563bce1f862d6",
+        "affiliateLink": "https://s.shopee.com.br/1qe2Kl4eJC"
+      }
     }
   },
   "slots": {
@@ -25305,7 +25335,8 @@
     "2026-12-01:19:20": "1091963030:43410928108",
     "2026-12-01:20:20": "1572491828:22094298275",
     "2026-12-01:20:30": "1731657310:58204057552",
-    "2026-12-01:20:40": "1567170120:23698655366"
+    "2026-12-01:20:40": "1567170120:23698655366",
+    "2026-12-01:20:50": "1553736756:58266561904"
   },
-  "cursor": 16
+  "cursor": 1
 }

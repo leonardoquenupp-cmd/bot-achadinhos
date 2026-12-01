@@ -23384,6 +23384,32 @@
         "affiliateLink": "https://s.shopee.com.br/2gD69BsQr9"
       },
       "messageId": 1157
+    },
+    "1022889520:29058857695": {
+      "status": "pending",
+      "slot": "2026-12-01:11:40",
+      "at": "2026-12-01T14:41:44.159Z",
+      "fingerprint": [
+        "lenovo",
+        "gm2",
+        "pro",
+        "fone",
+        "ouvido",
+        "jogos",
+        "baixa",
+        "latencia",
+        "cancelamento",
+        "inteligente",
+        "ruido"
+      ],
+      "imageIdentity": "/file/cn-11134207-7ras8-m5vbeyo02t9y3b",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "7bf7ea8c0dcedc3650761f8554a4ff8d7f69a5dab70bef11e4afd68961edfc53",
+        "affiliateLink": "https://s.shopee.com.br/AAJ7DD4fDB"
+      }
     }
   },
   "slots": {
@@ -24369,7 +24395,8 @@
     "2026-12-01:10:30": "1239041434:18997669654",
     "2026-12-01:11:10": "238078335:19077759813",
     "2026-12-01:11:20": "1040937017:51905027232",
-    "2026-12-01:11:30": "346352973:22298759200"
+    "2026-12-01:11:30": "346352973:22298759200",
+    "2026-12-01:11:40": "1022889520:29058857695"
   },
-  "cursor": 12
+  "cursor": 15
 }

@@ -23521,6 +23521,32 @@
         "affiliateLink": "https://s.shopee.com.br/2qWY2adzQc"
       },
       "messageId": 1162
+    },
+    "1423693653:23398840189": {
+      "status": "pending",
+      "slot": "2026-12-01:13:20",
+      "at": "2026-12-01T16:21:40.146Z",
+      "fingerprint": [
+        "carregar",
+        "bateria",
+        "automotivo",
+        "carregador",
+        "12v",
+        "carro",
+        "moto",
+        "automatico",
+        "127v",
+        "funciona",
+        "tomada"
+      ],
+      "imageIdentity": "/file/sg-11134201-7req6-mdubkhjvhaid4a",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "e5d040e7e3cd4c04a04c0e9e3331bc0a98d08e8d961dd92faadf992663017ef8",
+        "affiliateLink": "https://s.shopee.com.br/7VIPC20aUW"
+      }
     }
   },
   "slots": {
@@ -24511,7 +24537,8 @@
     "2026-12-01:11:50": "1097148583:23298100712",
     "2026-12-01:12:00": "1236031003:40276461675",
     "2026-12-01:13:00": "1930975536:58268896831",
-    "2026-12-01:13:10": "1661007426:58267485793"
+    "2026-12-01:13:10": "1661007426:58267485793",
+    "2026-12-01:13:20": "1423693653:23398840189"
   },
-  "cursor": 9
+  "cursor": 12
 }

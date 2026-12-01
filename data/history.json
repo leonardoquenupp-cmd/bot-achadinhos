@@ -23951,6 +23951,37 @@
         "affiliateLink": "https://s.shopee.com.br/6VPoiDaBgP"
       },
       "messageId": 1178
+    },
+    "1658165638:58210329086": {
+      "status": "pending",
+      "slot": "2026-12-01:17:10",
+      "at": "2026-12-01T20:11:56.307Z",
+      "fingerprint": [
+        "inova",
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "som",
+        "estereo",
+        "iphone",
+        "android",
+        "prova",
+        "agua",
+        "longa",
+        "duracao",
+        "bateria",
+        "intra",
+        "grave",
+        "potente"
+      ],
+      "imageIdentity": "/file/br-11134207-820ld-mrqrsbn2ocnbc1",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "e64c8c281de22882bd2461190ef84893b1ba6abec0fc6a997263f759542440b8",
+        "affiliateLink": "https://s.shopee.com.br/20xSSCpDBo"
+      }
     }
   },
   "slots": {
@@ -24957,7 +24988,8 @@
     "2026-12-01:16:00": "1720809462:58203889025",
     "2026-12-01:16:40": "1171941844:46667420780",
     "2026-12-01:16:50": "1614843797:58255087763",
-    "2026-12-01:17:00": "1617399193:22298975499"
+    "2026-12-01:17:00": "1617399193:22298975499",
+    "2026-12-01:17:10": "1658165638:58210329086"
   },
-  "cursor": 16
+  "cursor": 1
 }

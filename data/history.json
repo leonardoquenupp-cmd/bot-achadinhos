@@ -24172,6 +24172,25 @@
         "affiliateLink": "https://s.shopee.com.br/8fUJLae2bX"
       },
       "messageId": 1186
+    },
+    "302406941:23607260615": {
+      "status": "pending",
+      "slot": "2026-12-01:19:10",
+      "at": "2026-12-01T22:11:45.547Z",
+      "fingerprint": [
+        "tenis",
+        "adulto",
+        "bordado",
+        "lancamento"
+      ],
+      "imageIdentity": "/file/sg-11134201-22110-3p4az5evw9jv77",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "3b2e009c7ac5dd650060fdec2ea74201888122c0cba9815ba8a4bcbef5353537",
+        "affiliateLink": "https://s.shopee.com.br/8KrShD4nKj"
+      }
     }
   },
   "slots": {
@@ -25186,7 +25205,8 @@
     "2026-12-01:18:30": "1371911195:23093480302",
     "2026-12-01:18:40": "625559139:23294797242",
     "2026-12-01:18:50": "1446748153:23398189306",
-    "2026-12-01:19:00": "1658165638:58267793785"
+    "2026-12-01:19:00": "1658165638:58267793785",
+    "2026-12-01:19:10": "302406941:23607260615"
   },
-  "cursor": 1
+  "cursor": 4
 }

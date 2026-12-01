@@ -23761,6 +23761,30 @@
         "affiliateLink": "https://s.shopee.com.br/1BOLlH6Xur"
       },
       "messageId": 1171
+    },
+    "307449273:19698143966": {
+      "status": "pending",
+      "slot": "2026-12-01:15:30",
+      "at": "2026-12-01T18:32:02.942Z",
+      "fingerprint": [
+        "combo",
+        "pares",
+        "tenis",
+        "masculino",
+        "nylon",
+        "premium",
+        "leve",
+        "flexivel",
+        "duravel"
+      ],
+      "imageIdentity": "/file/br-11134207-820lg-mo64w416ps0056",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "5812b4fba33f7aaa68d5306b2489675c0c43a7abec5a9352bdce34e33c8c9217",
+        "affiliateLink": "https://s.shopee.com.br/2qWWeg0HlT"
+      }
     }
   },
   "slots": {
@@ -24760,7 +24784,8 @@
     "2026-12-01:14:50": "397644531:58261874519",
     "2026-12-01:15:00": "1526576446:53616416772",
     "2026-12-01:15:10": "369083764:8007966844",
-    "2026-12-01:15:20": "1760490898:58216221817"
+    "2026-12-01:15:20": "1760490898:58216221817",
+    "2026-12-01:15:30": "307449273:19698143966"
   },
-  "cursor": 17
+  "cursor": 2
 }

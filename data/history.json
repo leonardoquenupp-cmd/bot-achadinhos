@@ -23231,9 +23231,9 @@
       "messageId": 1151
     },
     "694125365:23493849040": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:10:10",
-      "at": "2026-12-01T13:11:45.561Z",
+      "at": "2026-12-01T13:11:48.065Z",
       "fingerprint": [
         "lencol",
         "queen",
@@ -23254,7 +23254,8 @@
       "receipt": {
         "captionHash": "cb22842021916a5eb0c797a05f7c753f1f61fd3cebaf3adc6bc64c73d722bd6c",
         "affiliateLink": "https://s.shopee.com.br/3B9ORCcike"
-      }
+      },
+      "messageId": 1152
     }
   },
   "slots": {

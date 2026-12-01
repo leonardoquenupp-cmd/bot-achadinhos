@@ -22908,6 +22908,30 @@
         "affiliateLink": "https://s.shopee.com.br/4qHaUm1jQ6"
       },
       "messageId": 1139
+    },
+    "324642050:19397295042": {
+      "status": "pending",
+      "slot": "2026-11-30:21:10",
+      "at": "2026-12-01T00:12:01.061Z",
+      "fingerprint": [
+        "tenis",
+        "polo",
+        "fran",
+        "sapatenis",
+        "masculino",
+        "casual",
+        "cano",
+        "baixo",
+        "miami"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lkqsiv3lpw8j7e",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "f059894449b9ea781efd5c1130067545c4e18daf9e889092a1bb1f8519f7fb64",
+        "affiliateLink": "https://s.shopee.com.br/3g5deCx74e"
+      }
     }
   },
   "slots": {
@@ -23875,7 +23899,8 @@
     "2026-11-30:19:30": "1537151130:58250157929",
     "2026-11-30:20:30": "1259086167:22793522469",
     "2026-11-30:20:50": "1074025557:23499011933",
-    "2026-11-30:21:00": "1804336291:58217151692"
+    "2026-11-30:21:00": "1804336291:58217151692",
+    "2026-11-30:21:10": "324642050:19397295042"
   },
-  "cursor": 5
+  "cursor": 8
 }

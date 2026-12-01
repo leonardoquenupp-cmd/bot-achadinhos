@@ -22878,6 +22878,35 @@
         "affiliateLink": "https://s.shopee.com.br/LpBVnlXH7"
       },
       "messageId": 1138
+    },
+    "1804336291:58217151692": {
+      "status": "pending",
+      "slot": "2026-11-30:21:00",
+      "at": "2026-12-01T00:02:16.620Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "y69",
+        "pro",
+        "sem",
+        "fio",
+        "clipe",
+        "orelha",
+        "pingente",
+        "borboleta",
+        "destacavel",
+        "ideal",
+        "esportes"
+      ],
+      "imageIdentity": "/file/br-11134207-820me-msfoxx5uap6t99",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "a86d76e42a471cfc4675b33852db90a55e736893bee9cf1e2707799a2c2a2e88",
+        "affiliateLink": "https://s.shopee.com.br/4qHaUm1jQ6"
+      }
     }
   },
   "slots": {
@@ -23844,7 +23873,8 @@
     "2026-11-30:19:20": "564429563:9495737745",
     "2026-11-30:19:30": "1537151130:58250157929",
     "2026-11-30:20:30": "1259086167:22793522469",
-    "2026-11-30:20:50": "1074025557:23499011933"
+    "2026-11-30:20:50": "1074025557:23499011933",
+    "2026-11-30:21:00": "1804336291:58217151692"
   },
-  "cursor": 2
+  "cursor": 5
 }

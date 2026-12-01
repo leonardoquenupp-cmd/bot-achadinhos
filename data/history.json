@@ -23331,6 +23331,29 @@
         "affiliateLink": "https://s.shopee.com.br/BVoJeDtmy"
       },
       "messageId": 1155
+    },
+    "1040937017:51905027232": {
+      "status": "pending",
+      "slot": "2026-12-01:11:20",
+      "at": "2026-12-01T14:21:40.119Z",
+      "fingerprint": [
+        "cortina",
+        "premium",
+        "porta",
+        "divisao",
+        "ambientes",
+        "decoracao",
+        "sala",
+        "quarto"
+      ],
+      "imageIdentity": "/file/br-11134207-820md-mn5sf0202scgaf",
+      "family": "pets",
+      "department": "pets",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "d8c0a4f263758a750573c08cea6549f2190f8019d219d332e6ce7dc8e46abd45",
+        "affiliateLink": "https://s.shopee.com.br/8VAwAmhgVb"
+      }
     }
   },
   "slots": {
@@ -24314,7 +24337,8 @@
     "2026-12-01:10:10": "694125365:23493849040",
     "2026-12-01:10:20": "530370669:12096591605",
     "2026-12-01:10:30": "1239041434:18997669654",
-    "2026-12-01:11:10": "238078335:19077759813"
+    "2026-12-01:11:10": "238078335:19077759813",
+    "2026-12-01:11:20": "1040937017:51905027232"
   },
-  "cursor": 6
+  "cursor": 9
 }

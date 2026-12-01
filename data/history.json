@@ -23256,6 +23256,32 @@
         "affiliateLink": "https://s.shopee.com.br/3B9ORCcike"
       },
       "messageId": 1152
+    },
+    "530370669:12096591605": {
+      "status": "pending",
+      "slot": "2026-12-01:10:20",
+      "at": "2026-12-01T13:22:22.308Z",
+      "fingerprint": [
+        "capa",
+        "chuva",
+        "silicone",
+        "protetora",
+        "tenis",
+        "sapato",
+        "bota",
+        "motoboy",
+        "pes",
+        "secos",
+        "preto"
+      ],
+      "imageIdentity": "/file/3c71b83db8dcbb5b63ba41fece265044",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "d1d9007cb1587e7d27c2e30a48617e4f800410fb50efc0fce41398f9b6ffe9ba",
+        "affiliateLink": "https://s.shopee.com.br/4fyAKTIkmV"
+      }
     }
   },
   "slots": {
@@ -24236,7 +24262,8 @@
     "2026-12-01:09:20": "1062544851:58217401385",
     "2026-12-01:09:40": "1371998281:23294401445",
     "2026-12-01:09:50": "430146238:23099658391",
-    "2026-12-01:10:10": "694125365:23493849040"
+    "2026-12-01:10:10": "694125365:23493849040",
+    "2026-12-01:10:20": "530370669:12096591605"
   },
-  "cursor": 17
+  "cursor": 1
 }

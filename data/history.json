@@ -23923,6 +23923,33 @@
         "affiliateLink": "https://s.shopee.com.br/6fjHzPofE4"
       },
       "messageId": 1177
+    },
+    "1617399193:22298975499": {
+      "status": "pending",
+      "slot": "2026-12-01:17:00",
+      "at": "2026-12-01T20:02:26.356Z",
+      "fingerprint": [
+        "lampadas",
+        "led",
+        "roda",
+        "valvula",
+        "bico",
+        "pneu",
+        "bicicleta",
+        "moto",
+        "carro",
+        "caminhao",
+        "neon",
+        "colorido"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mjy6bxoz2juqf6",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "f99246e96158b68749285fd71b3b4432b219bf3824a1fd65d9c9c193ec79391e",
+        "affiliateLink": "https://s.shopee.com.br/6VPoiDaBgP"
+      }
     }
   },
   "slots": {
@@ -24928,7 +24955,8 @@
     "2026-12-01:15:50": "396995627:18997751900",
     "2026-12-01:16:00": "1720809462:58203889025",
     "2026-12-01:16:40": "1171941844:46667420780",
-    "2026-12-01:16:50": "1614843797:58255087763"
+    "2026-12-01:16:50": "1614843797:58255087763",
+    "2026-12-01:17:00": "1617399193:22298975499"
   },
-  "cursor": 13
+  "cursor": 16
 }

@@ -23578,9 +23578,9 @@
       "messageId": 1164
     },
     "1783515830:58257600358": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:13:40",
-      "at": "2026-12-01T16:42:16.570Z",
+      "at": "2026-12-01T16:42:20.678Z",
       "fingerprint": [
         "sapatenis",
         "tenis",
@@ -23599,7 +23599,8 @@
       "receipt": {
         "captionHash": "79182ab9838e1684cad932e0073be077c2f28b85f343925c33112269a97be0fe",
         "affiliateLink": "https://s.shopee.com.br/20xPf93SSk"
-      }
+      },
+      "messageId": 1165
     }
   },
   "slots": {

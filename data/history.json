@@ -24767,6 +24767,33 @@
         "affiliateLink": "https://s.shopee.com.br/5qAB3z7XqS"
       },
       "messageId": 1209
+    },
+    "988030305:23397600706": {
+      "status": "pending",
+      "slot": "2026-12-02:11:10",
+      "at": "2026-12-02T14:12:12.386Z",
+      "fingerprint": [
+        "cesto",
+        "roupa",
+        "40x70",
+        "30x50cm",
+        "caixa",
+        "dobravel",
+        "brinquedos",
+        "diversa",
+        "organizador",
+        "cozinha",
+        "quarto",
+        "casa"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mabeeeswsx4mc1",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "64147aafd16e93d9bc773a62cc8df892851484c589238c634558e91285ea93e3",
+        "affiliateLink": "https://s.shopee.com.br/AUw0YSa4S3"
+      }
     }
   },
   "slots": {
@@ -25804,7 +25831,8 @@
     "2026-12-02:09:40": "328666563:22793090494",
     "2026-12-02:09:50": "535109067:58207987788",
     "2026-12-02:10:00": "811213370:23093900302",
-    "2026-12-02:10:40": "1397772996:20299558422"
+    "2026-12-02:10:40": "1397772996:20299558422",
+    "2026-12-02:11:10": "988030305:23397600706"
   },
-  "cursor": 9
+  "cursor": 12
 }

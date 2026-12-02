@@ -25345,6 +25345,26 @@
         "affiliateLink": "https://s.shopee.com.br/9fMv2wQUic"
       },
       "messageId": 1231
+    },
+    "337287596:23498317667": {
+      "status": "pending",
+      "slot": "2026-12-02:18:30",
+      "at": "2026-12-02T21:31:44.280Z",
+      "fingerprint": [
+        "capa",
+        "cadeira",
+        "lisas",
+        "capas",
+        "elastico"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztk-mkvdv64qw9vld3",
+      "family": "capa-cadeira",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "a603ec1ad3abe5268420c91c9714bfbe18ebddf3f42d0bae0e21550e44ca48d7",
+        "affiliateLink": "https://s.shopee.com.br/30pzwdzZCW"
+      }
     }
   },
   "slots": {
@@ -26404,7 +26424,8 @@
     "2026-12-02:17:10": "386263059:41862019652",
     "2026-12-02:17:20": "811213370:22597777290",
     "2026-12-02:17:30": "785541033:23992806766",
-    "2026-12-02:17:40": "1821028004:58212112927"
+    "2026-12-02:17:40": "1821028004:58212112927",
+    "2026-12-02:18:30": "337287596:23498317667"
   },
-  "cursor": 5
+  "cursor": 8
 }

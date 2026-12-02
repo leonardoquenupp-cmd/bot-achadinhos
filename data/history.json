@@ -25530,9 +25530,9 @@
       "messageId": 1238
     },
     "389340562:56703243327": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:20:30",
-      "at": "2026-12-02T23:32:21.876Z",
+      "at": "2026-12-02T23:32:24.908Z",
       "fingerprint": [
         "lampada",
         "farol",
@@ -25557,7 +25557,8 @@
       "receipt": {
         "captionHash": "d9016452052e8dfdf7e32ced1314908f01c71d98c15933e6feb9c55ef2959fd7",
         "affiliateLink": "https://s.shopee.com.br/8pnojMDPl5"
-      }
+      },
+      "messageId": 1239
     }
   },
   "slots": {

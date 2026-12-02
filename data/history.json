@@ -25161,6 +25161,31 @@
         "affiliateLink": "https://s.shopee.com.br/BVpxGCPV2"
       },
       "messageId": 1224
+    },
+    "1397076460:23698853317": {
+      "status": "pending",
+      "slot": "2026-12-02:16:40",
+      "at": "2026-12-02T19:41:59.416Z",
+      "fingerprint": [
+        "lixeira",
+        "automatica",
+        "litros",
+        "sensor",
+        "infravermelho",
+        "tampa",
+        "cozinha",
+        "banheiro",
+        "escritorio",
+        "quarto"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdwa-mccb5id6es7v2d",
+      "family": "lixeira-automatica",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "afd45134e4b98574bedd2defe9b450dec2898e08c81e84b6f91e83c63e353555",
+        "affiliateLink": "https://s.shopee.com.br/9zzlzGLjc2"
+      }
     }
   },
   "slots": {
@@ -26213,7 +26238,8 @@
     "2026-12-02:15:10": "1619145136:23694425028",
     "2026-12-02:15:20": "1640225490:22898950882",
     "2026-12-02:15:30": "378486098:20097676356",
-    "2026-12-02:15:50": "869193731:22096426333"
+    "2026-12-02:15:50": "869193731:22096426333",
+    "2026-12-02:16:40": "1397076460:23698853317"
   },
-  "cursor": 8
+  "cursor": 11
 }

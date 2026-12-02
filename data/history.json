@@ -25502,6 +25502,31 @@
         "affiliateLink": "https://s.shopee.com.br/9zzlRYPE2a"
       },
       "messageId": 1237
+    },
+    "1592199608:23794994613": {
+      "status": "pending",
+      "slot": "2026-12-02:20:20",
+      "at": "2026-12-02T23:22:20.607Z",
+      "fingerprint": [
+        "escorredor",
+        "kitchen",
+        "rack",
+        "aco",
+        "inoxidavel",
+        "organizador",
+        "louca",
+        "preto",
+        "pia",
+        "ino"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mpc0kpszssu82c",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "6711ee63f403e01dc97195cf1d944cba5634f1588649cba9723fbe1ce9f45e5a",
+        "affiliateLink": "https://s.shopee.com.br/1BOLRJ9bOM"
+      }
     }
   },
   "slots": {
@@ -26567,7 +26592,8 @@
     "2026-12-02:18:50": "594157579:21599248399",
     "2026-12-02:19:10": "413762733:23294376740",
     "2026-12-02:19:20": "451332066:22597492386",
-    "2026-12-02:19:30": "391739739:22194555567"
+    "2026-12-02:19:30": "391739739:22194555567",
+    "2026-12-02:20:20": "1592199608:23794994613"
   },
-  "cursor": 0
+  "cursor": 3
 }

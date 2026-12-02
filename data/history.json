@@ -25448,6 +25448,30 @@
         "affiliateLink": "https://s.shopee.com.br/50b5Vjf4Bb"
       },
       "messageId": 1235
+    },
+    "451332066:22597492386": {
+      "status": "pending",
+      "slot": "2026-12-02:19:20",
+      "at": "2026-12-02T22:21:47.290Z",
+      "fingerprint": [
+        "massageador",
+        "bolas",
+        "shiatsu",
+        "lombar",
+        "pescoco",
+        "veicular",
+        "casa",
+        "almofada",
+        "pes"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-luurr32t3luo15",
+      "family": "massageador-bolas",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "30b2ba8f13ee163bf27f4cbc09a8672854a13fecd7c353efeb49b421be853a01",
+        "affiliateLink": "https://s.shopee.com.br/8AY7h2xBiM"
+      }
     }
   },
   "slots": {
@@ -26511,7 +26535,8 @@
     "2026-12-02:18:30": "337287596:23498317667",
     "2026-12-02:18:40": "440510446:22120264436",
     "2026-12-02:18:50": "594157579:21599248399",
-    "2026-12-02:19:10": "413762733:23294376740"
+    "2026-12-02:19:10": "413762733:23294376740",
+    "2026-12-02:19:20": "451332066:22597492386"
   },
-  "cursor": 16
+  "cursor": 17
 }

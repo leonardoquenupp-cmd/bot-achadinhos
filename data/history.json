@@ -25110,6 +25110,32 @@
         "affiliateLink": "https://s.shopee.com.br/BVqBg2ulT"
       },
       "messageId": 1222
+    },
+    "378486098:20097676356": {
+      "status": "pending",
+      "slot": "2026-12-02:15:30",
+      "at": "2026-12-02T18:31:48.458Z",
+      "fingerprint": [
+        "tws",
+        "air31",
+        "fones",
+        "ouvido",
+        "bluetooth",
+        "sem",
+        "fio",
+        "jogos",
+        "esportivos",
+        "reducao",
+        "ruido"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lv54vhfeaydr05",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "cee20c8cde54eedac81890d06aaf49c5e69230d55a41fb200683864d7a27b5de",
+        "affiliateLink": "https://s.shopee.com.br/1BON0Ctf6y"
+      }
     }
   },
   "slots": {
@@ -26160,7 +26186,8 @@
     "2026-12-02:13:40": "1516162680:23598944493",
     "2026-12-02:14:50": "408653169:52858085838",
     "2026-12-02:15:10": "1619145136:23694425028",
-    "2026-12-02:15:20": "1640225490:22898950882"
+    "2026-12-02:15:20": "1640225490:22898950882",
+    "2026-12-02:15:30": "378486098:20097676356"
   },
-  "cursor": 4
+  "cursor": 6
 }

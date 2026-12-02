@@ -25559,6 +25559,29 @@
         "affiliateLink": "https://s.shopee.com.br/8pnojMDPl5"
       },
       "messageId": 1239
+    },
+    "552896405:16692338189": {
+      "status": "pending",
+      "slot": "2026-12-02:20:40",
+      "at": "2026-12-02T23:41:29.820Z",
+      "fingerprint": [
+        "jogo",
+        "lencol",
+        "400",
+        "fios",
+        "micropercal",
+        "fronha",
+        "ponto",
+        "palito"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mo7pypmcmww19c",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "84ce4e2752c3877df868f8e25798203a72bd34eb4f88325b5b972de4e7a77acb",
+        "affiliateLink": "https://s.shopee.com.br/4B1zIysHMT"
+      }
     }
   },
   "slots": {
@@ -26626,7 +26649,8 @@
     "2026-12-02:19:20": "451332066:22597492386",
     "2026-12-02:19:30": "391739739:22194555567",
     "2026-12-02:20:20": "1592199608:23794994613",
-    "2026-12-02:20:30": "389340562:56703243327"
+    "2026-12-02:20:30": "389340562:56703243327",
+    "2026-12-02:20:40": "552896405:16692338189"
   },
-  "cursor": 6
+  "cursor": 8
 }

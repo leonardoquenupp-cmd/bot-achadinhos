@@ -25014,6 +25014,30 @@
         "affiliateLink": "https://s.shopee.com.br/1qe3lLYuHV"
       },
       "messageId": 1218
+    },
+    "1516162680:23598944493": {
+      "status": "pending",
+      "slot": "2026-12-02:13:40",
+      "at": "2026-12-02T16:42:00.831Z",
+      "fingerprint": [
+        "blusa",
+        "feminina",
+        "gola",
+        "polo",
+        "basica",
+        "premium",
+        "conforto",
+        "estilo",
+        "casual"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mvq5njgxwetc1d",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "84cf99f998ab941b80c78b7a2622417d84d6a60225d8167a06acd70442a4fff2",
+        "affiliateLink": "https://s.shopee.com.br/5VXIBZke4n"
+      }
     }
   },
   "slots": {
@@ -26060,7 +26084,8 @@
     "2026-12-02:12:50": "1121630519:22594246146",
     "2026-12-02:13:10": "1408367819:23394279595",
     "2026-12-02:13:20": "627750190:22798875695",
-    "2026-12-02:13:30": "1512108548:22898395702"
+    "2026-12-02:13:30": "1512108548:22898395702",
+    "2026-12-02:13:40": "1516162680:23598944493"
   },
-  "cursor": 12
+  "cursor": 15
 }

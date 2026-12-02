@@ -24580,9 +24580,9 @@
       "messageId": 1202
     },
     "1800673560:58209770732": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:09:10",
-      "at": "2026-12-02T12:11:44.566Z",
+      "at": "2026-12-02T12:11:47.561Z",
       "fingerprint": [
         "motorola",
         "carregador",
@@ -24606,7 +24606,8 @@
       "receipt": {
         "captionHash": "567a8bd3675b2874022c86651c98ea1e19c7206160dbd5edc0a1f98c4b74f1f9",
         "affiliateLink": "https://s.shopee.com.br/1CMJNlG4g"
-      }
+      },
+      "messageId": 1203
     }
   },
   "slots": {

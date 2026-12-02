@@ -25246,9 +25246,9 @@
       "messageId": 1227
     },
     "386263059:41862019652": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:17:10",
-      "at": "2026-12-02T20:11:58.503Z",
+      "at": "2026-12-02T20:12:01.663Z",
       "fingerprint": [
         "renove",
         "cera",
@@ -25273,7 +25273,8 @@
       "receipt": {
         "captionHash": "ddbb070cac27e8d0f152f840652515e5f3c48be65e1d98be930546660abb2819",
         "affiliateLink": "https://s.shopee.com.br/AAJC63QqTz"
-      }
+      },
+      "messageId": 1228
     }
   },
   "slots": {

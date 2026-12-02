@@ -25060,6 +25060,31 @@
         "affiliateLink": "https://s.shopee.com.br/4LLNkpFuLD"
       },
       "messageId": 1220
+    },
+    "1619145136:23694425028": {
+      "status": "pending",
+      "slot": "2026-12-02:15:10",
+      "at": "2026-12-02T18:11:47.641Z",
+      "fingerprint": [
+        "prateleira",
+        "sapateira",
+        "andares",
+        "metal",
+        "plastico",
+        "organizador",
+        "multiuso",
+        "prata",
+        "sapatos",
+        "calcados"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdvo-mcb1mf1khcohec",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "6f9a0bc30d0eedaec0405bc568e0801f7d2eae2eac97fe553c87b6fd1b5c3426",
+        "affiliateLink": "https://s.shopee.com.br/3B9Rcwn4JK"
+      }
     }
   },
   "slots": {
@@ -26108,7 +26133,8 @@
     "2026-12-02:13:20": "627750190:22798875695",
     "2026-12-02:13:30": "1512108548:22898395702",
     "2026-12-02:13:40": "1516162680:23598944493",
-    "2026-12-02:14:50": "408653169:52858085838"
+    "2026-12-02:14:50": "408653169:52858085838",
+    "2026-12-02:15:10": "1619145136:23694425028"
   },
-  "cursor": 0
+  "cursor": 2
 }

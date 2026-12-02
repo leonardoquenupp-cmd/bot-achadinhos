@@ -25086,6 +25086,29 @@
         "affiliateLink": "https://s.shopee.com.br/3B9Rcwn4JK"
       },
       "messageId": 1221
+    },
+    "1640225490:22898950882": {
+      "status": "pending",
+      "slot": "2026-12-02:15:20",
+      "at": "2026-12-02T18:22:07.972Z",
+      "fingerprint": [
+        "cera",
+        "carnauba",
+        "protecao",
+        "brilho",
+        "automotivo",
+        "500ml",
+        "veloxx",
+        "protec"
+      ],
+      "imageIdentity": "/file/br-11134207-820ls-mrhjdhd76yo576",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "2a451d7713513fb2757b34a2ad4e20374a0b245e5ecfa8ad08e266e50e7bfde2",
+        "affiliateLink": "https://s.shopee.com.br/BVqBg2ulT"
+      }
     }
   },
   "slots": {
@@ -26135,7 +26158,8 @@
     "2026-12-02:13:30": "1512108548:22898395702",
     "2026-12-02:13:40": "1516162680:23598944493",
     "2026-12-02:14:50": "408653169:52858085838",
-    "2026-12-02:15:10": "1619145136:23694425028"
+    "2026-12-02:15:10": "1619145136:23694425028",
+    "2026-12-02:15:20": "1640225490:22898950882"
   },
-  "cursor": 2
+  "cursor": 4
 }

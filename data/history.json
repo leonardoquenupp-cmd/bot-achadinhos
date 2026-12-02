@@ -24366,6 +24366,33 @@
         "affiliateLink": "https://s.shopee.com.br/9V3QJpKeLy"
       },
       "messageId": 1194
+    },
+    "1763738649:58208172122": {
+      "status": "pending",
+      "slot": "2026-12-01:21:20",
+      "at": "2026-12-02T00:21:53.602Z",
+      "fingerprint": [
+        "par",
+        "lampadas",
+        "luz",
+        "led",
+        "pingo",
+        "t10",
+        "projetor",
+        "canhao",
+        "6000k",
+        "esmagada",
+        "extra",
+        "forte"
+      ],
+      "imageIdentity": "/file/br-11134207-820l4-mogapjqfzsw319",
+      "family": "par-lampadas",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "ee9a4982429b499c8d74e4a35bc1f3df735c3dcfddc7ba6fef7a0ce42371bf3b",
+        "affiliateLink": "https://s.shopee.com.br/4LLK8Fm5TZ"
+      }
     }
   },
   "slots": {
@@ -25388,7 +25415,8 @@
     "2026-12-01:20:40": "1567170120:23698655366",
     "2026-12-01:20:50": "1553736756:58266561904",
     "2026-12-01:21:00": "277532736:23393882001",
-    "2026-12-01:21:10": "1118628847:58267716675"
+    "2026-12-01:21:10": "1118628847:58267716675",
+    "2026-12-01:21:20": "1763738649:58208172122"
   },
-  "cursor": 7
+  "cursor": 8
 }

@@ -25583,6 +25583,31 @@
         "affiliateLink": "https://s.shopee.com.br/4B1zIysHMT"
       },
       "messageId": 1240
+    },
+    "1604777172:48455645740": {
+      "status": "pending",
+      "slot": "2026-12-02:20:50",
+      "at": "2026-12-02T23:51:51.148Z",
+      "fingerprint": [
+        "atualizar",
+        "suporte",
+        "celular",
+        "tablet",
+        "dobravel",
+        "portatil",
+        "ajustavel",
+        "apoio",
+        "mesa",
+        "geek"
+      ],
+      "imageIdentity": "/file/cn-11134207-820l4-mtd75l6yo6bqc6",
+      "family": "atualizar-suporte",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7ec74169439d1eeba84fcb2cb7fbead8401b2874eaec546e9b45fdf7f5ad05a0",
+        "affiliateLink": "https://s.shopee.com.br/3qP8m7gONd"
+      }
     }
   },
   "slots": {
@@ -26651,7 +26676,8 @@
     "2026-12-02:19:30": "391739739:22194555567",
     "2026-12-02:20:20": "1592199608:23794994613",
     "2026-12-02:20:30": "389340562:56703243327",
-    "2026-12-02:20:40": "552896405:16692338189"
+    "2026-12-02:20:40": "552896405:16692338189",
+    "2026-12-02:20:50": "1604777172:48455645740"
   },
-  "cursor": 8
+  "cursor": 9
 }

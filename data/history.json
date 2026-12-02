@@ -24695,9 +24695,9 @@
       "messageId": 1206
     },
     "535109067:58207987788": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:09:50",
-      "at": "2026-12-02T12:51:51.181Z",
+      "at": "2026-12-02T12:51:54.311Z",
       "fingerprint": [
         "limpa",
         "tenis",
@@ -24721,7 +24721,8 @@
       "receipt": {
         "captionHash": "b84f10232cb52c451d87aee0e8fc5037ef69766fbd29e15338e4eb0ce1ece7e2",
         "affiliateLink": "https://s.shopee.com.br/5qA8Cpendg"
-      }
+      },
+      "messageId": 1207
     }
   },
   "slots": {

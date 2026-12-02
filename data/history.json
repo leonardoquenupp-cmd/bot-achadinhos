@@ -25420,6 +25420,33 @@
         "affiliateLink": "https://s.shopee.com.br/8AY3Arwx9K"
       },
       "messageId": 1234
+    },
+    "413762733:23294376740": {
+      "status": "pending",
+      "slot": "2026-12-02:19:10",
+      "at": "2026-12-02T22:11:46.591Z",
+      "fingerprint": [
+        "camiseta",
+        "esportiva",
+        "solta",
+        "listras",
+        "reflexivas",
+        "estampadas",
+        "respiravel",
+        "absorcao",
+        "umidade",
+        "casual",
+        "mulheres",
+        "verao"
+      ],
+      "imageIdentity": "/file/sg-11134201-824gx-med13j20xekjcc",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "0d528783a8cde2b6ca5ac57233e2c1b3cf6b55753cc80c76ca121d82108d7112",
+        "affiliateLink": "https://s.shopee.com.br/50b5Vjf4Bb"
+      }
     }
   },
   "slots": {
@@ -26482,7 +26509,8 @@
     "2026-12-02:17:40": "1821028004:58212112927",
     "2026-12-02:18:30": "337287596:23498317667",
     "2026-12-02:18:40": "440510446:22120264436",
-    "2026-12-02:18:50": "594157579:21599248399"
+    "2026-12-02:18:50": "594157579:21599248399",
+    "2026-12-02:19:10": "413762733:23294376740"
   },
-  "cursor": 13
+  "cursor": 16
 }

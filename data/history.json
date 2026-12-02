@@ -24746,6 +24746,26 @@
         "affiliateLink": "https://s.shopee.com.br/3qP3UXAMYU"
       },
       "messageId": 1208
+    },
+    "1397772996:20299558422": {
+      "status": "pending",
+      "slot": "2026-12-02:10:40",
+      "at": "2026-12-02T13:41:44.188Z",
+      "fingerprint": [
+        "creatina",
+        "ultra",
+        "pote",
+        "300g",
+        "ftw"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-meourptjpj4194",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "ae37ef282a082628771e657ecf90ed1d5eb693a01834dbd08b6c6268c602e7b5",
+        "affiliateLink": "https://s.shopee.com.br/5qAB3z7XqS"
+      }
     }
   },
   "slots": {
@@ -25782,7 +25802,8 @@
     "2026-12-02:09:30": "1240425443:58203288339",
     "2026-12-02:09:40": "328666563:22793090494",
     "2026-12-02:09:50": "535109067:58207987788",
-    "2026-12-02:10:00": "811213370:23093900302"
+    "2026-12-02:10:00": "811213370:23093900302",
+    "2026-12-02:10:40": "1397772996:20299558422"
   },
-  "cursor": 7
+  "cursor": 9
 }

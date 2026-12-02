@@ -24396,9 +24396,9 @@
       "messageId": 1195
     },
     "811879342:23097346417": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:22:10",
-      "at": "2026-12-02T01:11:29.738Z",
+      "at": "2026-12-02T01:11:32.402Z",
       "fingerprint": [
         "liquidificador",
         "rosa",
@@ -24414,7 +24414,8 @@
       "receipt": {
         "captionHash": "2a4a29cc8794a098fcb9adde75f7bb0a38a9426ab86eac0da3f7a2ae08f73ce9",
         "affiliateLink": "https://s.shopee.com.br/4B1wyjxM9G"
-      }
+      },
+      "messageId": 1196
     }
   },
   "slots": {

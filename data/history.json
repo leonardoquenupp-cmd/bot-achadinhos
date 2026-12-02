@@ -24416,6 +24416,36 @@
         "affiliateLink": "https://s.shopee.com.br/4B1wyjxM9G"
       },
       "messageId": 1196
+    },
+    "1252008226:56916164670": {
+      "status": "pending",
+      "slot": "2026-12-01:22:20",
+      "at": "2026-12-02T01:21:31.862Z",
+      "fingerprint": [
+        "pastilha",
+        "canfora",
+        "armario",
+        "guarda",
+        "roupa",
+        "gaveta",
+        "sapateira",
+        "cheiro",
+        "guardado",
+        "elimina",
+        "mau",
+        "odor",
+        "tracas",
+        "mofo",
+        "antimofo"
+      ],
+      "imageIdentity": "/file/br-11134207-820m0-ms0idm7rw7bb6d",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "f6ae18b42f87f0099a93a03f19bf25afb688bc27d95c7ccf4bd52ca7e64919e6",
+        "affiliateLink": "https://s.shopee.com.br/AUvzAet7uJ"
+      }
     }
   },
   "slots": {
@@ -25440,7 +25470,8 @@
     "2026-12-01:21:00": "277532736:23393882001",
     "2026-12-01:21:10": "1118628847:58267716675",
     "2026-12-01:21:20": "1763738649:58208172122",
-    "2026-12-01:22:10": "811879342:23097346417"
+    "2026-12-01:22:10": "811879342:23097346417",
+    "2026-12-01:22:20": "1252008226:56916164670"
   },
-  "cursor": 10
+  "cursor": 13
 }

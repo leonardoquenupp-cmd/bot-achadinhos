@@ -24932,9 +24932,9 @@
       "messageId": 1215
     },
     "1408367819:23394279595": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:13:10",
-      "at": "2026-12-02T16:11:40.827Z",
+      "at": "2026-12-02T16:11:44.302Z",
       "fingerprint": [
         "ventilador",
         "teto",
@@ -24959,7 +24959,8 @@
       "receipt": {
         "captionHash": "da8e2af011c5c60eb75a8fee51f20eaffa6db36775cc2ef2a61185607a9db821",
         "affiliateLink": "https://s.shopee.com.br/1BOMzT3Vu7"
-      }
+      },
+      "messageId": 1216
     }
   },
   "slots": {

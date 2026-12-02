@@ -25139,9 +25139,9 @@
       "messageId": 1223
     },
     "869193731:22096426333": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:15:50",
-      "at": "2026-12-02T18:51:48.933Z",
+      "at": "2026-12-02T18:51:51.974Z",
       "fingerprint": [
         "calca",
         "mom",
@@ -25159,7 +25159,8 @@
       "receipt": {
         "captionHash": "24b7874f04443c814bc2d95349c4f319e4b9d38ed20d4e3b0db3adeb9fd728a7",
         "affiliateLink": "https://s.shopee.com.br/BVpxGCPV2"
-      }
+      },
+      "messageId": 1224
     }
   },
   "slots": {

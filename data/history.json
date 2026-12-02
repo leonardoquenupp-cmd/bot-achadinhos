@@ -25504,9 +25504,9 @@
       "messageId": 1237
     },
     "1592199608:23794994613": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:20:20",
-      "at": "2026-12-02T23:22:20.607Z",
+      "at": "2026-12-02T23:22:22.835Z",
       "fingerprint": [
         "escorredor",
         "kitchen",
@@ -25526,7 +25526,8 @@
       "receipt": {
         "captionHash": "6711ee63f403e01dc97195cf1d944cba5634f1588649cba9723fbe1ce9f45e5a",
         "affiliateLink": "https://s.shopee.com.br/1BOLRJ9bOM"
-      }
+      },
+      "messageId": 1238
     }
   },
   "slots": {

@@ -25277,9 +25277,9 @@
       "messageId": 1228
     },
     "811213370:22597777290": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:17:20",
-      "at": "2026-12-02T20:21:44.680Z",
+      "at": "2026-12-02T20:21:47.231Z",
       "fingerprint": [
         "regata",
         "blusa",
@@ -25295,7 +25295,8 @@
       "receipt": {
         "captionHash": "7ca7b1802689e8fc2396808a928f9a9f2a9302b8b895a3737ed7fcf184e71dee",
         "affiliateLink": "https://s.shopee.com.br/70M5yKew1y"
-      }
+      },
+      "messageId": 1229
     }
   },
   "slots": {

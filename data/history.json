@@ -24989,9 +24989,9 @@
       "messageId": 1217
     },
     "1512108548:22898395702": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:13:30",
-      "at": "2026-12-02T16:31:57.176Z",
+      "at": "2026-12-02T16:32:00.032Z",
       "fingerprint": [
         "luminaria",
         "meia",
@@ -25012,7 +25012,8 @@
       "receipt": {
         "captionHash": "1faf77f1aea7059ac9b318546c63db82413e8bd2f727d97f64d9c2e989dfb0c4",
         "affiliateLink": "https://s.shopee.com.br/1qe3lLYuHV"
-      }
+      },
+      "messageId": 1218
     }
   },
   "slots": {

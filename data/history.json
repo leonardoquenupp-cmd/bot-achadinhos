@@ -24748,9 +24748,9 @@
       "messageId": 1208
     },
     "1397772996:20299558422": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:10:40",
-      "at": "2026-12-02T13:41:44.188Z",
+      "at": "2026-12-02T13:41:47.205Z",
       "fingerprint": [
         "creatina",
         "ultra",
@@ -24765,7 +24765,8 @@
       "receipt": {
         "captionHash": "ae37ef282a082628771e657ecf90ed1d5eb693a01834dbd08b6c6268c602e7b5",
         "affiliateLink": "https://s.shopee.com.br/5qAB3z7XqS"
-      }
+      },
+      "messageId": 1209
     }
   },
   "slots": {

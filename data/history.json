@@ -24418,9 +24418,9 @@
       "messageId": 1196
     },
     "1252008226:56916164670": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:22:20",
-      "at": "2026-12-02T01:21:31.862Z",
+      "at": "2026-12-02T01:21:36.339Z",
       "fingerprint": [
         "pastilha",
         "canfora",
@@ -24445,7 +24445,8 @@
       "receipt": {
         "captionHash": "f6ae18b42f87f0099a93a03f19bf25afb688bc27d95c7ccf4bd52ca7e64919e6",
         "affiliateLink": "https://s.shopee.com.br/AUvzAet7uJ"
-      }
+      },
+      "messageId": 1197
     }
   },
   "slots": {

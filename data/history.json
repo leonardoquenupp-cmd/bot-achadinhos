@@ -25224,9 +25224,9 @@
       "messageId": 1226
     },
     "415835973:16793190004": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:17:00",
-      "at": "2026-12-02T20:02:23.671Z",
+      "at": "2026-12-02T20:02:25.979Z",
       "fingerprint": [
         "tapete",
         "cozinha",
@@ -25242,7 +25242,8 @@
       "receipt": {
         "captionHash": "5de08d7f5ca6412e8656e0b4772010f0983c3498c6bfbee01242ebb3e8bef4e4",
         "affiliateLink": "https://s.shopee.com.br/5fqknZsTFm"
-      }
+      },
+      "messageId": 1227
     }
   },
   "slots": {

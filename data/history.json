@@ -24499,6 +24499,32 @@
         "affiliateLink": "https://s.shopee.com.br/1BOI81Y6Za"
       },
       "messageId": 1199
+    },
+    "538116453:20197606430": {
+      "status": "pending",
+      "slot": "2026-12-01:22:50",
+      "at": "2026-12-02T01:51:58.843Z",
+      "fingerprint": [
+        "tenis",
+        "iate",
+        "hospitalar",
+        "enfermeira",
+        "cozinha",
+        "pro",
+        "trabalho",
+        "soft",
+        "works",
+        "bb80",
+        "rev2"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lqddw7j6544fc9",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "f2afcc5368b57da25e79bb664d6655e55cdec1e2a2a269be6543c3aaafd0547b",
+        "affiliateLink": "https://s.shopee.com.br/7VIPbQkjL2"
+      }
     }
   },
   "slots": {
@@ -25526,7 +25552,8 @@
     "2026-12-01:22:10": "811879342:23097346417",
     "2026-12-01:22:20": "1252008226:56916164670",
     "2026-12-01:22:30": "1502995549:46816447833",
-    "2026-12-01:22:40": "733004301:58209547752"
+    "2026-12-01:22:40": "733004301:58209547752",
+    "2026-12-01:22:50": "538116453:20197606430"
   },
-  "cursor": 1
+  "cursor": 4
 }

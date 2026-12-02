@@ -24345,9 +24345,9 @@
       "messageId": 1193
     },
     "1118628847:58267716675": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-01:21:10",
-      "at": "2026-12-02T00:12:07.774Z",
+      "at": "2026-12-02T00:12:16.467Z",
       "fingerprint": [
         "blusa",
         "ciganinha",
@@ -24364,7 +24364,8 @@
       "receipt": {
         "captionHash": "4dcf99fbac449e1aec22efa6cf517bfbb908b39d064396175159330cfd6acafe",
         "affiliateLink": "https://s.shopee.com.br/9V3QJpKeLy"
-      }
+      },
+      "messageId": 1194
     }
   },
   "slots": {

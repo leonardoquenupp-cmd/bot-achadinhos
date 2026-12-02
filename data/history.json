@@ -24554,6 +24554,29 @@
         "affiliateLink": "https://s.shopee.com.br/7KyvUiBTyy"
       },
       "messageId": 1201
+    },
+    "1351679961:23497914753": {
+      "status": "pending",
+      "slot": "2026-12-02:08:30",
+      "at": "2026-12-02T11:31:46.686Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "speaker",
+        "bluetooth",
+        "rgb",
+        "portatil",
+        "usb",
+        "aux"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m15rs3z25u1a91",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "b1d2f719100d134e806e416b31ba6c57a1e5182cb4087f0baacdddc6bfc11473",
+        "affiliateLink": "https://s.shopee.com.br/40iYIWm4E0"
+      }
     }
   },
   "slots": {
@@ -25583,7 +25606,8 @@
     "2026-12-01:22:30": "1502995549:46816447833",
     "2026-12-01:22:40": "733004301:58209547752",
     "2026-12-01:22:50": "538116453:20197606430",
-    "2026-12-02:08:10": "1707289960:58266778999"
+    "2026-12-02:08:10": "1707289960:58266778999",
+    "2026-12-02:08:30": "1351679961:23497914753"
   },
-  "cursor": 7
+  "cursor": 8
 }

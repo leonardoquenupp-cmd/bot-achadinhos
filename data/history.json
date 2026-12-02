@@ -25450,9 +25450,9 @@
       "messageId": 1235
     },
     "451332066:22597492386": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:19:20",
-      "at": "2026-12-02T22:21:47.290Z",
+      "at": "2026-12-02T22:21:51.181Z",
       "fingerprint": [
         "massageador",
         "bolas",
@@ -25471,7 +25471,8 @@
       "receipt": {
         "captionHash": "30b2ba8f13ee163bf27f4cbc09a8672854a13fecd7c353efeb49b421be853a01",
         "affiliateLink": "https://s.shopee.com.br/8AY7h2xBiM"
-      }
+      },
+      "messageId": 1236
     }
   },
   "slots": {

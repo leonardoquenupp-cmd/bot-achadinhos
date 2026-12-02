@@ -24879,9 +24879,9 @@
       "messageId": 1213
     },
     "1858087626:58215946864": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:11:50",
-      "at": "2026-12-02T14:51:47.383Z",
+      "at": "2026-12-02T14:51:49.898Z",
       "fingerprint": [
         "froog",
         "calca",
@@ -24904,7 +24904,8 @@
       "receipt": {
         "captionHash": "5fd7630816c86a64752ca7a11dfffb552925d307a8c9aea7b0eb60a49dfaa9ae",
         "affiliateLink": "https://s.shopee.com.br/8AY7TxhxGK"
-      }
+      },
+      "messageId": 1214
     }
   },
   "slots": {

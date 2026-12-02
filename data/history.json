@@ -25189,9 +25189,9 @@
       "messageId": 1225
     },
     "1662955195:22799196468": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:16:50",
-      "at": "2026-12-02T19:52:02.243Z",
+      "at": "2026-12-02T19:52:06.186Z",
       "fingerprint": [
         "carregador",
         "45w",
@@ -25220,7 +25220,8 @@
       "receipt": {
         "captionHash": "25efe6e4f56eacbd062fbc9b0d199227ab01acab1589198e9f428e48d309c103",
         "affiliateLink": "https://s.shopee.com.br/40iYLKQesg"
-      }
+      },
+      "messageId": 1226
     }
   },
   "slots": {

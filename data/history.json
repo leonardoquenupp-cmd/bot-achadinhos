@@ -24930,6 +24930,36 @@
         "affiliateLink": "https://s.shopee.com.br/1qe40T3aBC"
       },
       "messageId": 1215
+    },
+    "1408367819:23394279595": {
+      "status": "pending",
+      "slot": "2026-12-02:13:10",
+      "at": "2026-12-02T16:11:40.827Z",
+      "fingerprint": [
+        "ventilador",
+        "teto",
+        "100w",
+        "bivolt",
+        "helices",
+        "oval",
+        "led",
+        "bulbo",
+        "cores",
+        "e27",
+        "controle",
+        "funcao",
+        "timing",
+        "luminaria",
+        "ventila"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mw8omwrgiha8fa",
+      "family": "ventilador-teto",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "da8e2af011c5c60eb75a8fee51f20eaffa6db36775cc2ef2a61185607a9db821",
+        "affiliateLink": "https://s.shopee.com.br/1BOMzT3Vu7"
+      }
     }
   },
   "slots": {
@@ -25973,7 +26003,8 @@
     "2026-12-02:11:30": "406722479:58257757327",
     "2026-12-02:11:40": "439463736:58219246435",
     "2026-12-02:11:50": "1858087626:58215946864",
-    "2026-12-02:12:50": "1121630519:22594246146"
+    "2026-12-02:12:50": "1121630519:22594246146",
+    "2026-12-02:13:10": "1408367819:23394279595"
   },
-  "cursor": 7
+  "cursor": 8
 }

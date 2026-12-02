@@ -24343,6 +24343,28 @@
         "affiliateLink": "https://s.shopee.com.br/9zzhBqZ0EX"
       },
       "messageId": 1193
+    },
+    "1118628847:58267716675": {
+      "status": "pending",
+      "slot": "2026-12-01:21:10",
+      "at": "2026-12-02T00:12:07.774Z",
+      "fingerprint": [
+        "blusa",
+        "ciganinha",
+        "laco",
+        "nas",
+        "alcas",
+        "babado",
+        "duplo"
+      ],
+      "imageIdentity": "/file/br-11134207-820le-msurk7txbkzo52",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "4dcf99fbac449e1aec22efa6cf517bfbb908b39d064396175159330cfd6acafe",
+        "affiliateLink": "https://s.shopee.com.br/9V3QJpKeLy"
+      }
     }
   },
   "slots": {
@@ -25364,7 +25386,8 @@
     "2026-12-01:20:30": "1731657310:58204057552",
     "2026-12-01:20:40": "1567170120:23698655366",
     "2026-12-01:20:50": "1553736756:58266561904",
-    "2026-12-01:21:00": "277532736:23393882001"
+    "2026-12-01:21:00": "277532736:23393882001",
+    "2026-12-01:21:10": "1118628847:58267716675"
   },
-  "cursor": 4
+  "cursor": 7
 }

@@ -24610,9 +24610,9 @@
       "messageId": 1203
     },
     "298435930:21497454288": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:09:20",
-      "at": "2026-12-02T12:21:47.624Z",
+      "at": "2026-12-02T12:21:50.337Z",
       "fingerprint": [
         "jogo",
         "lencol",
@@ -24634,7 +24634,8 @@
       "receipt": {
         "captionHash": "050f1ae2e1e690fe71c8a63ceadb62ce0dc00de4fa07eb249571a4813bb8d72f",
         "affiliateLink": "https://s.shopee.com.br/6q2gnv75Ll"
-      }
+      },
+      "messageId": 1204
     }
   },
   "slots": {

@@ -24663,6 +24663,35 @@
         "affiliateLink": "https://s.shopee.com.br/60TZSPOPuP"
       },
       "messageId": 1205
+    },
+    "328666563:22793090494": {
+      "status": "pending",
+      "slot": "2026-12-02:09:40",
+      "at": "2026-12-02T12:42:20.757Z",
+      "fingerprint": [
+        "air",
+        "pro",
+        "tws",
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooth",
+        "1mini",
+        "fones",
+        "esportivos",
+        "android",
+        "ios",
+        "iphone"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lwghsqx5css501",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fe6a0484c0d8b6d3430ec0d47f4d397c6a7fbe655435b9dc9db0a1c6b22ee0e5",
+        "affiliateLink": "https://s.shopee.com.br/6AmyClk0bS"
+      }
     }
   },
   "slots": {
@@ -25696,7 +25725,8 @@
     "2026-12-02:08:30": "1351679961:23497914753",
     "2026-12-02:09:10": "1800673560:58209770732",
     "2026-12-02:09:20": "298435930:21497454288",
-    "2026-12-02:09:30": "1240425443:58203288339"
+    "2026-12-02:09:30": "1240425443:58203288339",
+    "2026-12-02:09:40": "328666563:22793090494"
   },
-  "cursor": 16
+  "cursor": 1
 }

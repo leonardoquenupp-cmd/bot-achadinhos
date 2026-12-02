@@ -24820,6 +24820,31 @@
         "affiliateLink": "https://s.shopee.com.br/8KrStaTCy4"
       },
       "messageId": 1211
+    },
+    "406722479:58257757327": {
+      "status": "pending",
+      "slot": "2026-12-02:11:30",
+      "at": "2026-12-02T14:31:51.719Z",
+      "fingerprint": [
+        "fones",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooth",
+        "clipe",
+        "sao",
+        "adequados",
+        "esportes",
+        "livre"
+      ],
+      "imageIdentity": "/file/sg-11134201-820l8-mna418yhnlz4b8",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "11d8a4e9af5f26bd1add275b9ec99a28faab83f93b0e85a4aa7071e91dba0c7b",
+        "affiliateLink": "https://s.shopee.com.br/8AY7L56gFd"
+      }
     }
   },
   "slots": {
@@ -25859,7 +25884,8 @@
     "2026-12-02:10:00": "811213370:23093900302",
     "2026-12-02:10:40": "1397772996:20299558422",
     "2026-12-02:11:10": "988030305:23397600706",
-    "2026-12-02:11:20": "404780588:58204026938"
+    "2026-12-02:11:20": "404780588:58204026938",
+    "2026-12-02:11:30": "406722479:58257757327"
   },
-  "cursor": 15
+  "cursor": 0
 }

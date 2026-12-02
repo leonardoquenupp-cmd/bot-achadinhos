@@ -25318,6 +25318,32 @@
         "affiliateLink": "https://s.shopee.com.br/2gDBJBhXqy"
       },
       "messageId": 1230
+    },
+    "1821028004:58212112927": {
+      "status": "pending",
+      "slot": "2026-12-02:17:40",
+      "at": "2026-12-02T20:41:20.917Z",
+      "fingerprint": [
+        "fones",
+        "tws",
+        "sem",
+        "fio",
+        "cores",
+        "sortidas",
+        "som",
+        "grave",
+        "agudo",
+        "visor",
+        "digital"
+      ],
+      "imageIdentity": "/file/br-11134207-820lg-mp7t3tvuc9ae9d",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "7d1f1e4555745ab3c799f8cf6797b32c9c52f841c3f54ee698b236b3450e962f",
+        "affiliateLink": "https://s.shopee.com.br/9fMv2wQUic"
+      }
     }
   },
   "slots": {
@@ -26376,7 +26402,8 @@
     "2026-12-02:17:00": "415835973:16793190004",
     "2026-12-02:17:10": "386263059:41862019652",
     "2026-12-02:17:20": "811213370:22597777290",
-    "2026-12-02:17:30": "785541033:23992806766"
+    "2026-12-02:17:30": "785541033:23992806766",
+    "2026-12-02:17:40": "1821028004:58212112927"
   },
-  "cursor": 4
+  "cursor": 5
 }

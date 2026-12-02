@@ -24317,6 +24317,31 @@
         "affiliateLink": "https://s.shopee.com.br/1qe2Kl4eJC"
       },
       "messageId": 1192
+    },
+    "277532736:23393882001": {
+      "status": "pending",
+      "slot": "2026-12-01:21:00",
+      "at": "2026-12-02T00:02:43.077Z",
+      "fingerprint": [
+        "sapato",
+        "tenis",
+        "antiderrapante",
+        "babuche",
+        "cozinha",
+        "limpeza",
+        "enfermagem",
+        "trabalho",
+        "spider",
+        "pro"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfaepdbkwrnqed",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "a98d81a8e2ceb35f96e4ac1c786c6af89817a5e74c015bbd736f6be584b34eeb",
+        "affiliateLink": "https://s.shopee.com.br/9zzhBqZ0EX"
+      }
     }
   },
   "slots": {
@@ -25337,7 +25362,8 @@
     "2026-12-01:20:20": "1572491828:22094298275",
     "2026-12-01:20:30": "1731657310:58204057552",
     "2026-12-01:20:40": "1567170120:23698655366",
-    "2026-12-01:20:50": "1553736756:58266561904"
+    "2026-12-01:20:50": "1553736756:58266561904",
+    "2026-12-01:21:00": "277532736:23393882001"
   },
-  "cursor": 1
+  "cursor": 4
 }

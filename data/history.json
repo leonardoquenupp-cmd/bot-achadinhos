@@ -24797,9 +24797,9 @@
       "messageId": 1210
     },
     "404780588:58204026938": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:11:20",
-      "at": "2026-12-02T14:22:17.876Z",
+      "at": "2026-12-02T14:22:20.171Z",
       "fingerprint": [
         "cheirinho",
         "aromatizante",
@@ -24818,7 +24818,8 @@
       "receipt": {
         "captionHash": "6d3bbd3aaa2186715db7f1c4e1e4268aa5248cd8e422272810f04476546d48e3",
         "affiliateLink": "https://s.shopee.com.br/8KrStaTCy4"
-      }
+      },
+      "messageId": 1211
     }
   },
   "slots": {

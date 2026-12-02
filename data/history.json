@@ -24848,9 +24848,9 @@
       "messageId": 1212
     },
     "439463736:58219246435": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:11:40",
-      "at": "2026-12-02T14:41:50.833Z",
+      "at": "2026-12-02T14:41:53.639Z",
       "fingerprint": [
         "cartao",
         "memoria",
@@ -24875,7 +24875,8 @@
       "receipt": {
         "captionHash": "f114a569f4952183911a1ff578150f91e15b7abfeb3258e84013509038474d74",
         "affiliateLink": "https://s.shopee.com.br/9Kk3EUf0CA"
-      }
+      },
+      "messageId": 1213
     }
   },
   "slots": {

@@ -25187,6 +25187,40 @@
         "affiliateLink": "https://s.shopee.com.br/9zzlzGLjc2"
       },
       "messageId": 1225
+    },
+    "1662955195:22799196468": {
+      "status": "pending",
+      "slot": "2026-12-02:16:50",
+      "at": "2026-12-02T19:52:02.243Z",
+      "fingerprint": [
+        "carregador",
+        "45w",
+        "tipo",
+        "turbo",
+        "originalpara",
+        "galaxy",
+        "a50",
+        "a52s",
+        "a54",
+        "a70",
+        "a72",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "ultra",
+        "s24",
+        "envio",
+        "imediato"
+      ],
+      "imageIdentity": "/file/br-11134207-820lc-mr62kjvxmrycf5",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "25efe6e4f56eacbd062fbc9b0d199227ab01acab1589198e9f428e48d309c103",
+        "affiliateLink": "https://s.shopee.com.br/40iYLKQesg"
+      }
     }
   },
   "slots": {
@@ -26240,7 +26274,8 @@
     "2026-12-02:15:20": "1640225490:22898950882",
     "2026-12-02:15:30": "378486098:20097676356",
     "2026-12-02:15:50": "869193731:22096426333",
-    "2026-12-02:16:40": "1397076460:23698853317"
+    "2026-12-02:16:40": "1397076460:23698853317",
+    "2026-12-02:16:50": "1662955195:22799196468"
   },
-  "cursor": 11
+  "cursor": 13
 }

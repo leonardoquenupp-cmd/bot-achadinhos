@@ -25112,9 +25112,9 @@
       "messageId": 1222
     },
     "378486098:20097676356": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:15:30",
-      "at": "2026-12-02T18:31:48.458Z",
+      "at": "2026-12-02T18:31:51.154Z",
       "fingerprint": [
         "tws",
         "air31",
@@ -25135,7 +25135,8 @@
       "receipt": {
         "captionHash": "cee20c8cde54eedac81890d06aaf49c5e69230d55a41fb200683864d7a27b5de",
         "affiliateLink": "https://s.shopee.com.br/1BON0Ctf6y"
-      }
+      },
+      "messageId": 1223
     }
   },
   "slots": {

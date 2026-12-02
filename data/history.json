@@ -24877,6 +24877,34 @@
         "affiliateLink": "https://s.shopee.com.br/9Kk3EUf0CA"
       },
       "messageId": 1213
+    },
+    "1858087626:58215946864": {
+      "status": "pending",
+      "slot": "2026-12-02:11:50",
+      "at": "2026-12-02T14:51:47.383Z",
+      "fingerprint": [
+        "froog",
+        "calca",
+        "legging",
+        "feminina",
+        "roupa",
+        "academia",
+        "bolso",
+        "zero",
+        "transparencia",
+        "cintura",
+        "alta",
+        "elastica",
+        "fitness"
+      ],
+      "imageIdentity": "/file/br-11134207-820m7-mt4m2bpslcskae",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "5fd7630816c86a64752ca7a11dfffb552925d307a8c9aea7b0eb60a49dfaa9ae",
+        "affiliateLink": "https://s.shopee.com.br/8AY7TxhxGK"
+      }
     }
   },
   "slots": {
@@ -25918,7 +25946,8 @@
     "2026-12-02:11:10": "988030305:23397600706",
     "2026-12-02:11:20": "404780588:58204026938",
     "2026-12-02:11:30": "406722479:58257757327",
-    "2026-12-02:11:40": "439463736:58219246435"
+    "2026-12-02:11:40": "439463736:58219246435",
+    "2026-12-02:11:50": "1858087626:58215946864"
   },
-  "cursor": 1
+  "cursor": 4
 }

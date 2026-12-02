@@ -24394,6 +24394,27 @@
         "affiliateLink": "https://s.shopee.com.br/4LLK8Fm5TZ"
       },
       "messageId": 1195
+    },
+    "811879342:23097346417": {
+      "status": "pending",
+      "slot": "2026-12-01:22:10",
+      "at": "2026-12-02T01:11:29.738Z",
+      "fingerprint": [
+        "liquidificador",
+        "rosa",
+        "britania",
+        "1400w",
+        "velocidades",
+        "blq1300rs"
+      ],
+      "imageIdentity": "/file/sg-11134201-825a8-munydl7qexon55",
+      "family": "utensilios",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "2a4a29cc8794a098fcb9adde75f7bb0a38a9426ab86eac0da3f7a2ae08f73ce9",
+        "affiliateLink": "https://s.shopee.com.br/4B1wyjxM9G"
+      }
     }
   },
   "slots": {
@@ -25417,7 +25438,8 @@
     "2026-12-01:20:50": "1553736756:58266561904",
     "2026-12-01:21:00": "277532736:23393882001",
     "2026-12-01:21:10": "1118628847:58267716675",
-    "2026-12-01:21:20": "1763738649:58208172122"
+    "2026-12-01:21:20": "1763738649:58208172122",
+    "2026-12-01:22:10": "811879342:23097346417"
   },
-  "cursor": 8
+  "cursor": 10
 }

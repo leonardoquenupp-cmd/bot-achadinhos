@@ -24693,6 +24693,35 @@
         "affiliateLink": "https://s.shopee.com.br/6AmyClk0bS"
       },
       "messageId": 1206
+    },
+    "535109067:58207987788": {
+      "status": "pending",
+      "slot": "2026-12-02:09:50",
+      "at": "2026-12-02T12:51:51.181Z",
+      "fingerprint": [
+        "limpa",
+        "tenis",
+        "spray",
+        "eco",
+        "clean",
+        "power",
+        "500ml",
+        "limpeza",
+        "profunda",
+        "remove",
+        "sujeiras",
+        "encardidos",
+        "facil",
+        "aplicacao"
+      ],
+      "imageIdentity": "/file/br-11134207-820mf-mmopamqgpvk074",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "b84f10232cb52c451d87aee0e8fc5037ef69766fbd29e15338e4eb0ce1ece7e2",
+        "affiliateLink": "https://s.shopee.com.br/5qA8Cpendg"
+      }
     }
   },
   "slots": {
@@ -25727,7 +25756,8 @@
     "2026-12-02:09:10": "1800673560:58209770732",
     "2026-12-02:09:20": "298435930:21497454288",
     "2026-12-02:09:30": "1240425443:58203288339",
-    "2026-12-02:09:40": "328666563:22793090494"
+    "2026-12-02:09:40": "328666563:22793090494",
+    "2026-12-02:09:50": "535109067:58207987788"
   },
-  "cursor": 1
+  "cursor": 4
 }

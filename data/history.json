@@ -24961,6 +24961,31 @@
         "affiliateLink": "https://s.shopee.com.br/1BOMzT3Vu7"
       },
       "messageId": 1216
+    },
+    "627750190:22798875695": {
+      "status": "pending",
+      "slot": "2026-12-02:13:20",
+      "at": "2026-12-02T16:21:44.716Z",
+      "fingerprint": [
+        "headset",
+        "gamer",
+        "tgt",
+        "diver",
+        "rainbow",
+        "drivers",
+        "40mm",
+        "preto",
+        "dvr",
+        "rgb02"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mf1f34sgcnwkd3",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "99ddb0319d45ffb39fed94f02f373d9b1f39c00eb0b3ebe14252696cbd517974",
+        "affiliateLink": "https://s.shopee.com.br/6L6T9iDey6"
+      }
     }
   },
   "slots": {
@@ -26005,7 +26030,8 @@
     "2026-12-02:11:40": "439463736:58219246435",
     "2026-12-02:11:50": "1858087626:58215946864",
     "2026-12-02:12:50": "1121630519:22594246146",
-    "2026-12-02:13:10": "1408367819:23394279595"
+    "2026-12-02:13:10": "1408367819:23394279595",
+    "2026-12-02:13:20": "627750190:22798875695"
   },
-  "cursor": 8
+  "cursor": 11
 }

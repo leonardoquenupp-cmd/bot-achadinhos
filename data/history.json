@@ -24846,6 +24846,36 @@
         "affiliateLink": "https://s.shopee.com.br/8AY7L56gFd"
       },
       "messageId": 1212
+    },
+    "439463736:58219246435": {
+      "status": "pending",
+      "slot": "2026-12-02:11:40",
+      "at": "2026-12-02T14:41:50.833Z",
+      "fingerprint": [
+        "cartao",
+        "memoria",
+        "micro",
+        "8gb",
+        "16gb",
+        "32gb",
+        "64gb",
+        "128gb",
+        "256gb",
+        "512gb",
+        "classe",
+        "alta",
+        "velocidade",
+        "celular",
+        "camera"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mtpd56er7n5s39",
+      "family": "cartao-memoria",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "f114a569f4952183911a1ff578150f91e15b7abfeb3258e84013509038474d74",
+        "affiliateLink": "https://s.shopee.com.br/9Kk3EUf0CA"
+      }
     }
   },
   "slots": {
@@ -25886,7 +25916,8 @@
     "2026-12-02:10:40": "1397772996:20299558422",
     "2026-12-02:11:10": "988030305:23397600706",
     "2026-12-02:11:20": "404780588:58204026938",
-    "2026-12-02:11:30": "406722479:58257757327"
+    "2026-12-02:11:30": "406722479:58257757327",
+    "2026-12-02:11:40": "439463736:58219246435"
   },
-  "cursor": 0
+  "cursor": 1
 }

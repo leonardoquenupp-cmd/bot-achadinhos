@@ -24769,9 +24769,9 @@
       "messageId": 1209
     },
     "988030305:23397600706": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:11:10",
-      "at": "2026-12-02T14:12:12.386Z",
+      "at": "2026-12-02T14:12:15.307Z",
       "fingerprint": [
         "cesto",
         "roupa",
@@ -24793,7 +24793,8 @@
       "receipt": {
         "captionHash": "64147aafd16e93d9bc773a62cc8df892851484c589238c634558e91285ea93e3",
         "affiliateLink": "https://s.shopee.com.br/AUw0YSa4S3"
-      }
+      },
+      "messageId": 1210
     }
   },
   "slots": {

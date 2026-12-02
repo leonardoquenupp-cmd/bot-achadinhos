@@ -25366,6 +25366,33 @@
         "affiliateLink": "https://s.shopee.com.br/30pzwdzZCW"
       },
       "messageId": 1232
+    },
+    "440510446:22120264436": {
+      "status": "pending",
+      "slot": "2026-12-02:18:40",
+      "at": "2026-12-02T21:42:05.208Z",
+      "fingerprint": [
+        "suporte",
+        "universal",
+        "carro",
+        "celular",
+        "base",
+        "ventosa",
+        "painel",
+        "liso",
+        "gps",
+        "uber",
+        "motorista",
+        "app"
+      ],
+      "imageIdentity": "/file/br-11134207-820m2-mqdfnd6waigw99",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "3e2158ea34e5e4ebb92a21b10ac6994b30ab3acad985d0de17629dc4dac58c76",
+        "affiliateLink": "https://s.shopee.com.br/gS70LiVKE"
+      }
     }
   },
   "slots": {
@@ -26426,7 +26453,8 @@
     "2026-12-02:17:20": "811213370:22597777290",
     "2026-12-02:17:30": "785541033:23992806766",
     "2026-12-02:17:40": "1821028004:58212112927",
-    "2026-12-02:18:30": "337287596:23498317667"
+    "2026-12-02:18:30": "337287596:23498317667",
+    "2026-12-02:18:40": "440510446:22120264436"
   },
-  "cursor": 8
+  "cursor": 11
 }

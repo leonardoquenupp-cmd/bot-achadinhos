@@ -25528,6 +25528,36 @@
         "affiliateLink": "https://s.shopee.com.br/1BOLRJ9bOM"
       },
       "messageId": 1238
+    },
+    "389340562:56703243327": {
+      "status": "pending",
+      "slot": "2026-12-02:20:30",
+      "at": "2026-12-02T23:32:21.876Z",
+      "fingerprint": [
+        "lampada",
+        "farol",
+        "xenon",
+        "projetor",
+        "led",
+        "super",
+        "branca",
+        "6500k",
+        "chip",
+        "moto",
+        "carro",
+        "forte",
+        "plug",
+        "and",
+        "play"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-midvpaic74060e",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "d9016452052e8dfdf7e32ced1314908f01c71d98c15933e6feb9c55ef2959fd7",
+        "affiliateLink": "https://s.shopee.com.br/8pnojMDPl5"
+      }
     }
   },
   "slots": {
@@ -26594,7 +26624,8 @@
     "2026-12-02:19:10": "413762733:23294376740",
     "2026-12-02:19:20": "451332066:22597492386",
     "2026-12-02:19:30": "391739739:22194555567",
-    "2026-12-02:20:20": "1592199608:23794994613"
+    "2026-12-02:20:20": "1592199608:23794994613",
+    "2026-12-02:20:30": "389340562:56703243327"
   },
-  "cursor": 3
+  "cursor": 6
 }

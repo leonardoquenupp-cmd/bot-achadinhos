@@ -24987,6 +24987,32 @@
         "affiliateLink": "https://s.shopee.com.br/6L6T9iDey6"
       },
       "messageId": 1217
+    },
+    "1512108548:22898395702": {
+      "status": "pending",
+      "slot": "2026-12-02:13:30",
+      "at": "2026-12-02T16:31:57.176Z",
+      "fingerprint": [
+        "luminaria",
+        "meia",
+        "lua",
+        "estetica",
+        "mesa",
+        "tons",
+        "ajustavel",
+        "salao",
+        "beleza",
+        "limpeza",
+        "pele"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m8f7ture5cdtfe",
+      "family": "luminaria-meia",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "1faf77f1aea7059ac9b318546c63db82413e8bd2f727d97f64d9c2e989dfb0c4",
+        "affiliateLink": "https://s.shopee.com.br/1qe3lLYuHV"
+      }
     }
   },
   "slots": {
@@ -26032,7 +26058,8 @@
     "2026-12-02:11:50": "1858087626:58215946864",
     "2026-12-02:12:50": "1121630519:22594246146",
     "2026-12-02:13:10": "1408367819:23394279595",
-    "2026-12-02:13:20": "627750190:22798875695"
+    "2026-12-02:13:20": "627750190:22798875695",
+    "2026-12-02:13:30": "1512108548:22898395702"
   },
-  "cursor": 11
+  "cursor": 12
 }

@@ -24636,6 +24636,32 @@
         "affiliateLink": "https://s.shopee.com.br/6q2gnv75Ll"
       },
       "messageId": 1204
+    },
+    "1240425443:58203288339": {
+      "status": "pending",
+      "slot": "2026-12-02:09:30",
+      "at": "2026-12-02T12:32:38.766Z",
+      "fingerprint": [
+        "power",
+        "bank",
+        "portatil",
+        "pack",
+        "magsafe",
+        "cabo",
+        "iphone",
+        "rapido",
+        "20w",
+        "usb",
+        "lightning"
+      ],
+      "imageIdentity": "/file/br-11134211-820lc-mucv7fk5r7k28f",
+      "family": "power-bank",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "ab612d49c58b175a6f177e738a3c7055532436e084858aa331b1503bb056c6cc",
+        "affiliateLink": "https://s.shopee.com.br/60TZSPOPuP"
+      }
     }
   },
   "slots": {
@@ -25668,7 +25694,8 @@
     "2026-12-02:08:10": "1707289960:58266778999",
     "2026-12-02:08:30": "1351679961:23497914753",
     "2026-12-02:09:10": "1800673560:58209770732",
-    "2026-12-02:09:20": "298435930:21497454288"
+    "2026-12-02:09:20": "298435930:21497454288",
+    "2026-12-02:09:30": "1240425443:58203288339"
   },
-  "cursor": 14
+  "cursor": 16
 }

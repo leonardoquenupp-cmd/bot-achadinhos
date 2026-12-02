@@ -24906,6 +24906,29 @@
         "affiliateLink": "https://s.shopee.com.br/8AY7TxhxGK"
       },
       "messageId": 1214
+    },
+    "1121630519:22594246146": {
+      "status": "pending",
+      "slot": "2026-12-02:12:50",
+      "at": "2026-12-02T15:52:03.313Z",
+      "fingerprint": [
+        "carregador",
+        "portatil",
+        "bateria",
+        "power",
+        "bank",
+        "80000mah",
+        "50000mah",
+        "turbo"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdx6-mcjbjhim9lnqfe",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "83aaaa12907700c70d47f13247fa95e698e8e0aa6d0208660d206e7f38a14d44",
+        "affiliateLink": "https://s.shopee.com.br/1qe40T3aBC"
+      }
     }
   },
   "slots": {
@@ -25948,7 +25971,8 @@
     "2026-12-02:11:20": "404780588:58204026938",
     "2026-12-02:11:30": "406722479:58257757327",
     "2026-12-02:11:40": "439463736:58219246435",
-    "2026-12-02:11:50": "1858087626:58215946864"
+    "2026-12-02:11:50": "1858087626:58215946864",
+    "2026-12-02:12:50": "1121630519:22594246146"
   },
-  "cursor": 4
+  "cursor": 7
 }

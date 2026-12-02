@@ -25473,6 +25473,34 @@
         "affiliateLink": "https://s.shopee.com.br/8AY7h2xBiM"
       },
       "messageId": 1236
+    },
+    "391739739:22194555567": {
+      "status": "pending",
+      "slot": "2026-12-02:19:30",
+      "at": "2026-12-02T22:31:25.878Z",
+      "fingerprint": [
+        "fone",
+        "bluetooth",
+        "esportivo",
+        "g37",
+        "gancho",
+        "base",
+        "carga",
+        "led",
+        "grave",
+        "potente",
+        "toque",
+        "inteligente",
+        "anjgg"
+      ],
+      "imageIdentity": "/file/sg-11134201-825a1-mfwuniqgbuoc85",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "8b20f0c770cb0ec1af169b15277bf913c62d8c1992904505565b779407b1a419",
+        "affiliateLink": "https://s.shopee.com.br/9zzlRYPE2a"
+      }
     }
   },
   "slots": {
@@ -26537,7 +26565,8 @@
     "2026-12-02:18:40": "440510446:22120264436",
     "2026-12-02:18:50": "594157579:21599248399",
     "2026-12-02:19:10": "413762733:23294376740",
-    "2026-12-02:19:20": "451332066:22597492386"
+    "2026-12-02:19:20": "451332066:22597492386",
+    "2026-12-02:19:30": "391739739:22194555567"
   },
-  "cursor": 17
+  "cursor": 0
 }

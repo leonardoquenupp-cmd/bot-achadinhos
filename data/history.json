@@ -25039,6 +25039,26 @@
         "affiliateLink": "https://s.shopee.com.br/5VXIBZke4n"
       },
       "messageId": 1219
+    },
+    "408653169:52858085838": {
+      "status": "pending",
+      "slot": "2026-12-02:14:50",
+      "at": "2026-12-02T17:51:44.949Z",
+      "fingerprint": [
+        "garrafa",
+        "termica",
+        "cabo",
+        "madeira",
+        "cafe"
+      ],
+      "imageIdentity": "/file/br-11134207-820ma-mvd7eu0ozvuo27",
+      "family": "garrafas",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "30d740b92d4cdec8661943858c7876da3ff1585a2fc824c014c5d514abed4e41",
+        "affiliateLink": "https://s.shopee.com.br/4LLNkpFuLD"
+      }
     }
   },
   "slots": {
@@ -26086,7 +26106,8 @@
     "2026-12-02:13:10": "1408367819:23394279595",
     "2026-12-02:13:20": "627750190:22798875695",
     "2026-12-02:13:30": "1512108548:22898395702",
-    "2026-12-02:13:40": "1516162680:23598944493"
+    "2026-12-02:13:40": "1516162680:23598944493",
+    "2026-12-02:14:50": "408653169:52858085838"
   },
-  "cursor": 15
+  "cursor": 0
 }

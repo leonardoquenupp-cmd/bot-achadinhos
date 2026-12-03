@@ -25857,9 +25857,9 @@
       "messageId": 1250
     },
     "1363037345:58211027880": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:09:40",
-      "at": "2026-12-03T12:42:17.375Z",
+      "at": "2026-12-03T12:42:21.072Z",
       "fingerprint": [
         "suporte",
         "aluminio",
@@ -25878,7 +25878,8 @@
       "receipt": {
         "captionHash": "7b2bb60756c5dd8bb042e190fd206552eb9abf76d3e32844e2abb98d78f56dc7",
         "affiliateLink": "https://s.shopee.com.br/1BOOb1UuI4"
-      }
+      },
+      "messageId": 1251
     }
   },
   "slots": {

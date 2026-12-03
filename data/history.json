@@ -26081,6 +26081,26 @@
         "affiliateLink": "https://s.shopee.com.br/1CRKTUMGx"
       },
       "messageId": 1259
+    },
+    "296363855:11449531351": {
+      "status": "pending",
+      "slot": "2026-12-03:20:30",
+      "at": "2026-12-03T23:32:05.619Z",
+      "fingerprint": [
+        "tapete",
+        "sala",
+        "peludo",
+        "altura",
+        "shaggy"
+      ],
+      "imageIdentity": "/file/br-11134207-820lb-mujb331c9og0e9",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "a7f502a345f1f6b87cb224efed4e245b804263f7666877b0ec2cb38c5cfbe7dc",
+        "affiliateLink": "https://s.shopee.com.br/2LaLzq5a3o"
+      }
     }
   },
   "slots": {
@@ -27168,7 +27188,8 @@
     "2026-12-03:11:40": "1127030290:22497983911",
     "2026-12-03:12:00": "976399075:54464117054",
     "2026-12-03:14:40": "453625401:14777575386",
-    "2026-12-03:19:10": "1881165473:58216309711"
+    "2026-12-03:19:10": "1881165473:58216309711",
+    "2026-12-03:20:30": "296363855:11449531351"
   },
-  "cursor": 13
+  "cursor": 15
 }

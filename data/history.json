@@ -25880,6 +25880,29 @@
         "affiliateLink": "https://s.shopee.com.br/1BOOb1UuI4"
       },
       "messageId": 1251
+    },
+    "1518048481:58257330060": {
+      "status": "pending",
+      "slot": "2026-12-03:09:50",
+      "at": "2026-12-03T12:52:10.377Z",
+      "fingerprint": [
+        "vestido",
+        "plus",
+        "size",
+        "soltinho",
+        "dois",
+        "tamanhos",
+        "varias",
+        "cores"
+      ],
+      "imageIdentity": "/file/br-11134207-820m4-mm2bgmooii2o0f",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "3bf350f1a252876d21577e90e4ef5b5008db893ec1e0ac2f9b39b03ded2f7754",
+        "affiliateLink": "https://s.shopee.com.br/5VXNgruhpm"
+      }
     }
   },
   "slots": {
@@ -26959,7 +26982,8 @@
     "2026-12-03:09:10": "343246764:23592875532",
     "2026-12-03:09:20": "1020746654:58258350523",
     "2026-12-03:09:30": "1350120855:21898281469",
-    "2026-12-03:09:40": "1363037345:58211027880"
+    "2026-12-03:09:40": "1363037345:58211027880",
+    "2026-12-03:09:50": "1518048481:58257330060"
   },
-  "cursor": 13
+  "cursor": 16
 }

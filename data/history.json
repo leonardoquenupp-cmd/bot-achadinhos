@@ -25797,6 +25797,38 @@
         "affiliateLink": "https://s.shopee.com.br/1LholJjuZo"
       },
       "messageId": 1248
+    },
+    "1020746654:58258350523": {
+      "status": "pending",
+      "slot": "2026-12-03:09:20",
+      "at": "2026-12-03T12:22:11.269Z",
+      "fingerprint": [
+        "carregador",
+        "bateria",
+        "automotivo",
+        "12v",
+        "ate",
+        "300",
+        "amperes",
+        "carga",
+        "lenta",
+        "inteligente",
+        "portatil",
+        "carro",
+        "moto",
+        "caminhao",
+        "bivolt",
+        "110",
+        "220"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mmrn8nenv3t02c",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "5f47b800cd15487ceeb0766bb1ff01b542d5a093e448177e6bf0de3f414fcb91",
+        "affiliateLink": "https://s.shopee.com.br/gS7ynDDLh"
+      }
     }
   },
   "slots": {
@@ -26873,7 +26905,8 @@
     "2026-12-02:22:40": "373745451:21499360913",
     "2026-12-02:22:50": "1754134369:58267776581",
     "2026-12-03:08:20": "1643124670:22299514421",
-    "2026-12-03:09:10": "343246764:23592875532"
+    "2026-12-03:09:10": "343246764:23592875532",
+    "2026-12-03:09:20": "1020746654:58258350523"
   },
-  "cursor": 6
+  "cursor": 9
 }

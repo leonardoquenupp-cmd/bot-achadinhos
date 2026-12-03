@@ -25640,9 +25640,9 @@
       "messageId": 1242
     },
     "809827771:28717329394": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:21:10",
-      "at": "2026-12-03T00:12:12.027Z",
+      "at": "2026-12-03T00:12:14.289Z",
       "fingerprint": [
         "mini",
         "200w",
@@ -25665,7 +25665,8 @@
       "receipt": {
         "captionHash": "a0c32a6a4c80eca172c6f3eb73bb3e20a84314114df822939af05bedab957486",
         "affiliateLink": "https://s.shopee.com.br/114xOxhEeG"
-      }
+      },
+      "messageId": 1243
     }
   },
   "slots": {

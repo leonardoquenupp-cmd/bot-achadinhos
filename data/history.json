@@ -25715,6 +25715,34 @@
         "affiliateLink": "https://s.shopee.com.br/114x9sOTGH"
       },
       "messageId": 1245
+    },
+    "1754134369:58267776581": {
+      "status": "pending",
+      "slot": "2026-12-02:22:50",
+      "at": "2026-12-03T01:52:28.098Z",
+      "fingerprint": [
+        "toalha",
+        "jacquard",
+        "coracao",
+        "banhao",
+        "75x1",
+        "50m",
+        "311g",
+        "maciez",
+        "alta",
+        "absorcao",
+        "100",
+        "algodao",
+        "premium"
+      ],
+      "imageIdentity": "/file/br-11134207-820lo-msvy65ycrw9267",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "234f53a5c9c9afc105a0aa0cb4fad057289d744986c393917b54188d11f9e6f8",
+        "affiliateLink": "https://s.shopee.com.br/9V3TMcdsTt"
+      }
     }
   },
   "slots": {
@@ -26788,7 +26816,8 @@
     "2026-12-02:21:00": "445101578:23193518683",
     "2026-12-02:21:10": "809827771:28717329394",
     "2026-12-02:22:10": "1607422451:58213251206",
-    "2026-12-02:22:40": "373745451:21499360913"
+    "2026-12-02:22:40": "373745451:21499360913",
+    "2026-12-02:22:50": "1754134369:58267776581"
   },
-  "cursor": 0
+  "cursor": 1
 }

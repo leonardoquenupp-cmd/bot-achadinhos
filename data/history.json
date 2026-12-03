@@ -25692,6 +25692,28 @@
         "affiliateLink": "https://s.shopee.com.br/1CQLJmYTJ"
       },
       "messageId": 1244
+    },
+    "373745451:21499360913": {
+      "status": "pending",
+      "slot": "2026-12-02:22:40",
+      "at": "2026-12-03T01:41:43.818Z",
+      "fingerprint": [
+        "suporte",
+        "celular",
+        "brisa",
+        "super",
+        "fixador",
+        "painel",
+        "carro"
+      ],
+      "imageIdentity": "/file/sg-11134201-82623-mlt4ygg1hq84fa",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "e4262f75dd7863f99751620477eafcc1c28aaf0a2a71021f78fb341a13eb261f",
+        "affiliateLink": "https://s.shopee.com.br/114x9sOTGH"
+      }
     }
   },
   "slots": {
@@ -26764,7 +26786,8 @@
     "2026-12-02:20:50": "1604777172:48455645740",
     "2026-12-02:21:00": "445101578:23193518683",
     "2026-12-02:21:10": "809827771:28717329394",
-    "2026-12-02:22:10": "1607422451:58213251206"
+    "2026-12-02:22:10": "1607422451:58213251206",
+    "2026-12-02:22:40": "373745451:21499360913"
   },
-  "cursor": 16
+  "cursor": 0
 }

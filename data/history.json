@@ -25906,9 +25906,9 @@
       "messageId": 1252
     },
     "1515197988:22094807317": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:11:00",
-      "at": "2026-12-03T14:02:06.626Z",
+      "at": "2026-12-03T14:02:10.844Z",
       "fingerprint": [
         "varao",
         "cortina",
@@ -25923,7 +25923,8 @@
       "receipt": {
         "captionHash": "54f630afdf7376442c0f7859c24192167c11d5ff8013177647bda84d46b427c2",
         "affiliateLink": "https://s.shopee.com.br/3LStGZWt8S"
-      }
+      },
+      "messageId": 1253
     }
   },
   "slots": {

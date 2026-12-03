@@ -25927,9 +25927,9 @@
       "messageId": 1253
     },
     "1777086855:58258649130": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:11:20",
-      "at": "2026-12-03T14:21:59.872Z",
+      "at": "2026-12-03T14:22:02.375Z",
       "fingerprint": [
         "abranuv",
         "pro2",
@@ -25952,7 +25952,8 @@
       "receipt": {
         "captionHash": "027ee9c662e6e405f58006cdee23cb25e29f880866b4c703d150fc5c9a18b9e9",
         "affiliateLink": "https://s.shopee.com.br/9pgMvcd1qS"
-      }
+      },
+      "messageId": 1254
     }
   },
   "slots": {

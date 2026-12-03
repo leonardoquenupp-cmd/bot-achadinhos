@@ -25667,6 +25667,30 @@
         "affiliateLink": "https://s.shopee.com.br/114xOxhEeG"
       },
       "messageId": 1243
+    },
+    "1607422451:58213251206": {
+      "status": "pending",
+      "slot": "2026-12-02:22:10",
+      "at": "2026-12-03T01:11:59.652Z",
+      "fingerprint": [
+        "torneira",
+        "braco",
+        "mecanico",
+        "360",
+        "cozinha",
+        "banheiro",
+        "estilo",
+        "tecnologico",
+        "moderno"
+      ],
+      "imageIdentity": "/file/br-11134207-820lo-mpx9rcj1f1ts9a",
+      "family": "torneira-braco",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "870fe6cd0b1d65eaca015b26ff252602d511c2dc288136e9edb17441d2ff5d7f",
+        "affiliateLink": "https://s.shopee.com.br/1CQLJmYTJ"
+      }
     }
   },
   "slots": {
@@ -26738,7 +26762,8 @@
     "2026-12-02:20:40": "552896405:16692338189",
     "2026-12-02:20:50": "1604777172:48455645740",
     "2026-12-02:21:00": "445101578:23193518683",
-    "2026-12-02:21:10": "809827771:28717329394"
+    "2026-12-02:21:10": "809827771:28717329394",
+    "2026-12-02:22:10": "1607422451:58213251206"
   },
-  "cursor": 13
+  "cursor": 16
 }

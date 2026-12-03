@@ -25669,9 +25669,9 @@
       "messageId": 1243
     },
     "1607422451:58213251206": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:22:10",
-      "at": "2026-12-03T01:11:59.652Z",
+      "at": "2026-12-03T01:12:01.769Z",
       "fingerprint": [
         "torneira",
         "braco",
@@ -25690,7 +25690,8 @@
       "receipt": {
         "captionHash": "870fe6cd0b1d65eaca015b26ff252602d511c2dc288136e9edb17441d2ff5d7f",
         "affiliateLink": "https://s.shopee.com.br/1CQLJmYTJ"
-      }
+      },
+      "messageId": 1244
     }
   },
   "slots": {

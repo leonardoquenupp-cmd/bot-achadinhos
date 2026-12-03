@@ -25981,6 +25981,33 @@
         "affiliateLink": "https://s.shopee.com.br/8KrZFluZOw"
       },
       "messageId": 1255
+    },
+    "1127030290:22497983911": {
+      "status": "pending",
+      "slot": "2026-12-03:11:40",
+      "at": "2026-12-03T14:41:44.786Z",
+      "fingerprint": [
+        "pro",
+        "touch",
+        "screen",
+        "anc",
+        "fones",
+        "ouvido",
+        "sem",
+        "fio",
+        "tws",
+        "cancelamento",
+        "ruido",
+        "bluetooth"
+      ],
+      "imageIdentity": "/file/sg-11134201-7raun-man589gkeyc1db",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fdb16a78047b343a0734099b3d6ff30510879318daf0ea55db11efa9cdf4abce",
+        "affiliateLink": "https://s.shopee.com.br/8fUPRIQSLW"
+      }
     }
   },
   "slots": {
@@ -27064,7 +27091,8 @@
     "2026-12-03:09:50": "1518048481:58257330060",
     "2026-12-03:11:00": "1515197988:22094807317",
     "2026-12-03:11:20": "1777086855:58258649130",
-    "2026-12-03:11:30": "1758150457:58207834279"
+    "2026-12-03:11:30": "1758150457:58207834279",
+    "2026-12-03:11:40": "1127030290:22497983911"
   },
-  "cursor": 5
+  "cursor": 7
 }

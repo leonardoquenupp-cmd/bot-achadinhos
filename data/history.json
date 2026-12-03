@@ -25609,6 +25609,34 @@
         "affiliateLink": "https://s.shopee.com.br/3qP8m7gONd"
       },
       "messageId": 1241
+    },
+    "445101578:23193518683": {
+      "status": "pending",
+      "slot": "2026-12-02:21:00",
+      "at": "2026-12-03T00:01:56.722Z",
+      "fingerprint": [
+        "bermuda",
+        "modeladora",
+        "anagua",
+        "cinta",
+        "short",
+        "feminino",
+        "modelador",
+        "alta",
+        "compressao",
+        "reduz",
+        "medidas",
+        "pos",
+        "parto"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m29x89by72l25f",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "973efef39f08dc473912b6b6e7e55fb5d16452e2128fe526b9d2990e006e36a7",
+        "affiliateLink": "https://s.shopee.com.br/8VAxsZggaQ"
+      }
     }
   },
   "slots": {
@@ -26678,7 +26706,8 @@
     "2026-12-02:20:20": "1592199608:23794994613",
     "2026-12-02:20:30": "389340562:56703243327",
     "2026-12-02:20:40": "552896405:16692338189",
-    "2026-12-02:20:50": "1604777172:48455645740"
+    "2026-12-02:20:50": "1604777172:48455645740",
+    "2026-12-02:21:00": "445101578:23193518683"
   },
-  "cursor": 9
+  "cursor": 12
 }

@@ -26057,9 +26057,9 @@
       "messageId": 1258
     },
     "1881165473:58216309711": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:19:10",
-      "at": "2026-12-03T22:12:03.491Z",
+      "at": "2026-12-03T22:12:06.413Z",
       "fingerprint": [
         "panos",
         "microfibra",
@@ -26079,7 +26079,8 @@
       "receipt": {
         "captionHash": "7d6987be8cd0774a33a44a171ba8ce34d6c90d324cfc8e5d3ba356ed92ef305e",
         "affiliateLink": "https://s.shopee.com.br/1CRKTUMGx"
-      }
+      },
+      "messageId": 1259
     }
   },
   "slots": {

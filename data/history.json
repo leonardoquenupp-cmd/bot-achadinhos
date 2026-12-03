@@ -26055,6 +26055,31 @@
         "affiliateLink": "https://s.shopee.com.br/50b7FdQXkg"
       },
       "messageId": 1258
+    },
+    "1881165473:58216309711": {
+      "status": "pending",
+      "slot": "2026-12-03:19:10",
+      "at": "2026-12-03T22:12:03.491Z",
+      "fingerprint": [
+        "panos",
+        "microfibra",
+        "premium",
+        "gigantes",
+        "60x80",
+        "limpeza",
+        "automotiva",
+        "casa",
+        "varios",
+        "cores"
+      ],
+      "imageIdentity": "/file/br-11134207-820m0-mrygxcak49ac96",
+      "family": "panos-microfibra",
+      "department": "outros",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "7d6987be8cd0774a33a44a171ba8ce34d6c90d324cfc8e5d3ba356ed92ef305e",
+        "affiliateLink": "https://s.shopee.com.br/1CRKTUMGx"
+      }
     }
   },
   "slots": {
@@ -27141,7 +27166,8 @@
     "2026-12-03:11:30": "1758150457:58207834279",
     "2026-12-03:11:40": "1127030290:22497983911",
     "2026-12-03:12:00": "976399075:54464117054",
-    "2026-12-03:14:40": "453625401:14777575386"
+    "2026-12-03:14:40": "453625401:14777575386",
+    "2026-12-03:19:10": "1881165473:58216309711"
   },
-  "cursor": 12
+  "cursor": 13
 }

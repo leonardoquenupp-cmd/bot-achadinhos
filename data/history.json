@@ -25717,9 +25717,9 @@
       "messageId": 1245
     },
     "1754134369:58267776581": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:22:50",
-      "at": "2026-12-03T01:52:28.098Z",
+      "at": "2026-12-03T01:52:30.652Z",
       "fingerprint": [
         "toalha",
         "jacquard",
@@ -25742,7 +25742,8 @@
       "receipt": {
         "captionHash": "234f53a5c9c9afc105a0aa0cb4fad057289d744986c393917b54188d11f9e6f8",
         "affiliateLink": "https://s.shopee.com.br/9V3TMcdsTt"
-      }
+      },
+      "messageId": 1246
     }
   },
   "slots": {

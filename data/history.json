@@ -25925,6 +25925,34 @@
         "affiliateLink": "https://s.shopee.com.br/3LStGZWt8S"
       },
       "messageId": 1253
+    },
+    "1777086855:58258649130": {
+      "status": "pending",
+      "slot": "2026-12-03:11:20",
+      "at": "2026-12-03T14:21:59.872Z",
+      "fingerprint": [
+        "abranuv",
+        "pro2",
+        "travesseiro",
+        "cervical",
+        "ergonomico",
+        "espuma",
+        "memory",
+        "sono",
+        "profundo",
+        "sem",
+        "insonia",
+        "5431",
+        "top"
+      ],
+      "imageIdentity": "/file/sg-11134201-825b0-mq8wa2jym9kx46",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "027ee9c662e6e405f58006cdee23cb25e29f880866b4c703d150fc5c9a18b9e9",
+        "affiliateLink": "https://s.shopee.com.br/9pgMvcd1qS"
+      }
     }
   },
   "slots": {
@@ -27006,7 +27034,8 @@
     "2026-12-03:09:30": "1350120855:21898281469",
     "2026-12-03:09:40": "1363037345:58211027880",
     "2026-12-03:09:50": "1518048481:58257330060",
-    "2026-12-03:11:00": "1515197988:22094807317"
+    "2026-12-03:11:00": "1515197988:22094807317",
+    "2026-12-03:11:20": "1777086855:58258649130"
   },
-  "cursor": 1
+  "cursor": 3
 }

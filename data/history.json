@@ -25904,6 +25904,26 @@
         "affiliateLink": "https://s.shopee.com.br/5VXNgruhpm"
       },
       "messageId": 1252
+    },
+    "1515197988:22094807317": {
+      "status": "pending",
+      "slot": "2026-12-03:11:00",
+      "at": "2026-12-03T14:02:06.626Z",
+      "fingerprint": [
+        "varao",
+        "cortina",
+        "00mt",
+        "madeira",
+        "completo"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mj19qn7vv1fl31",
+      "family": "varao-cortina",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "54f630afdf7376442c0f7859c24192167c11d5ff8013177647bda84d46b427c2",
+        "affiliateLink": "https://s.shopee.com.br/3LStGZWt8S"
+      }
     }
   },
   "slots": {
@@ -26984,7 +27004,8 @@
     "2026-12-03:09:20": "1020746654:58258350523",
     "2026-12-03:09:30": "1350120855:21898281469",
     "2026-12-03:09:40": "1363037345:58211027880",
-    "2026-12-03:09:50": "1518048481:58257330060"
+    "2026-12-03:09:50": "1518048481:58257330060",
+    "2026-12-03:11:00": "1515197988:22094807317"
   },
-  "cursor": 16
+  "cursor": 1
 }

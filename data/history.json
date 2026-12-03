@@ -25882,9 +25882,9 @@
       "messageId": 1251
     },
     "1518048481:58257330060": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:09:50",
-      "at": "2026-12-03T12:52:10.377Z",
+      "at": "2026-12-03T12:52:13.906Z",
       "fingerprint": [
         "vestido",
         "plus",
@@ -25902,7 +25902,8 @@
       "receipt": {
         "captionHash": "3bf350f1a252876d21577e90e4ef5b5008db893ec1e0ac2f9b39b03ded2f7754",
         "affiliateLink": "https://s.shopee.com.br/5VXNgruhpm"
-      }
+      },
+      "messageId": 1252
     }
   },
   "slots": {

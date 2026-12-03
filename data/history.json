@@ -25611,9 +25611,9 @@
       "messageId": 1241
     },
     "445101578:23193518683": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-02:21:00",
-      "at": "2026-12-03T00:01:56.722Z",
+      "at": "2026-12-03T00:01:59.326Z",
       "fingerprint": [
         "bermuda",
         "modeladora",
@@ -25636,7 +25636,8 @@
       "receipt": {
         "captionHash": "973efef39f08dc473912b6b6e7e55fb5d16452e2128fe526b9d2990e006e36a7",
         "affiliateLink": "https://s.shopee.com.br/8VAxsZggaQ"
-      }
+      },
+      "messageId": 1242
     }
   },
   "slots": {

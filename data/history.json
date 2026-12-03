@@ -25954,6 +25954,32 @@
         "affiliateLink": "https://s.shopee.com.br/9pgMvcd1qS"
       },
       "messageId": 1254
+    },
+    "1758150457:58207834279": {
+      "status": "pending",
+      "slot": "2026-12-03:11:30",
+      "at": "2026-12-03T14:32:28.033Z",
+      "fingerprint": [
+        "capa",
+        "cobrir",
+        "carro",
+        "grossa",
+        "forrada",
+        "100",
+        "impermeavel",
+        "protecao",
+        "sol",
+        "chuva",
+        "granizo"
+      ],
+      "imageIdentity": "/file/br-11134207-820ln-mnq8yvwpps74d5",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "f85298ff82e62cd4df15625ec59a5f3298e3f3df12e9258e51e94281c83d146e",
+        "affiliateLink": "https://s.shopee.com.br/8KrZFluZOw"
+      }
     }
   },
   "slots": {
@@ -27036,7 +27062,8 @@
     "2026-12-03:09:40": "1363037345:58211027880",
     "2026-12-03:09:50": "1518048481:58257330060",
     "2026-12-03:11:00": "1515197988:22094807317",
-    "2026-12-03:11:20": "1777086855:58258649130"
+    "2026-12-03:11:20": "1777086855:58258649130",
+    "2026-12-03:11:30": "1758150457:58207834279"
   },
-  "cursor": 3
+  "cursor": 5
 }

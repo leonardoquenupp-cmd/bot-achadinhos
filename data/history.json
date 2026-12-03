@@ -25830,6 +25830,30 @@
         "affiliateLink": "https://s.shopee.com.br/gS7ynDDLh"
       },
       "messageId": 1249
+    },
+    "1350120855:21898281469": {
+      "status": "pending",
+      "slot": "2026-12-03:09:30",
+      "at": "2026-12-03T12:31:46.089Z",
+      "fingerprint": [
+        "fone",
+        "bluetooth",
+        "microfone",
+        "estereo",
+        "cancelamento",
+        "ruido",
+        "estojo",
+        "carregador",
+        "300mah"
+      ],
+      "imageIdentity": "/file/sg-11134201-8259n-muupcenj4vlzeb",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "334616df8e99dde7b2a5703cfe81be5f2ac0e481f486a0fb18c6a8838a6eae88",
+        "affiliateLink": "https://s.shopee.com.br/6q2lKnygs2"
+      }
     }
   },
   "slots": {
@@ -26907,7 +26931,8 @@
     "2026-12-02:22:50": "1754134369:58267776581",
     "2026-12-03:08:20": "1643124670:22299514421",
     "2026-12-03:09:10": "343246764:23592875532",
-    "2026-12-03:09:20": "1020746654:58258350523"
+    "2026-12-03:09:20": "1020746654:58258350523",
+    "2026-12-03:09:30": "1350120855:21898281469"
   },
-  "cursor": 9
+  "cursor": 12
 }

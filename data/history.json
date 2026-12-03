@@ -25771,9 +25771,9 @@
       "messageId": 1247
     },
     "343246764:23592875532": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:09:10",
-      "at": "2026-12-03T12:11:52.826Z",
+      "at": "2026-12-03T12:11:56.145Z",
       "fingerprint": [
         "formas",
         "silicone",
@@ -25795,7 +25795,8 @@
       "receipt": {
         "captionHash": "d8768539385448b4f4714721cabaea0cf32855470411f53ba788c33143634a99",
         "affiliateLink": "https://s.shopee.com.br/1LholJjuZo"
-      }
+      },
+      "messageId": 1248
     }
   },
   "slots": {

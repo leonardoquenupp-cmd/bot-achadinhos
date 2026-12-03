@@ -26009,6 +26009,30 @@
         "affiliateLink": "https://s.shopee.com.br/8fUPRIQSLW"
       },
       "messageId": 1256
+    },
+    "976399075:54464117054": {
+      "status": "pending",
+      "slot": "2026-12-03:12:00",
+      "at": "2026-12-03T15:01:49.373Z",
+      "fingerprint": [
+        "ajustador",
+        "calca",
+        "cintura",
+        "jeans",
+        "sem",
+        "costura",
+        "fivela",
+        "borboleta",
+        "redutor"
+      ],
+      "imageIdentity": "/file/br-11134207-820m8-mrnadxevk0041e",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b69ae4cf660c58ed3fd619267a062b1ed7904d9be56b7df973810498a7566bda",
+        "affiliateLink": "https://s.shopee.com.br/8KrZ44jv5Z"
+      }
     }
   },
   "slots": {
@@ -27093,7 +27117,8 @@
     "2026-12-03:11:00": "1515197988:22094807317",
     "2026-12-03:11:20": "1777086855:58258649130",
     "2026-12-03:11:30": "1758150457:58207834279",
-    "2026-12-03:11:40": "1127030290:22497983911"
+    "2026-12-03:11:40": "1127030290:22497983911",
+    "2026-12-03:12:00": "976399075:54464117054"
   },
-  "cursor": 7
+  "cursor": 9
 }

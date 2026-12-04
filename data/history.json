@@ -26126,9 +26126,9 @@
       "messageId": 1261
     },
     "522247961:26979350831": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:22:20",
-      "at": "2026-12-04T01:22:03.629Z",
+      "at": "2026-12-04T01:22:06.504Z",
       "fingerprint": [
         "y39",
         "mini",
@@ -26151,7 +26151,8 @@
       "receipt": {
         "captionHash": "68387434afcef640663dc585fedf5054a38d65ff05a4a6ba5486e80f9c1dab5d",
         "affiliateLink": "https://s.shopee.com.br/9fMwbpp6iC"
-      }
+      },
+      "messageId": 1262
     }
   },
   "slots": {

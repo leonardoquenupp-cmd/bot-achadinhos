@@ -26229,6 +26229,30 @@
         "affiliateLink": "https://s.shopee.com.br/114yMhlBFq"
       },
       "messageId": 1265
+    },
+    "1258744084:22297687819": {
+      "status": "pending",
+      "slot": "2026-12-04:13:10",
+      "at": "2026-12-04T16:12:25.115Z",
+      "fingerprint": [
+        "vonixx",
+        "tok",
+        "final",
+        "cera",
+        "liquida",
+        "carnauba",
+        "protecao",
+        "automotiva",
+        "500ml"
+      ],
+      "imageIdentity": "/file/br-11134207-820lh-muumvdb4qj9c55",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "4433aab4da9df4b68581907b6a139aaae8c0dda8b4fcffb69486cf8c12a8ebac",
+        "affiliateLink": "https://s.shopee.com.br/80EkISTuNj"
+      }
     }
   },
   "slots": {
@@ -27322,7 +27346,8 @@
     "2026-12-03:22:20": "522247961:26979350831",
     "2026-12-03:22:40": "451945494:23898670446",
     "2026-12-04:08:15": "275900789:58211566030",
-    "2026-12-04:10:50": "552896405:22892381336"
+    "2026-12-04:10:50": "552896405:22892381336",
+    "2026-12-04:13:10": "1258744084:22297687819"
   },
-  "cursor": 11
+  "cursor": 13
 }

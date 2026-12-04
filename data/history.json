@@ -26178,6 +26178,33 @@
         "affiliateLink": "https://s.shopee.com.br/6L6Uf2ufOK"
       },
       "messageId": 1263
+    },
+    "275900789:58211566030": {
+      "status": "pending",
+      "slot": "2026-12-04:08:15",
+      "at": "2026-12-04T11:16:38.247Z",
+      "fingerprint": [
+        "cabo",
+        "baseus",
+        "usb",
+        "60w",
+        "cafule",
+        "original",
+        "nylon",
+        "turbo",
+        "iphone",
+        "samsung",
+        "notebook",
+        "macbook"
+      ],
+      "imageIdentity": "/file/br-11134207-820l6-mueicabrvev489",
+      "family": "computador",
+      "department": "informatica",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "96716acd085067ba2d00e2ac064555ab23681a7373f4a7ba16bb95b52dffcdc7",
+        "affiliateLink": "https://s.shopee.com.br/AUw3eNl3Q5"
+      }
     }
   },
   "slots": {
@@ -27269,7 +27296,8 @@
     "2026-12-03:20:30": "296363855:11449531351",
     "2026-12-03:22:10": "1936264348:58220202388",
     "2026-12-03:22:20": "522247961:26979350831",
-    "2026-12-03:22:40": "451945494:23898670446"
+    "2026-12-03:22:40": "451945494:23898670446",
+    "2026-12-04:08:15": "275900789:58211566030"
   },
-  "cursor": 6
+  "cursor": 8
 }

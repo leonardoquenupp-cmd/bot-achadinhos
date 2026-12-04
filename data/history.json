@@ -26124,6 +26124,34 @@
         "affiliateLink": "https://s.shopee.com.br/6fjLGiiUyP"
       },
       "messageId": 1261
+    },
+    "522247961:26979350831": {
+      "status": "pending",
+      "slot": "2026-12-03:22:20",
+      "at": "2026-12-04T01:22:03.629Z",
+      "fingerprint": [
+        "y39",
+        "mini",
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "tws",
+        "dormir",
+        "jogos",
+        "hifi",
+        "fones",
+        "prova",
+        "agua"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rd3p-m79l5cz09autf9",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "68387434afcef640663dc585fedf5054a38d65ff05a4a6ba5486e80f9c1dab5d",
+        "affiliateLink": "https://s.shopee.com.br/9fMwbpp6iC"
+      }
     }
   },
   "slots": {
@@ -27213,7 +27241,8 @@
     "2026-12-03:14:40": "453625401:14777575386",
     "2026-12-03:19:10": "1881165473:58216309711",
     "2026-12-03:20:30": "296363855:11449531351",
-    "2026-12-03:22:10": "1936264348:58220202388"
+    "2026-12-03:22:10": "1936264348:58220202388",
+    "2026-12-03:22:20": "522247961:26979350831"
   },
-  "cursor": 0
+  "cursor": 3
 }

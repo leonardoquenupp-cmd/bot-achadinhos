@@ -26180,9 +26180,9 @@
       "messageId": 1263
     },
     "275900789:58211566030": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-04:08:15",
-      "at": "2026-12-04T11:16:38.247Z",
+      "at": "2026-12-04T11:16:41.194Z",
       "fingerprint": [
         "cabo",
         "baseus",
@@ -26204,7 +26204,8 @@
       "receipt": {
         "captionHash": "96716acd085067ba2d00e2ac064555ab23681a7373f4a7ba16bb95b52dffcdc7",
         "affiliateLink": "https://s.shopee.com.br/AUw3eNl3Q5"
-      }
+      },
+      "messageId": 1264
     }
   },
   "slots": {

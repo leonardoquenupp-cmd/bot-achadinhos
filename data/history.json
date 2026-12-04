@@ -26305,6 +26305,28 @@
         "affiliateLink": "https://s.shopee.com.br/9zzn2V6nIO"
       },
       "messageId": 1268
+    },
+    "691362709:20698275611": {
+      "status": "pending",
+      "slot": "2026-12-04:16:50",
+      "at": "2026-12-04T19:51:32.365Z",
+      "fingerprint": [
+        "mini",
+        "lixeira",
+        "portatil",
+        "veiculos",
+        "preta",
+        "tampa",
+        "6704"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mcmlxtge42lue5",
+      "family": "mini-lixeira",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "6640ba81685d85e6a62253f1b00a7bf6063b83fd2fcebd14b2e8669f29da337b",
+        "affiliateLink": "https://s.shopee.com.br/6VPwtkmoOr"
+      }
     }
   },
   "slots": {
@@ -27401,7 +27423,8 @@
     "2026-12-04:10:50": "552896405:22892381336",
     "2026-12-04:13:10": "1258744084:22297687819",
     "2026-12-04:13:40": "1410133750:40008483475",
-    "2026-12-04:13:50": "1367598261:58267758896"
+    "2026-12-04:13:50": "1367598261:58267758896",
+    "2026-12-04:16:50": "691362709:20698275611"
   },
-  "cursor": 17
+  "cursor": 1
 }

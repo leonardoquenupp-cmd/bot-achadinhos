@@ -26283,9 +26283,9 @@
       "messageId": 1267
     },
     "1367598261:58267758896": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-04:13:50",
-      "at": "2026-12-04T16:51:40.513Z",
+      "at": "2026-12-04T16:51:43.116Z",
       "fingerprint": [
         "bermudas",
         "masculina",
@@ -26303,7 +26303,8 @@
       "receipt": {
         "captionHash": "b6806a9552c38115396bd3da906417ecf0fe6b62eddc7041c81a291698ec3236",
         "affiliateLink": "https://s.shopee.com.br/9zzn2V6nIO"
-      }
+      },
+      "messageId": 1268
     }
   },
   "slots": {

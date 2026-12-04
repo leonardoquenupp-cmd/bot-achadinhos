@@ -26153,6 +26153,30 @@
         "affiliateLink": "https://s.shopee.com.br/9fMwbpp6iC"
       },
       "messageId": 1262
+    },
+    "451945494:23898670446": {
+      "status": "pending",
+      "slot": "2026-12-03:22:40",
+      "at": "2026-12-04T01:41:44.919Z",
+      "fingerprint": [
+        "blusas",
+        "feminina",
+        "manga",
+        "longa",
+        "cacharrel",
+        "confortavel",
+        "basico",
+        "gola",
+        "alta"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfes7idiiy9wa2",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b11d013a14ed095701a818fc85267ce9a9b40bcd3ba0db7519ca916b7df62877",
+        "affiliateLink": "https://s.shopee.com.br/6L6Uf2ufOK"
+      }
     }
   },
   "slots": {
@@ -27243,7 +27267,8 @@
     "2026-12-03:19:10": "1881165473:58216309711",
     "2026-12-03:20:30": "296363855:11449531351",
     "2026-12-03:22:10": "1936264348:58220202388",
-    "2026-12-03:22:20": "522247961:26979350831"
+    "2026-12-03:22:20": "522247961:26979350831",
+    "2026-12-03:22:40": "451945494:23898670446"
   },
-  "cursor": 3
+  "cursor": 6
 }

@@ -26102,6 +26102,27 @@
         "affiliateLink": "https://s.shopee.com.br/2LaLzq5a3o"
       },
       "messageId": 1260
+    },
+    "1936264348:58220202388": {
+      "status": "pending",
+      "slot": "2026-12-03:22:10",
+      "at": "2026-12-04T01:12:07.447Z",
+      "fingerprint": [
+        "reparo",
+        "pneu",
+        "sem",
+        "camara",
+        "carro",
+        "moto"
+      ],
+      "imageIdentity": "/file/br-11134207-820m3-mu58d6g4or9cdf",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "7c67294009eb5552271e361220b9d3ca623ca6c16885e9c95d38fbfa20610db0",
+        "affiliateLink": "https://s.shopee.com.br/6fjLGiiUyP"
+      }
     }
   },
   "slots": {
@@ -27190,7 +27211,8 @@
     "2026-12-03:12:00": "976399075:54464117054",
     "2026-12-03:14:40": "453625401:14777575386",
     "2026-12-03:19:10": "1881165473:58216309711",
-    "2026-12-03:20:30": "296363855:11449531351"
+    "2026-12-03:20:30": "296363855:11449531351",
+    "2026-12-03:22:10": "1936264348:58220202388"
   },
-  "cursor": 15
+  "cursor": 0
 }

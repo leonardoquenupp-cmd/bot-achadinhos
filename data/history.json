@@ -26307,9 +26307,9 @@
       "messageId": 1268
     },
     "691362709:20698275611": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-04:16:50",
-      "at": "2026-12-04T19:51:32.365Z",
+      "at": "2026-12-04T19:51:35.742Z",
       "fingerprint": [
         "mini",
         "lixeira",
@@ -26326,7 +26326,8 @@
       "receipt": {
         "captionHash": "6640ba81685d85e6a62253f1b00a7bf6063b83fd2fcebd14b2e8669f29da337b",
         "affiliateLink": "https://s.shopee.com.br/6VPwtkmoOr"
-      }
+      },
+      "messageId": 1269
     }
   },
   "slots": {

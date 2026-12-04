@@ -26231,9 +26231,9 @@
       "messageId": 1265
     },
     "1258744084:22297687819": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-04:13:10",
-      "at": "2026-12-04T16:12:25.115Z",
+      "at": "2026-12-04T16:12:28.155Z",
       "fingerprint": [
         "vonixx",
         "tok",
@@ -26252,7 +26252,8 @@
       "receipt": {
         "captionHash": "4433aab4da9df4b68581907b6a139aaae8c0dda8b4fcffb69486cf8c12a8ebac",
         "affiliateLink": "https://s.shopee.com.br/80EkISTuNj"
-      }
+      },
+      "messageId": 1266
     }
   },
   "slots": {

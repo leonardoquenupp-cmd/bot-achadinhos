@@ -26104,9 +26104,9 @@
       "messageId": 1260
     },
     "1936264348:58220202388": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-03:22:10",
-      "at": "2026-12-04T01:12:07.447Z",
+      "at": "2026-12-04T01:12:10.214Z",
       "fingerprint": [
         "reparo",
         "pneu",
@@ -26122,7 +26122,8 @@
       "receipt": {
         "captionHash": "7c67294009eb5552271e361220b9d3ca623ca6c16885e9c95d38fbfa20610db0",
         "affiliateLink": "https://s.shopee.com.br/6fjLGiiUyP"
-      }
+      },
+      "messageId": 1261
     }
   },
   "slots": {

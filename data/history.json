@@ -26206,6 +26206,28 @@
         "affiliateLink": "https://s.shopee.com.br/AUw3eNl3Q5"
       },
       "messageId": 1264
+    },
+    "552896405:22892381336": {
+      "status": "pending",
+      "slot": "2026-12-04:10:50",
+      "at": "2026-12-04T13:52:08.857Z",
+      "fingerprint": [
+        "cortina",
+        "blackout",
+        "tecido",
+        "premium",
+        "corta",
+        "luz",
+        "blecaute"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98r-llm4d1l6epohf6",
+      "family": "cortina-blackout",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "bf0b28e82cb7c997986c971fa343b3c0d391d9a77d547bfacc13949f63a82a8c",
+        "affiliateLink": "https://s.shopee.com.br/114yMhlBFq"
+      }
     }
   },
   "slots": {
@@ -27298,7 +27320,8 @@
     "2026-12-03:22:10": "1936264348:58220202388",
     "2026-12-03:22:20": "522247961:26979350831",
     "2026-12-03:22:40": "451945494:23898670446",
-    "2026-12-04:08:15": "275900789:58211566030"
+    "2026-12-04:08:15": "275900789:58211566030",
+    "2026-12-04:10:50": "552896405:22892381336"
   },
-  "cursor": 8
+  "cursor": 11
 }

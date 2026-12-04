@@ -26281,6 +26281,29 @@
         "affiliateLink": "https://s.shopee.com.br/qlYD7jXkL"
       },
       "messageId": 1267
+    },
+    "1367598261:58267758896": {
+      "status": "pending",
+      "slot": "2026-12-04:13:50",
+      "at": "2026-12-04T16:51:40.513Z",
+      "fingerprint": [
+        "bermudas",
+        "masculina",
+        "chimpa",
+        "ziper",
+        "shorts",
+        "esportivo",
+        "academia",
+        "casual"
+      ],
+      "imageIdentity": "/file/sg-11134201-825at-msvszt3zzv9j81",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b6806a9552c38115396bd3da906417ecf0fe6b62eddc7041c81a291698ec3236",
+        "affiliateLink": "https://s.shopee.com.br/9zzn2V6nIO"
+      }
     }
   },
   "slots": {
@@ -27376,7 +27399,8 @@
     "2026-12-04:08:15": "275900789:58211566030",
     "2026-12-04:10:50": "552896405:22892381336",
     "2026-12-04:13:10": "1258744084:22297687819",
-    "2026-12-04:13:40": "1410133750:40008483475"
+    "2026-12-04:13:40": "1410133750:40008483475",
+    "2026-12-04:13:50": "1367598261:58267758896"
   },
-  "cursor": 14
+  "cursor": 17
 }

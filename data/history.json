@@ -26409,6 +26409,30 @@
         "affiliateLink": "https://s.shopee.com.br/30q7XibBfr"
       },
       "messageId": 1272
+    },
+    "597606126:23399157520": {
+      "status": "pending",
+      "slot": "2026-12-06:18:50",
+      "at": "2026-12-06T21:51:41.674Z",
+      "fingerprint": [
+        "vestido",
+        "feminino",
+        "alca",
+        "malha",
+        "viscolycra",
+        "elegante",
+        "plus",
+        "size",
+        "tam"
+      ],
+      "imageIdentity": "/file/br-11134207-820lk-mt675kfc0hdy3b",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "9bddacc36051fff54a420eafabe7fa2f214474ccf6fa891178677e323c8ff327",
+        "affiliateLink": "https://s.shopee.com.br/7Kz6j2i1T8"
+      }
     }
   },
   "slots": {
@@ -27509,7 +27533,8 @@
     "2026-12-04:16:50": "691362709:20698275611",
     "2026-12-06:16:25": "572649927:26378793837",
     "2026-12-06:18:20": "363808396:22693911698",
-    "2026-12-06:18:30": "1515130648:22493932878"
+    "2026-12-06:18:30": "1515130648:22493932878",
+    "2026-12-06:18:50": "597606126:23399157520"
   },
-  "cursor": 9
+  "cursor": 11
 }

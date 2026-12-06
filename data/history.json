@@ -26330,9 +26330,9 @@
       "messageId": 1269
     },
     "572649927:26378793837": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-06:16:25",
-      "at": "2026-12-06T19:26:51.739Z",
+      "at": "2026-12-06T19:26:55.687Z",
       "fingerprint": [
         "potes",
         "hermeticos",
@@ -26353,7 +26353,8 @@
       "receipt": {
         "captionHash": "8fcf572ed2b2002fb8cd71a2af732e722aded1b70f9b94c04587a4758ccbb758",
         "affiliateLink": "https://s.shopee.com.br/gSD3epAMg"
-      }
+      },
+      "messageId": 1270
     }
   },
   "slots": {

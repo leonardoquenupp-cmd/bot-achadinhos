@@ -26357,9 +26357,9 @@
       "messageId": 1270
     },
     "363808396:22693911698": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-06:18:20",
-      "at": "2026-12-06T21:21:57.516Z",
+      "at": "2026-12-06T21:22:00.560Z",
       "fingerprint": [
         "restaurax",
         "240ml",
@@ -26380,7 +26380,8 @@
       "receipt": {
         "captionHash": "4d3aa5ef50841971b34bad5c23e8340c281d5ca08903066ea04d96b0e0b042ee",
         "affiliateLink": "https://s.shopee.com.br/7Kz6iKqveG"
-      }
+      },
+      "messageId": 1271
     }
   },
   "slots": {

@@ -26355,6 +26355,32 @@
         "affiliateLink": "https://s.shopee.com.br/gSD3epAMg"
       },
       "messageId": 1270
+    },
+    "363808396:22693911698": {
+      "status": "pending",
+      "slot": "2026-12-06:18:20",
+      "at": "2026-12-06T21:21:57.516Z",
+      "fingerprint": [
+        "restaurax",
+        "240ml",
+        "vonixx",
+        "aplicador",
+        "espuma",
+        "zacs",
+        "restaurador",
+        "revitalizador",
+        "plasticos",
+        "internos",
+        "externos"
+      ],
+      "imageIdentity": "/file/sg-11134201-821dj-mh940y24qubu14",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "4d3aa5ef50841971b34bad5c23e8340c281d5ca08903066ea04d96b0e0b042ee",
+        "affiliateLink": "https://s.shopee.com.br/7Kz6iKqveG"
+      }
     }
   },
   "slots": {
@@ -27453,7 +27479,8 @@
     "2026-12-04:13:40": "1410133750:40008483475",
     "2026-12-04:13:50": "1367598261:58267758896",
     "2026-12-04:16:50": "691362709:20698275611",
-    "2026-12-06:16:25": "572649927:26378793837"
+    "2026-12-06:16:25": "572649927:26378793837",
+    "2026-12-06:18:20": "363808396:22693911698"
   },
-  "cursor": 5
+  "cursor": 7
 }

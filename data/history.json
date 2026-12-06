@@ -26382,6 +26382,32 @@
         "affiliateLink": "https://s.shopee.com.br/7Kz6iKqveG"
       },
       "messageId": 1271
+    },
+    "1515130648:22493932878": {
+      "status": "pending",
+      "slot": "2026-12-06:18:30",
+      "at": "2026-12-06T21:31:31.611Z",
+      "fingerprint": [
+        "electro",
+        "nest",
+        "fone",
+        "ouvido",
+        "fio",
+        "5mm",
+        "intra",
+        "auricular",
+        "estereo",
+        "baixo",
+        "microfone"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m8u9p6k2oc1u3c",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "0b277251d95df9a712b740baaab1e55651828aba948c3a12465f66badc26f32f",
+        "affiliateLink": "https://s.shopee.com.br/30q7XibBfr"
+      }
     }
   },
   "slots": {
@@ -27481,7 +27507,8 @@
     "2026-12-04:13:50": "1367598261:58267758896",
     "2026-12-04:16:50": "691362709:20698275611",
     "2026-12-06:16:25": "572649927:26378793837",
-    "2026-12-06:18:20": "363808396:22693911698"
+    "2026-12-06:18:20": "363808396:22693911698",
+    "2026-12-06:18:30": "1515130648:22493932878"
   },
-  "cursor": 7
+  "cursor": 9
 }

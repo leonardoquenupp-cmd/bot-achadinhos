@@ -26328,6 +26328,32 @@
         "affiliateLink": "https://s.shopee.com.br/6VPwtkmoOr"
       },
       "messageId": 1269
+    },
+    "572649927:26378793837": {
+      "status": "pending",
+      "slot": "2026-12-06:16:25",
+      "at": "2026-12-06T19:26:51.739Z",
+      "fingerprint": [
+        "potes",
+        "hermeticos",
+        "porta",
+        "mantimentos",
+        "vidro",
+        "retangular",
+        "640ml",
+        "370ml",
+        "marmita",
+        "fitness",
+        "home"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-me5ucf4yqvi9f6",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "8fcf572ed2b2002fb8cd71a2af732e722aded1b70f9b94c04587a4758ccbb758",
+        "affiliateLink": "https://s.shopee.com.br/gSD3epAMg"
+      }
     }
   },
   "slots": {
@@ -27425,7 +27451,8 @@
     "2026-12-04:13:10": "1258744084:22297687819",
     "2026-12-04:13:40": "1410133750:40008483475",
     "2026-12-04:13:50": "1367598261:58267758896",
-    "2026-12-04:16:50": "691362709:20698275611"
+    "2026-12-04:16:50": "691362709:20698275611",
+    "2026-12-06:16:25": "572649927:26378793837"
   },
-  "cursor": 1
+  "cursor": 5
 }

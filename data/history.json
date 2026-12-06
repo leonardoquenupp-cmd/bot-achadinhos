@@ -26384,9 +26384,9 @@
       "messageId": 1271
     },
     "1515130648:22493932878": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-06:18:30",
-      "at": "2026-12-06T21:31:31.611Z",
+      "at": "2026-12-06T21:31:35.159Z",
       "fingerprint": [
         "electro",
         "nest",
@@ -26407,7 +26407,8 @@
       "receipt": {
         "captionHash": "0b277251d95df9a712b740baaab1e55651828aba948c3a12465f66badc26f32f",
         "affiliateLink": "https://s.shopee.com.br/30q7XibBfr"
-      }
+      },
+      "messageId": 1272
     }
   },
   "slots": {

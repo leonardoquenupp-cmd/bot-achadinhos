@@ -26436,9 +26436,9 @@
       "messageId": 1273
     },
     "1810580541:58264841481": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-07:14:00",
-      "at": "2026-12-07T17:01:54.741Z",
+      "at": "2026-12-07T17:01:59.263Z",
       "fingerprint": [
         "guarda",
         "roupa",
@@ -26460,7 +26460,8 @@
       "receipt": {
         "captionHash": "6e0318f0bbe9ced0ce19965d457ede00dda8f4581b33d494d815a7e98bf60f98",
         "affiliateLink": "https://s.shopee.com.br/AKcj0UrhDO"
-      }
+      },
+      "messageId": 1274
     }
   },
   "slots": {

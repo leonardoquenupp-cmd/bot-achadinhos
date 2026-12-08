@@ -26547,9 +26547,9 @@
       "messageId": 1277
     },
     "1789740063:58267389495": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-07:22:30",
-      "at": "2026-12-08T01:31:55.056Z",
+      "at": "2026-12-08T01:31:58.267Z",
       "fingerprint": [
         "froog",
         "bermuda",
@@ -26575,7 +26575,8 @@
       "receipt": {
         "captionHash": "c9544622b59479c219b981c3305014953489f28da5a1e7bf11485817ceabf9c3",
         "affiliateLink": "https://s.shopee.com.br/4B24xw76Ox"
-      }
+      },
+      "messageId": 1278
     }
   },
   "slots": {

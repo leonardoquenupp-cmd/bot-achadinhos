@@ -26545,6 +26545,37 @@
         "affiliateLink": "https://s.shopee.com.br/7Kz6hgKgsU"
       },
       "messageId": 1277
+    },
+    "1789740063:58267389495": {
+      "status": "pending",
+      "slot": "2026-12-07:22:30",
+      "at": "2026-12-08T01:31:55.056Z",
+      "fingerprint": [
+        "froog",
+        "bermuda",
+        "short",
+        "masculino",
+        "esportivo",
+        "elastano",
+        "bolsos",
+        "ziper",
+        "dry",
+        "fit",
+        "leve",
+        "respiravel",
+        "refletivo",
+        "neon",
+        "corrida",
+        "academi"
+      ],
+      "imageIdentity": "/file/br-11134207-820lx-mvqwhoihs5j6fa",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "c9544622b59479c219b981c3305014953489f28da5a1e7bf11485817ceabf9c3",
+        "affiliateLink": "https://s.shopee.com.br/4B24xw76Ox"
+      }
     }
   },
   "slots": {
@@ -27650,7 +27681,8 @@
     "2026-12-07:14:00": "1810580541:58264841481",
     "2026-12-07:21:40": "962458284:23395063904",
     "2026-12-07:22:10": "1572151226:23094372946",
-    "2026-12-07:22:20": "1457230584:22593832914"
+    "2026-12-07:22:20": "1457230584:22593832914",
+    "2026-12-07:22:30": "1789740063:58267389495"
   },
-  "cursor": 0
+  "cursor": 3
 }

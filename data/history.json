@@ -26488,6 +26488,33 @@
         "affiliateLink": "https://s.shopee.com.br/30q9cNml5S"
       },
       "messageId": 1275
+    },
+    "1572151226:23094372946": {
+      "status": "pending",
+      "slot": "2026-12-07:22:10",
+      "at": "2026-12-08T01:12:06.079Z",
+      "fingerprint": [
+        "cera",
+        "revitalizante",
+        "plastico",
+        "couro",
+        "choque",
+        "vinil",
+        "brilho",
+        "automotivo",
+        "espuma",
+        "aplicacao",
+        "envio",
+        "rapido"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mod2p3j5pngmd9",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "cfd6b675fb6837a032f96c657ec32b6371caa4bcd4c791be2017d5c74ff07b1e",
+        "affiliateLink": "https://s.shopee.com.br/4fyNi3HaOh"
+      }
     }
   },
   "slots": {
@@ -27591,7 +27618,8 @@
     "2026-12-06:18:30": "1515130648:22493932878",
     "2026-12-06:18:50": "597606126:23399157520",
     "2026-12-07:14:00": "1810580541:58264841481",
-    "2026-12-07:21:40": "962458284:23395063904"
+    "2026-12-07:21:40": "962458284:23395063904",
+    "2026-12-07:22:10": "1572151226:23094372946"
   },
-  "cursor": 16
+  "cursor": 17
 }

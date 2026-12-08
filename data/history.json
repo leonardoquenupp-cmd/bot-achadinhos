@@ -26579,9 +26579,9 @@
       "messageId": 1278
     },
     "291482650:48118441194": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-08:17:50",
-      "at": "2026-12-08T20:53:52.987Z",
+      "at": "2026-12-08T20:53:56.060Z",
       "fingerprint": [
         "lencol",
         "400",
@@ -26603,7 +26603,8 @@
       "receipt": {
         "captionHash": "cc41c35386654b6019bb73b75bb62a12bacbecf4d9cb321e4096d4b1953962a2",
         "affiliateLink": "https://s.shopee.com.br/BVwGg7EzY"
-      }
+      },
+      "messageId": 1279
     }
   },
   "slots": {

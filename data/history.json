@@ -26462,6 +26462,31 @@
         "affiliateLink": "https://s.shopee.com.br/AKcj0UrhDO"
       },
       "messageId": 1274
+    },
+    "962458284:23395063904": {
+      "status": "pending",
+      "slot": "2026-12-07:21:40",
+      "at": "2026-12-08T00:41:46.905Z",
+      "fingerprint": [
+        "jogo",
+        "americano",
+        "redondo",
+        "impermeavel",
+        "mesa",
+        "posta",
+        "design",
+        "elegante",
+        "lavavel",
+        "decoracao"
+      ],
+      "imageIdentity": "/file/br-11134207-820ls-mqo4n2mmmrr6c1",
+      "family": "pets",
+      "department": "pets",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "6c32aaaf1103d469ca9eb65794e6a82087ed44a415b995c0a27e26f51f590562",
+        "affiliateLink": "https://s.shopee.com.br/30q9cNml5S"
+      }
     }
   },
   "slots": {
@@ -27564,7 +27589,8 @@
     "2026-12-06:18:20": "363808396:22693911698",
     "2026-12-06:18:30": "1515130648:22493932878",
     "2026-12-06:18:50": "597606126:23399157520",
-    "2026-12-07:14:00": "1810580541:58264841481"
+    "2026-12-07:14:00": "1810580541:58264841481",
+    "2026-12-07:21:40": "962458284:23395063904"
   },
-  "cursor": 14
+  "cursor": 16
 }

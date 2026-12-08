@@ -26490,9 +26490,9 @@
       "messageId": 1275
     },
     "1572151226:23094372946": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-07:22:10",
-      "at": "2026-12-08T01:12:06.079Z",
+      "at": "2026-12-08T01:12:08.676Z",
       "fingerprint": [
         "cera",
         "revitalizante",
@@ -26514,7 +26514,8 @@
       "receipt": {
         "captionHash": "cfd6b675fb6837a032f96c657ec32b6371caa4bcd4c791be2017d5c74ff07b1e",
         "affiliateLink": "https://s.shopee.com.br/4fyNi3HaOh"
-      }
+      },
+      "messageId": 1276
     }
   },
   "slots": {

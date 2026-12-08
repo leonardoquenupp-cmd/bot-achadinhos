@@ -26464,9 +26464,9 @@
       "messageId": 1274
     },
     "962458284:23395063904": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-07:21:40",
-      "at": "2026-12-08T00:41:46.905Z",
+      "at": "2026-12-08T00:41:50.038Z",
       "fingerprint": [
         "jogo",
         "americano",
@@ -26486,7 +26486,8 @@
       "receipt": {
         "captionHash": "6c32aaaf1103d469ca9eb65794e6a82087ed44a415b995c0a27e26f51f590562",
         "affiliateLink": "https://s.shopee.com.br/30q9cNml5S"
-      }
+      },
+      "messageId": 1275
     }
   },
   "slots": {

@@ -26716,9 +26716,9 @@
       "messageId": 1283
     },
     "1543406254:22198726475": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-09:09:50",
-      "at": "2026-12-09T12:52:16.853Z",
+      "at": "2026-12-09T12:52:19.484Z",
       "fingerprint": [
         "ventosa",
         "duplaaaa",
@@ -26736,7 +26736,8 @@
       "receipt": {
         "captionHash": "0ac422d708d010d86025d904f55851baf9f9bf5f49e8a66a4bdab6880e2eccf3",
         "affiliateLink": "https://s.shopee.com.br/3B9XyPWC99"
-      }
+      },
+      "messageId": 1284
     }
   },
   "slots": {

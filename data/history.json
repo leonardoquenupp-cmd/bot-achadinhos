@@ -26827,9 +26827,9 @@
       "messageId": 1287
     },
     "1911092884:58217778931": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-09:12:30",
-      "at": "2026-12-09T15:32:42.534Z",
+      "at": "2026-12-09T15:32:45.890Z",
       "fingerprint": [
         "blusa",
         "transpassada",
@@ -26847,7 +26847,8 @@
       "receipt": {
         "captionHash": "496d0277e96fe135cf2d47929c424160f266eb1c8c81e34a5b698a2df88f63cb",
         "affiliateLink": "https://s.shopee.com.br/70MLIpgmPf"
-      }
+      },
+      "messageId": 1288
     }
   },
   "slots": {

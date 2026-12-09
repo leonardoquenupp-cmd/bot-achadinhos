@@ -26714,6 +26714,29 @@
         "affiliateLink": "https://s.shopee.com.br/6L6eIX7TY0"
       },
       "messageId": 1283
+    },
+    "1543406254:22198726475": {
+      "status": "pending",
+      "slot": "2026-12-09:09:50",
+      "at": "2026-12-09T12:52:16.853Z",
+      "fingerprint": [
+        "ventosa",
+        "duplaaaa",
+        "celular",
+        "suporte",
+        "almofada",
+        "assista",
+        "grave",
+        "videos"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mc0qq97gg1g98d",
+      "family": "ventosa-duplaaaa",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "0ac422d708d010d86025d904f55851baf9f9bf5f49e8a66a4bdab6880e2eccf3",
+        "affiliateLink": "https://s.shopee.com.br/3B9XyPWC99"
+      }
     }
   },
   "slots": {
@@ -27825,7 +27848,8 @@
     "2026-12-09:08:20": "1599453710:58220090685",
     "2026-12-09:08:40": "1284751573:23297742238",
     "2026-12-09:09:10": "1337284628:23295027006",
-    "2026-12-09:09:20": "1438124849:21498326018"
+    "2026-12-09:09:20": "1438124849:21498326018",
+    "2026-12-09:09:50": "1543406254:22198726475"
   },
-  "cursor": 13
+  "cursor": 16
 }

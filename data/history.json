@@ -26738,6 +26738,33 @@
         "affiliateLink": "https://s.shopee.com.br/3B9XyPWC99"
       },
       "messageId": 1284
+    },
+    "863968451:58009362044": {
+      "status": "pending",
+      "slot": "2026-12-09:11:10",
+      "at": "2026-12-09T14:11:38.195Z",
+      "fingerprint": [
+        "tenis",
+        "branco",
+        "unissex",
+        "sola",
+        "placa",
+        "carbono",
+        "corrida",
+        "ultraleve",
+        "respiravel",
+        "homens",
+        "mulheres",
+        "criancas"
+      ],
+      "imageIdentity": "/file/sg-11134201-820mn-mne2bv7up9ts3f",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "4df6d76b43948e736476fbea4f06e691e81b3b4058f0759f5885e87640b8c0f5",
+        "affiliateLink": "https://s.shopee.com.br/907PayJjJr"
+      }
     }
   },
   "slots": {
@@ -27850,7 +27877,8 @@
     "2026-12-09:08:40": "1284751573:23297742238",
     "2026-12-09:09:10": "1337284628:23295027006",
     "2026-12-09:09:20": "1438124849:21498326018",
-    "2026-12-09:09:50": "1543406254:22198726475"
+    "2026-12-09:09:50": "1543406254:22198726475",
+    "2026-12-09:11:10": "863968451:58009362044"
   },
-  "cursor": 16
+  "cursor": 1
 }

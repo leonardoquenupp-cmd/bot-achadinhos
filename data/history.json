@@ -26607,9 +26607,9 @@
       "messageId": 1279
     },
     "1599453710:58220090685": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-09:08:20",
-      "at": "2026-12-09T11:22:29.211Z",
+      "at": "2026-12-09T11:22:32.754Z",
       "fingerprint": [
         "000mah",
         "carregador",
@@ -26630,7 +26630,8 @@
       "receipt": {
         "captionHash": "7e05cf402ef5218981c4d15222995e0333b8480741e00e4b80a67ac2e93892c9",
         "affiliateLink": "https://s.shopee.com.br/9AQpbaqVmq"
-      }
+      },
+      "messageId": 1280
     }
   },
   "slots": {

@@ -26632,6 +26632,34 @@
         "affiliateLink": "https://s.shopee.com.br/9AQpbaqVmq"
       },
       "messageId": 1280
+    },
+    "1284751573:23297742238": {
+      "status": "pending",
+      "slot": "2026-12-09:08:40",
+      "at": "2026-12-09T11:41:28.713Z",
+      "fingerprint": [
+        "mini",
+        "compressor",
+        "sem",
+        "fio",
+        "4000mah",
+        "inflador",
+        "pneu",
+        "carro",
+        "moto",
+        "bike",
+        "digital",
+        "led",
+        "automatico"
+      ],
+      "imageIdentity": "/file/br-11134207-820mh-mvqx7np3i5mp59",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "6493bd9d627995a51a60ea915276d81f903787646b16651cf986b78b37e83f8d",
+        "affiliateLink": "https://s.shopee.com.br/9fN3fEyYFB"
+      }
     }
   },
   "slots": {
@@ -27740,7 +27768,8 @@
     "2026-12-07:22:20": "1457230584:22593832914",
     "2026-12-07:22:30": "1789740063:58267389495",
     "2026-12-08:17:50": "291482650:48118441194",
-    "2026-12-09:08:20": "1599453710:58220090685"
+    "2026-12-09:08:20": "1599453710:58220090685",
+    "2026-12-09:08:40": "1284751573:23297742238"
   },
-  "cursor": 7
+  "cursor": 9
 }

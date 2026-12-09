@@ -26825,6 +26825,29 @@
         "affiliateLink": "https://s.shopee.com.br/BW18s6o7R"
       },
       "messageId": 1287
+    },
+    "1911092884:58217778931": {
+      "status": "pending",
+      "slot": "2026-12-09:12:30",
+      "at": "2026-12-09T15:32:42.534Z",
+      "fingerprint": [
+        "blusa",
+        "transpassada",
+        "feminina",
+        "plus",
+        "size",
+        "ajuste",
+        "malha",
+        "fria"
+      ],
+      "imageIdentity": "/file/br-11134207-820mf-mudltdr28zk213",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "496d0277e96fe135cf2d47929c424160f266eb1c8c81e34a5b698a2df88f63cb",
+        "affiliateLink": "https://s.shopee.com.br/70MLIpgmPf"
+      }
     }
   },
   "slots": {
@@ -27940,7 +27963,8 @@
     "2026-12-09:09:50": "1543406254:22198726475",
     "2026-12-09:11:10": "863968451:58009362044",
     "2026-12-09:11:50": "1439190466:23494340552",
-    "2026-12-09:12:10": "1493421921:21998324835"
+    "2026-12-09:12:10": "1493421921:21998324835",
+    "2026-12-09:12:30": "1911092884:58217778931"
   },
-  "cursor": 5
+  "cursor": 8
 }

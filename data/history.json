@@ -26661,6 +26661,30 @@
         "affiliateLink": "https://s.shopee.com.br/9fN3fEyYFB"
       },
       "messageId": 1281
+    },
+    "1337284628:23295027006": {
+      "status": "pending",
+      "slot": "2026-12-09:09:10",
+      "at": "2026-12-09T12:11:39.714Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooh",
+        "compativel",
+        "ios",
+        "android",
+        "borracha"
+      ],
+      "imageIdentity": "/file/sg-11134201-823of-mp14p04qi2o208",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "3f18a29461da3fcdd3f9365f7324855a214cb557657007d7a342b68f3672b647",
+        "affiliateLink": "https://s.shopee.com.br/80Ep6SbE4z"
+      }
     }
   },
   "slots": {
@@ -27770,7 +27794,8 @@
     "2026-12-07:22:30": "1789740063:58267389495",
     "2026-12-08:17:50": "291482650:48118441194",
     "2026-12-09:08:20": "1599453710:58220090685",
-    "2026-12-09:08:40": "1284751573:23297742238"
+    "2026-12-09:08:40": "1284751573:23297742238",
+    "2026-12-09:09:10": "1337284628:23295027006"
   },
-  "cursor": 9
+  "cursor": 10
 }

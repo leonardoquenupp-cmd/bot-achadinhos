@@ -26766,6 +26766,33 @@
         "affiliateLink": "https://s.shopee.com.br/907PayJjJr"
       },
       "messageId": 1285
+    },
+    "1439190466:23494340552": {
+      "status": "pending",
+      "slot": "2026-12-09:11:50",
+      "at": "2026-12-09T14:52:12.012Z",
+      "fingerprint": [
+        "pochete",
+        "corrida",
+        "celular",
+        "esportiva",
+        "sem",
+        "volume",
+        "compacta",
+        "leve",
+        "impermeavel",
+        "porta",
+        "garrafa",
+        "academia"
+      ],
+      "imageIdentity": "/file/br-11134207-820lf-mnhru8m7vmrk23",
+      "family": "garrafas",
+      "department": "cozinha",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "e4ce5aeb5d9573100c293a618e838b6ca927cf12984788c30ae37de85f8e04c2",
+        "affiliateLink": "https://s.shopee.com.br/8KrinkMGfn"
+      }
     }
   },
   "slots": {
@@ -27879,7 +27906,8 @@
     "2026-12-09:09:10": "1337284628:23295027006",
     "2026-12-09:09:20": "1438124849:21498326018",
     "2026-12-09:09:50": "1543406254:22198726475",
-    "2026-12-09:11:10": "863968451:58009362044"
+    "2026-12-09:11:10": "863968451:58009362044",
+    "2026-12-09:11:50": "1439190466:23494340552"
   },
-  "cursor": 1
+  "cursor": 2
 }

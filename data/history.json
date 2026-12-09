@@ -26796,9 +26796,9 @@
       "messageId": 1286
     },
     "1493421921:21998324835": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-09:12:10",
-      "at": "2026-12-09T15:11:37.283Z",
+      "at": "2026-12-09T15:11:40.697Z",
       "fingerprint": [
         "inova",
         "fone",
@@ -26823,7 +26823,8 @@
       "receipt": {
         "captionHash": "3178e12fa073bf157498ad620a831d77a57ca5a722877c67f95a05ba9ff2ed0d",
         "affiliateLink": "https://s.shopee.com.br/BW18s6o7R"
-      }
+      },
+      "messageId": 1287
     }
   },
   "slots": {

@@ -26851,9 +26851,9 @@
       "messageId": 1288
     },
     "1210555122:22599386895": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-09:15:40",
-      "at": "2026-12-09T18:42:00.480Z",
+      "at": "2026-12-09T18:42:03.873Z",
       "fingerprint": [
         "shampoo",
         "cera",
@@ -26872,7 +26872,8 @@
       "receipt": {
         "captionHash": "79ec5e06ca185eb944d81678ba74e93128553916694c0272f256825d9e2d374d",
         "affiliateLink": "https://s.shopee.com.br/5fqxqZ9uMa"
-      }
+      },
+      "messageId": 1289
     }
   },
   "slots": {

@@ -26605,6 +26605,32 @@
         "affiliateLink": "https://s.shopee.com.br/BVwGg7EzY"
       },
       "messageId": 1279
+    },
+    "1599453710:58220090685": {
+      "status": "pending",
+      "slot": "2026-12-09:08:20",
+      "at": "2026-12-09T11:22:29.211Z",
+      "fingerprint": [
+        "000mah",
+        "carregador",
+        "portatil",
+        "power",
+        "bank",
+        "solar",
+        "em1",
+        "led",
+        "lanterna",
+        "saida",
+        "cabos"
+      ],
+      "imageIdentity": "/file/sg-11134201-825aq-mu2ymj7fbu2y7e",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "7e05cf402ef5218981c4d15222995e0333b8480741e00e4b80a67ac2e93892c9",
+        "affiliateLink": "https://s.shopee.com.br/9AQpbaqVmq"
+      }
     }
   },
   "slots": {
@@ -27712,7 +27738,8 @@
     "2026-12-07:22:10": "1572151226:23094372946",
     "2026-12-07:22:20": "1457230584:22593832914",
     "2026-12-07:22:30": "1789740063:58267389495",
-    "2026-12-08:17:50": "291482650:48118441194"
+    "2026-12-08:17:50": "291482650:48118441194",
+    "2026-12-09:08:20": "1599453710:58220090685"
   },
-  "cursor": 5
+  "cursor": 7
 }

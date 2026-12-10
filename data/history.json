@@ -26903,9 +26903,9 @@
       "messageId": 1290
     },
     "1573953914:23998775294": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-10:12:40",
-      "at": "2026-12-10T15:42:07.225Z",
+      "at": "2026-12-10T15:42:10.099Z",
       "fingerprint": [
         "inova",
         "caixa",
@@ -26928,7 +26928,8 @@
       "receipt": {
         "captionHash": "0db3d4281355b37050d8a9799989b9cff3a4b61a4856b1d27871536c5f2884d9",
         "affiliateLink": "https://s.shopee.com.br/AAJOg9OkYZ"
-      }
+      },
+      "messageId": 1291
     }
   },
   "slots": {

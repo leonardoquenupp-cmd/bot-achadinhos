@@ -26955,6 +26955,31 @@
         "affiliateLink": "https://s.shopee.com.br/2VtxMjP7xP"
       },
       "messageId": 1292
+    },
+    "1101082974:22894279136": {
+      "status": "pending",
+      "slot": "2026-12-10:13:30",
+      "at": "2026-12-10T16:32:04.173Z",
+      "fingerprint": [
+        "conjunto",
+        "feminino",
+        "academia",
+        "calca",
+        "legging",
+        "top",
+        "alta",
+        "compressao",
+        "zero",
+        "transparencia"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdxz-mcv6n4v1vocg8c",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "58c5a1f76e3efd5e1ed4ddef898bbcb3618f0e248baf9e2b15b2e6b25486841b",
+        "affiliateLink": "https://s.shopee.com.br/907QymdRhR"
+      }
     }
   },
   "slots": {
@@ -28075,7 +28100,8 @@
     "2026-12-09:15:40": "1210555122:22599386895",
     "2026-12-10:12:15": "1403936619:23194301146",
     "2026-12-10:12:40": "1573953914:23998775294",
-    "2026-12-10:12:55": "498406325:18399885386"
+    "2026-12-10:12:55": "498406325:18399885386",
+    "2026-12-10:13:30": "1101082974:22894279136"
   },
-  "cursor": 1
+  "cursor": 2
 }

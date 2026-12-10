@@ -26874,6 +26874,32 @@
         "affiliateLink": "https://s.shopee.com.br/5fqxqZ9uMa"
       },
       "messageId": 1289
+    },
+    "1403936619:23194301146": {
+      "status": "pending",
+      "slot": "2026-12-10:12:15",
+      "at": "2026-12-10T15:17:12.423Z",
+      "fingerprint": [
+        "mesa",
+        "cabeceira",
+        "lateral",
+        "apoio",
+        "nicho",
+        "quarto",
+        "sala",
+        "100",
+        "mdf",
+        "opcoes",
+        "cores"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdwd-md9sgx57pszkdd",
+      "family": "mesa-cabeceira",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "212b390f87be6b297718d7625d8b7ac86d10b7fc3f4ea2cf6968d3eb31f3c00b",
+        "affiliateLink": "https://s.shopee.com.br/5LE8tdhs13"
+      }
     }
   },
   "slots": {
@@ -27991,7 +28017,8 @@
     "2026-12-09:11:50": "1439190466:23494340552",
     "2026-12-09:12:10": "1493421921:21998324835",
     "2026-12-09:12:30": "1911092884:58217778931",
-    "2026-12-09:15:40": "1210555122:22599386895"
+    "2026-12-09:15:40": "1210555122:22599386895",
+    "2026-12-10:12:15": "1403936619:23194301146"
   },
-  "cursor": 11
+  "cursor": 15
 }

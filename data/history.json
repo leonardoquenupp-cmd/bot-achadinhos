@@ -26876,9 +26876,9 @@
       "messageId": 1289
     },
     "1403936619:23194301146": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-10:12:15",
-      "at": "2026-12-10T15:17:12.423Z",
+      "at": "2026-12-10T15:17:15.776Z",
       "fingerprint": [
         "mesa",
         "cabeceira",
@@ -26899,7 +26899,8 @@
       "receipt": {
         "captionHash": "212b390f87be6b297718d7625d8b7ac86d10b7fc3f4ea2cf6968d3eb31f3c00b",
         "affiliateLink": "https://s.shopee.com.br/5LE8tdhs13"
-      }
+      },
+      "messageId": 1290
     }
   },
   "slots": {

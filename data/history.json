@@ -26930,6 +26930,30 @@
         "affiliateLink": "https://s.shopee.com.br/AAJOg9OkYZ"
       },
       "messageId": 1291
+    },
+    "498406325:18399885386": {
+      "status": "pending",
+      "slot": "2026-12-10:12:55",
+      "at": "2026-12-10T15:56:52.479Z",
+      "fingerprint": [
+        "fone",
+        "bluetooth",
+        "original",
+        "cancelamento",
+        "ruido",
+        "bateria",
+        "30h",
+        "prova",
+        "agua"
+      ],
+      "imageIdentity": "/file/br-11134201-820lt-mr17lfqgpfrb78",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "ae05b6e3cc684fbef36954b2bedf40ddb7509056da207ce8457295922dae6459",
+        "affiliateLink": "https://s.shopee.com.br/2VtxMjP7xP"
+      }
     }
   },
   "slots": {
@@ -28049,7 +28073,8 @@
     "2026-12-09:12:30": "1911092884:58217778931",
     "2026-12-09:15:40": "1210555122:22599386895",
     "2026-12-10:12:15": "1403936619:23194301146",
-    "2026-12-10:12:40": "1573953914:23998775294"
+    "2026-12-10:12:40": "1573953914:23998775294",
+    "2026-12-10:12:55": "498406325:18399885386"
   },
-  "cursor": 16
+  "cursor": 1
 }

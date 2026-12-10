@@ -26981,6 +26981,29 @@
         "affiliateLink": "https://s.shopee.com.br/907QymdRhR"
       },
       "messageId": 1293
+    },
+    "339947600:22298932926": {
+      "status": "pending",
+      "slot": "2026-12-10:19:10",
+      "at": "2026-12-10T22:12:12.583Z",
+      "fingerprint": [
+        "shampoo",
+        "automotivo",
+        "cera",
+        "carnauba",
+        "brilho",
+        "protecao",
+        "diamante",
+        "detergente"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mnedit5rizno15",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "d9d06f7a31b9d1570b9be4bf876fa3c601bcb9579bc4ea018e5078249785b0f5",
+        "affiliateLink": "https://s.shopee.com.br/2BH6yYkHxj"
+      }
     }
   },
   "slots": {
@@ -28102,7 +28125,8 @@
     "2026-12-10:12:15": "1403936619:23194301146",
     "2026-12-10:12:40": "1573953914:23998775294",
     "2026-12-10:12:55": "498406325:18399885386",
-    "2026-12-10:13:30": "1101082974:22894279136"
+    "2026-12-10:13:30": "1101082974:22894279136",
+    "2026-12-10:19:10": "339947600:22298932926"
   },
-  "cursor": 2
+  "cursor": 5
 }

@@ -27035,9 +27035,9 @@
       "messageId": 1295
     },
     "1050213612:18199069887": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-12:10:50",
-      "at": "2026-12-12T13:51:38.174Z",
+      "at": "2026-12-12T13:51:41.214Z",
       "fingerprint": [
         "fritadeira",
         "eletrica",
@@ -27055,7 +27055,8 @@
       "receipt": {
         "captionHash": "708406d4b74d4d48772271eebe3f34f2c92ee9554e738580dc1237f3ea5689bd",
         "affiliateLink": "https://s.shopee.com.br/4Vf44H8s6t"
-      }
+      },
+      "messageId": 1296
     }
   },
   "slots": {

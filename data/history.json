@@ -27132,6 +27132,29 @@
         "affiliateLink": "https://s.shopee.com.br/5fqz8zWxrn"
       },
       "messageId": 1299
+    },
+    "481766240:22497075377": {
+      "status": "pending",
+      "slot": "2026-12-12:17:40",
+      "at": "2026-12-12T20:41:52.170Z",
+      "fingerprint": [
+        "limpa",
+        "tenis",
+        "spray",
+        "premium",
+        "provita",
+        "limpeza",
+        "profunda",
+        "500ml"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-ln294i2qa7nn2f",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "66ece856f82f9bfbccfea1c8c96e0ec46141086554d873c9e6f202f57a29fec7",
+        "affiliateLink": "https://s.shopee.com.br/5VXYt9TBhN"
+      }
     }
   },
   "slots": {
@@ -28259,7 +28282,8 @@
     "2026-12-12:10:50": "1050213612:18199069887",
     "2026-12-12:12:00": "1366045948:22198380112",
     "2026-12-12:12:20": "869193731:22797545994",
-    "2026-12-12:17:00": "1337281722:22298585774"
+    "2026-12-12:17:00": "1337281722:22298585774",
+    "2026-12-12:17:40": "481766240:22497075377"
   },
-  "cursor": 0
+  "cursor": 2
 }

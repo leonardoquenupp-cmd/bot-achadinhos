@@ -27107,6 +27107,30 @@
         "affiliateLink": "https://s.shopee.com.br/5AuiSXA9Qk"
       },
       "messageId": 1298
+    },
+    "1337281722:22298585774": {
+      "status": "pending",
+      "slot": "2026-12-12:17:00",
+      "at": "2026-12-12T20:02:15.920Z",
+      "fingerprint": [
+        "bomba",
+        "auxiliador",
+        "partida",
+        "carro",
+        "multifuncional",
+        "compressor",
+        "power",
+        "bank",
+        "casabeauty"
+      ],
+      "imageIdentity": "/file/br-11134207-820l4-mut3slj96tj702",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "608d7eb23116d6f8f12f42061b7c2aef7aa957160e381233fa303210eb7757b1",
+        "affiliateLink": "https://s.shopee.com.br/5fqz8zWxrn"
+      }
     }
   },
   "slots": {
@@ -28233,7 +28257,8 @@
     "2026-12-12:08:50": "1783487305:56057690048",
     "2026-12-12:10:50": "1050213612:18199069887",
     "2026-12-12:12:00": "1366045948:22198380112",
-    "2026-12-12:12:20": "869193731:22797545994"
+    "2026-12-12:12:20": "869193731:22797545994",
+    "2026-12-12:17:00": "1337281722:22298585774"
   },
-  "cursor": 15
+  "cursor": 0
 }

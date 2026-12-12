@@ -27059,9 +27059,9 @@
       "messageId": 1296
     },
     "1366045948:22198380112": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-12:12:00",
-      "at": "2026-12-12T15:01:49.643Z",
+      "at": "2026-12-12T15:01:52.282Z",
       "fingerprint": [
         "maston",
         "c550",
@@ -27078,7 +27078,8 @@
       "receipt": {
         "captionHash": "8d2245a5769d033ef0db9276e2fa2eb885da2442e3c06376788d3ba8e1082855",
         "affiliateLink": "https://s.shopee.com.br/3B9fdgmFmd"
-      }
+      },
+      "messageId": 1297
     }
   },
   "slots": {

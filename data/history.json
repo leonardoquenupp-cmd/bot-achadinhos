@@ -27080,6 +27080,32 @@
         "affiliateLink": "https://s.shopee.com.br/3B9fdgmFmd"
       },
       "messageId": 1297
+    },
+    "869193731:22797545994": {
+      "status": "pending",
+      "slot": "2026-12-12:12:20",
+      "at": "2026-12-12T15:21:38.570Z",
+      "fingerprint": [
+        "calca",
+        "legging",
+        "flare",
+        "flanelada",
+        "leg",
+        "boca",
+        "sino",
+        "bailarina",
+        "grossa",
+        "zero",
+        "transparencia"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lvkg3crkndkfcc",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "c95626d218b7082fbb13fef2cd2d7deb0a969a29d0f715b67aebd55470e22211",
+        "affiliateLink": "https://s.shopee.com.br/5AuiSXA9Qk"
+      }
     }
   },
   "slots": {
@@ -28205,7 +28231,8 @@
     "2026-12-10:19:10": "339947600:22298932926",
     "2026-12-12:08:50": "1783487305:56057690048",
     "2026-12-12:10:50": "1050213612:18199069887",
-    "2026-12-12:12:00": "1366045948:22198380112"
+    "2026-12-12:12:00": "1366045948:22198380112",
+    "2026-12-12:12:20": "869193731:22797545994"
   },
-  "cursor": 13
+  "cursor": 15
 }

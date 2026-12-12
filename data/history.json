@@ -27082,9 +27082,9 @@
       "messageId": 1297
     },
     "869193731:22797545994": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-12:12:20",
-      "at": "2026-12-12T15:21:38.570Z",
+      "at": "2026-12-12T15:21:41.438Z",
       "fingerprint": [
         "calca",
         "legging",
@@ -27105,7 +27105,8 @@
       "receipt": {
         "captionHash": "c95626d218b7082fbb13fef2cd2d7deb0a969a29d0f715b67aebd55470e22211",
         "affiliateLink": "https://s.shopee.com.br/5AuiSXA9Qk"
-      }
+      },
+      "messageId": 1298
     }
   },
   "slots": {

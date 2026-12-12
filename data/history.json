@@ -27033,6 +27033,29 @@
         "affiliateLink": "https://s.shopee.com.br/1gKqKCJhaW"
       },
       "messageId": 1295
+    },
+    "1050213612:18199069887": {
+      "status": "pending",
+      "slot": "2026-12-12:10:50",
+      "at": "2026-12-12T13:51:38.174Z",
+      "fingerprint": [
+        "fritadeira",
+        "eletrica",
+        "air",
+        "fryer",
+        "mondial",
+        "family",
+        "preta",
+        "220v"
+      ],
+      "imageIdentity": "/file/sg-11134201-82598-msvuazmvauioc6",
+      "family": "fritadeira-eletrica",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "708406d4b74d4d48772271eebe3f34f2c92ee9554e738580dc1237f3ea5689bd",
+        "affiliateLink": "https://s.shopee.com.br/4Vf44H8s6t"
+      }
     }
   },
   "slots": {
@@ -28156,7 +28179,8 @@
     "2026-12-10:12:55": "498406325:18399885386",
     "2026-12-10:13:30": "1101082974:22894279136",
     "2026-12-10:19:10": "339947600:22298932926",
-    "2026-12-12:08:50": "1783487305:56057690048"
+    "2026-12-12:08:50": "1783487305:56057690048",
+    "2026-12-12:10:50": "1050213612:18199069887"
   },
-  "cursor": 8
+  "cursor": 11
 }

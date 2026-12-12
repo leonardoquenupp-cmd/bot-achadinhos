@@ -27109,9 +27109,9 @@
       "messageId": 1298
     },
     "1337281722:22298585774": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-12:17:00",
-      "at": "2026-12-12T20:02:15.920Z",
+      "at": "2026-12-12T20:02:20.232Z",
       "fingerprint": [
         "bomba",
         "auxiliador",
@@ -27130,7 +27130,8 @@
       "receipt": {
         "captionHash": "608d7eb23116d6f8f12f42061b7c2aef7aa957160e381233fa303210eb7757b1",
         "affiliateLink": "https://s.shopee.com.br/5fqz8zWxrn"
-      }
+      },
+      "messageId": 1299
     }
   },
   "slots": {

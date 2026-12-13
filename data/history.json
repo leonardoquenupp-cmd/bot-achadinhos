@@ -27261,6 +27261,32 @@
         "affiliateLink": "https://s.shopee.com.br/A0038M1m2K"
       },
       "messageId": 1304
+    },
+    "1050695182:23093851589": {
+      "status": "pending",
+      "slot": "2026-12-13:11:40",
+      "at": "2026-12-13T14:41:43.335Z",
+      "fingerprint": [
+        "tampinha",
+        "tampas",
+        "valvula",
+        "pneu",
+        "carro",
+        "metal",
+        "aluminio",
+        "biquinho",
+        "moto",
+        "bicicleta",
+        "bike"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mdmks1ay5uq908",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "6bd9899493183faa1537169ff1c42c807467a2a1dc80d9187b81e944ec28fe75",
+        "affiliateLink": "https://s.shopee.com.br/5VXdoptTzR"
+      }
     }
   },
   "slots": {
@@ -28393,7 +28419,8 @@
     "2026-12-13:08:30": "970987121:23394405366",
     "2026-12-13:09:05": "498406325:58201101989",
     "2026-12-13:10:00": "955086414:23898833010",
-    "2026-12-13:10:40": "794850458:58253167237"
+    "2026-12-13:10:40": "794850458:58253167237",
+    "2026-12-13:11:40": "1050695182:23093851589"
   },
-  "cursor": 12
+  "cursor": 14
 }

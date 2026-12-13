@@ -27369,9 +27369,9 @@
       "messageId": 1308
     },
     "954497057:21599679537": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:16:40",
-      "at": "2026-12-13T19:41:52.181Z",
+      "at": "2026-12-13T19:41:55.338Z",
       "fingerprint": [
         "tapete",
         "geometrico",
@@ -27393,7 +27393,8 @@
       "receipt": {
         "captionHash": "eb3c635ecc9b1bdb7786e15dd71d781c32eb6891143b96d3ddbbc10d2ffde836",
         "affiliateLink": "https://s.shopee.com.br/5fr49JzEUm"
-      }
+      },
+      "messageId": 1309
     }
   },
   "slots": {

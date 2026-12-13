@@ -27263,9 +27263,9 @@
       "messageId": 1304
     },
     "1050695182:23093851589": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:11:40",
-      "at": "2026-12-13T14:41:43.335Z",
+      "at": "2026-12-13T14:41:46.155Z",
       "fingerprint": [
         "tampinha",
         "tampas",
@@ -27286,7 +27286,8 @@
       "receipt": {
         "captionHash": "6bd9899493183faa1537169ff1c42c807467a2a1dc80d9187b81e944ec28fe75",
         "affiliateLink": "https://s.shopee.com.br/5VXdoptTzR"
-      }
+      },
+      "messageId": 1305
     }
   },
   "slots": {

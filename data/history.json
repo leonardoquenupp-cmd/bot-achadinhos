@@ -27233,6 +27233,33 @@
         "affiliateLink": "https://s.shopee.com.br/4fyWjn39pL"
       },
       "messageId": 1303
+    },
+    "794850458:58253167237": {
+      "status": "pending",
+      "slot": "2026-12-13:10:40",
+      "at": "2026-12-13T13:42:20.628Z",
+      "fingerprint": [
+        "mini",
+        "triturador",
+        "eletrico",
+        "duplo",
+        "recarregavel",
+        "usb",
+        "processador",
+        "alimentos",
+        "multifuncional",
+        "carne",
+        "alho",
+        "legumes"
+      ],
+      "imageIdentity": "/file/sg-11134201-825ao-mv2arkdryolib0",
+      "family": "utensilios",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "925913552a49234ce7d93f4d94064dbcefa2fe2ecf3dd472f3e6ac2e587cded7",
+        "affiliateLink": "https://s.shopee.com.br/A0038M1m2K"
+      }
     }
   },
   "slots": {
@@ -28364,7 +28391,8 @@
     "2026-12-12:17:40": "481766240:22497075377",
     "2026-12-13:08:30": "970987121:23394405366",
     "2026-12-13:09:05": "498406325:58201101989",
-    "2026-12-13:10:00": "955086414:23898833010"
+    "2026-12-13:10:00": "955086414:23898833010",
+    "2026-12-13:10:40": "794850458:58253167237"
   },
-  "cursor": 9
+  "cursor": 12
 }

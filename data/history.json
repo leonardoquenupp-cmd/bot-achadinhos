@@ -27477,6 +27477,32 @@
         "affiliateLink": "https://s.shopee.com.br/8po62ji7SD"
       },
       "messageId": 1312
+    },
+    "1499832192:20198142300": {
+      "status": "pending",
+      "slot": "2026-12-13:19:40",
+      "at": "2026-12-13T22:42:00.595Z",
+      "fingerprint": [
+        "bermudas",
+        "dry",
+        "fit",
+        "masculina",
+        "refletivo",
+        "short",
+        "esportivo",
+        "corrida",
+        "academia",
+        "caminhada",
+        "treino"
+      ],
+      "imageIdentity": "/file/br-11134207-820l7-mua487oevgn70b",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "37b4fbe1bdf53141179c9c155074cb8ea8466d5e51a9ff378cfaaf4bedb664c3",
+        "affiliateLink": "https://s.shopee.com.br/4fyWoX7j3T"
+      }
     }
   },
   "slots": {
@@ -28617,7 +28643,8 @@
     "2026-12-13:16:40": "954497057:21599679537",
     "2026-12-13:16:50": "1167922861:22493903049",
     "2026-12-13:19:20": "1567170120:23094165184",
-    "2026-12-13:19:30": "1259086167:23697633057"
+    "2026-12-13:19:30": "1259086167:23697633057",
+    "2026-12-13:19:40": "1499832192:20198142300"
   },
-  "cursor": 10
+  "cursor": 13
 }

@@ -27449,6 +27449,33 @@
         "affiliateLink": "https://s.shopee.com.br/1qeLLs13ZT"
       },
       "messageId": 1311
+    },
+    "1259086167:23697633057": {
+      "status": "pending",
+      "slot": "2026-12-13:19:30",
+      "at": "2026-12-13T22:31:20.992Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooth",
+        "tws",
+        "esportivo",
+        "design",
+        "pendurado",
+        "orelha",
+        "ergonomico",
+        "g37pro"
+      ],
+      "imageIdentity": "/file/cn-11134207-820l4-mt7jsy8fmx39fc",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "c78243476f07ba355707f71ff617b2218e41029866c871b5a05ef429d37d93b8",
+        "affiliateLink": "https://s.shopee.com.br/8po62ji7SD"
+      }
     }
   },
   "slots": {
@@ -28588,7 +28615,8 @@
     "2026-12-13:13:40": "1048874361:58264352198",
     "2026-12-13:16:40": "954497057:21599679537",
     "2026-12-13:16:50": "1167922861:22493903049",
-    "2026-12-13:19:20": "1567170120:23094165184"
+    "2026-12-13:19:20": "1567170120:23094165184",
+    "2026-12-13:19:30": "1259086167:23697633057"
   },
-  "cursor": 9
+  "cursor": 10
 }

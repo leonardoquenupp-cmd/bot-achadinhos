@@ -27423,6 +27423,31 @@
         "affiliateLink": "https://s.shopee.com.br/5VXeBPDw1a"
       },
       "messageId": 1310
+    },
+    "1567170120:23094165184": {
+      "status": "pending",
+      "slot": "2026-12-13:19:20",
+      "at": "2026-12-13T22:21:38.496Z",
+      "fingerprint": [
+        "pneu",
+        "moto",
+        "dianteiro",
+        "aro",
+        "honda",
+        "titan",
+        "125",
+        "150",
+        "160",
+        "modelo"
+      ],
+      "imageIdentity": "/file/br-11134207-820ll-mqz2ah7t2fid65",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "ffd6729054623d6f34f97255cc9f7a8d4d925903c64274803b8f72d2df8780de",
+        "affiliateLink": "https://s.shopee.com.br/1qeLLs13ZT"
+      }
     }
   },
   "slots": {
@@ -28561,7 +28586,8 @@
     "2026-12-13:13:20": "1604972581:48717947960",
     "2026-12-13:13:40": "1048874361:58264352198",
     "2026-12-13:16:40": "954497057:21599679537",
-    "2026-12-13:16:50": "1167922861:22493903049"
+    "2026-12-13:16:50": "1167922861:22493903049",
+    "2026-12-13:19:20": "1567170120:23094165184"
   },
-  "cursor": 8
+  "cursor": 9
 }

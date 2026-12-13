@@ -27367,6 +27367,33 @@
         "affiliateLink": "https://s.shopee.com.br/1gKvCxZecw"
       },
       "messageId": 1308
+    },
+    "954497057:21599679537": {
+      "status": "pending",
+      "slot": "2026-12-13:16:40",
+      "at": "2026-12-13T19:41:52.181Z",
+      "fingerprint": [
+        "tapete",
+        "geometrico",
+        "sala",
+        "tamanho",
+        "grande",
+        "varios",
+        "tamanhos",
+        "00x2",
+        "00m",
+        "00x1",
+        "35m",
+        "50m"
+      ],
+      "imageIdentity": "/file/br-11134207-820lv-mmhy4kduc1dz48",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "eb3c635ecc9b1bdb7786e15dd71d781c32eb6891143b96d3ddbbc10d2ffde836",
+        "affiliateLink": "https://s.shopee.com.br/5fr49JzEUm"
+      }
     }
   },
   "slots": {
@@ -28503,7 +28530,8 @@
     "2026-12-13:11:40": "1050695182:23093851589",
     "2026-12-13:13:10": "1258878023:22393165052",
     "2026-12-13:13:20": "1604972581:48717947960",
-    "2026-12-13:13:40": "1048874361:58264352198"
+    "2026-12-13:13:40": "1048874361:58264352198",
+    "2026-12-13:16:40": "954497057:21599679537"
   },
-  "cursor": 4
+  "cursor": 7
 }

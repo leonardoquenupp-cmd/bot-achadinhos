@@ -27156,6 +27156,31 @@
         "affiliateLink": "https://s.shopee.com.br/5VXYt9TBhN"
       },
       "messageId": 1300
+    },
+    "970987121:23394405366": {
+      "status": "pending",
+      "slot": "2026-12-13:08:30",
+      "at": "2026-12-13T11:31:37.758Z",
+      "fingerprint": [
+        "saia",
+        "longa",
+        "plissada",
+        "forrada",
+        "rodada",
+        "tendencia",
+        "moda",
+        "premium",
+        "evangelica",
+        "chique"
+      ],
+      "imageIdentity": "/file/br-11134207-820mf-moe49a7qy51jfc",
+      "family": "saia-longa",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "ba26d65e436f9186119d587290fd823e93cbad01866a3cb8b72097952f3a4470",
+        "affiliateLink": "https://s.shopee.com.br/9AQrFF10Af"
+      }
     }
   },
   "slots": {
@@ -28284,7 +28309,8 @@
     "2026-12-12:12:00": "1366045948:22198380112",
     "2026-12-12:12:20": "869193731:22797545994",
     "2026-12-12:17:00": "1337281722:22298585774",
-    "2026-12-12:17:40": "481766240:22497075377"
+    "2026-12-12:17:40": "481766240:22497075377",
+    "2026-12-13:08:30": "970987121:23394405366"
   },
-  "cursor": 2
+  "cursor": 4
 }

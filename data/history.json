@@ -27235,9 +27235,9 @@
       "messageId": 1303
     },
     "794850458:58253167237": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:10:40",
-      "at": "2026-12-13T13:42:20.628Z",
+      "at": "2026-12-13T13:42:23.667Z",
       "fingerprint": [
         "mini",
         "triturador",
@@ -27259,7 +27259,8 @@
       "receipt": {
         "captionHash": "925913552a49234ce7d93f4d94064dbcefa2fe2ecf3dd472f3e6ac2e587cded7",
         "affiliateLink": "https://s.shopee.com.br/A0038M1m2K"
-      }
+      },
+      "messageId": 1304
     }
   },
   "slots": {

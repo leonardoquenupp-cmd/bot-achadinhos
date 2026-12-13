@@ -27395,6 +27395,33 @@
         "affiliateLink": "https://s.shopee.com.br/5fr49JzEUm"
       },
       "messageId": 1309
+    },
+    "1167922861:22493903049": {
+      "status": "pending",
+      "slot": "2026-12-13:16:50",
+      "at": "2026-12-13T19:51:46.589Z",
+      "fingerprint": [
+        "picador",
+        "sem",
+        "alca",
+        "processador",
+        "alimentos",
+        "eletrico",
+        "moedor",
+        "carne",
+        "legumes",
+        "110v",
+        "220v",
+        "pratico"
+      ],
+      "imageIdentity": "/file/br-11134207-820mh-mo7803w2l62p5d",
+      "family": "utensilios",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "3fc7935486989899d2e8511bf4584547d7fd16ed786ad4cb48e4fa88d52e70bc",
+        "affiliateLink": "https://s.shopee.com.br/5VXeBPDw1a"
+      }
     }
   },
   "slots": {
@@ -28532,7 +28559,8 @@
     "2026-12-13:13:10": "1258878023:22393165052",
     "2026-12-13:13:20": "1604972581:48717947960",
     "2026-12-13:13:40": "1048874361:58264352198",
-    "2026-12-13:16:40": "954497057:21599679537"
+    "2026-12-13:16:40": "954497057:21599679537",
+    "2026-12-13:16:50": "1167922861:22493903049"
   },
-  "cursor": 7
+  "cursor": 8
 }

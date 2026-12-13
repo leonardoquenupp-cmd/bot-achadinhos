@@ -27158,9 +27158,9 @@
       "messageId": 1300
     },
     "970987121:23394405366": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:08:30",
-      "at": "2026-12-13T11:31:37.758Z",
+      "at": "2026-12-13T11:31:41.055Z",
       "fingerprint": [
         "saia",
         "longa",
@@ -27180,7 +27180,8 @@
       "receipt": {
         "captionHash": "ba26d65e436f9186119d587290fd823e93cbad01866a3cb8b72097952f3a4470",
         "affiliateLink": "https://s.shopee.com.br/9AQrFF10Af"
-      }
+      },
+      "messageId": 1301
     }
   },
   "slots": {

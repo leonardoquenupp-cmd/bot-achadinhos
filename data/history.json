@@ -27290,9 +27290,9 @@
       "messageId": 1305
     },
     "1258878023:22393165052": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:13:10",
-      "at": "2026-12-13T16:12:20.645Z",
+      "at": "2026-12-13T16:12:23.981Z",
       "fingerprint": [
         "luminaria",
         "maquina",
@@ -27307,7 +27307,8 @@
       "receipt": {
         "captionHash": "0f4f90a1b65230dacf6cbfc8d2be1b1be811f3d6d155b91f252b4e36f0606127",
         "affiliateLink": "https://s.shopee.com.br/LpXmqjIks"
-      }
+      },
+      "messageId": 1306
     }
   },
   "slots": {

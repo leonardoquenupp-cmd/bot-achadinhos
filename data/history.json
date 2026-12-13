@@ -27425,9 +27425,9 @@
       "messageId": 1310
     },
     "1567170120:23094165184": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:19:20",
-      "at": "2026-12-13T22:21:38.496Z",
+      "at": "2026-12-13T22:21:41.459Z",
       "fingerprint": [
         "pneu",
         "moto",
@@ -27447,7 +27447,8 @@
       "receipt": {
         "captionHash": "ffd6729054623d6f34f97255cc9f7a8d4d925903c64274803b8f72d2df8780de",
         "affiliateLink": "https://s.shopee.com.br/1qeLLs13ZT"
-      }
+      },
+      "messageId": 1311
     }
   },
   "slots": {

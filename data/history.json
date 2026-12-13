@@ -27397,9 +27397,9 @@
       "messageId": 1309
     },
     "1167922861:22493903049": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:16:50",
-      "at": "2026-12-13T19:51:46.589Z",
+      "at": "2026-12-13T19:51:49.632Z",
       "fingerprint": [
         "picador",
         "sem",
@@ -27421,7 +27421,8 @@
       "receipt": {
         "captionHash": "3fc7935486989899d2e8511bf4584547d7fd16ed786ad4cb48e4fa88d52e70bc",
         "affiliateLink": "https://s.shopee.com.br/5VXeBPDw1a"
-      }
+      },
+      "messageId": 1310
     }
   },
   "slots": {

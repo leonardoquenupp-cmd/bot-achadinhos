@@ -27288,6 +27288,26 @@
         "affiliateLink": "https://s.shopee.com.br/5VXdoptTzR"
       },
       "messageId": 1305
+    },
+    "1258878023:22393165052": {
+      "status": "pending",
+      "slot": "2026-12-13:13:10",
+      "at": "2026-12-13T16:12:20.645Z",
+      "fingerprint": [
+        "luminaria",
+        "maquina",
+        "costura",
+        "ima",
+        "bnvt"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m2cl5o1fqyx25d",
+      "family": "luminaria-maquina",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "0f4f90a1b65230dacf6cbfc8d2be1b1be811f3d6d155b91f252b4e36f0606127",
+        "affiliateLink": "https://s.shopee.com.br/LpXmqjIks"
+      }
     }
   },
   "slots": {
@@ -28421,7 +28441,8 @@
     "2026-12-13:09:05": "498406325:58201101989",
     "2026-12-13:10:00": "955086414:23898833010",
     "2026-12-13:10:40": "794850458:58253167237",
-    "2026-12-13:11:40": "1050695182:23093851589"
+    "2026-12-13:11:40": "1050695182:23093851589",
+    "2026-12-13:13:10": "1258878023:22393165052"
   },
-  "cursor": 14
+  "cursor": 16
 }

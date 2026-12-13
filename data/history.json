@@ -27479,9 +27479,9 @@
       "messageId": 1312
     },
     "1499832192:20198142300": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-13:19:40",
-      "at": "2026-12-13T22:42:00.595Z",
+      "at": "2026-12-13T22:42:03.792Z",
       "fingerprint": [
         "bermudas",
         "dry",
@@ -27502,7 +27502,8 @@
       "receipt": {
         "captionHash": "37b4fbe1bdf53141179c9c155074cb8ea8466d5e51a9ff378cfaaf4bedb664c3",
         "affiliateLink": "https://s.shopee.com.br/4fyWoX7j3T"
-      }
+      },
+      "messageId": 1313
     }
   },
   "slots": {

@@ -27584,6 +27584,33 @@
         "affiliateLink": "https://s.shopee.com.br/5LEDki0VAk"
       },
       "messageId": 1316
+    },
+    "1240425443:23893313838": {
+      "status": "pending",
+      "slot": "2026-12-14:13:10",
+      "at": "2026-12-14T16:12:08.463Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooth",
+        "conducao",
+        "ossea",
+        "compacto",
+        "leve",
+        "resistente",
+        "agua",
+        "tipo"
+      ],
+      "imageIdentity": "/file/br-11134211-820ln-mseaww44b5dz4b",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "b9b4f55cc9ddc4324a774ece0a3a86c445b8affcbf5657d0963f07e7bbf022fb",
+        "affiliateLink": "https://s.shopee.com.br/1gKv8urJU1"
+      }
     }
   },
   "slots": {
@@ -28728,7 +28755,8 @@
     "2026-12-13:19:40": "1499832192:20198142300",
     "2026-12-14:10:20": "1389561582:18699557899",
     "2026-12-14:11:40": "1529116763:53261778320",
-    "2026-12-14:12:50": "254863913:22899372776"
+    "2026-12-14:12:50": "254863913:22899372776",
+    "2026-12-14:13:10": "1240425443:23893313838"
   },
-  "cursor": 2
+  "cursor": 5
 }

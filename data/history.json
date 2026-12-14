@@ -27533,6 +27533,32 @@
         "affiliateLink": "https://s.shopee.com.br/1qeMypoqWk"
       },
       "messageId": 1314
+    },
+    "1529116763:53261778320": {
+      "status": "pending",
+      "slot": "2026-12-14:11:40",
+      "at": "2026-12-14T14:42:01.168Z",
+      "fingerprint": [
+        "cortina",
+        "premium",
+        "00x2",
+        "decoracao",
+        "quarto",
+        "sala",
+        "escritorio",
+        "janela",
+        "inteira",
+        "otimo",
+        "caimento"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mp5iog93d5hibf",
+      "family": "pets",
+      "department": "pets",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "65f6154cad1f54c56892c5716af8b1457716304ba4470457aa98fd3a744bcd16",
+        "affiliateLink": "https://s.shopee.com.br/5qAULcyb9p"
+      }
     }
   },
   "slots": {
@@ -28675,7 +28701,8 @@
     "2026-12-13:19:20": "1567170120:23094165184",
     "2026-12-13:19:30": "1259086167:23697633057",
     "2026-12-13:19:40": "1499832192:20198142300",
-    "2026-12-14:10:20": "1389561582:18699557899"
+    "2026-12-14:10:20": "1389561582:18699557899",
+    "2026-12-14:11:40": "1529116763:53261778320"
   },
-  "cursor": 16
+  "cursor": 17
 }

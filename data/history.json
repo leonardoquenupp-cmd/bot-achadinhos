@@ -27718,9 +27718,9 @@
       "messageId": 1321
     },
     "400311012:19097091187": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:19:20",
-      "at": "2026-12-14T22:21:44.552Z",
+      "at": "2026-12-14T22:21:47.158Z",
       "fingerprint": [
         "fone",
         "p47",
@@ -27741,7 +27741,8 @@
       "receipt": {
         "captionHash": "ce662055452a6a5b9e98e3b02bda244bb0cb49b9bff018adf2923e9edf46971c",
         "affiliateLink": "https://s.shopee.com.br/1Li4uWrnfU"
-      }
+      },
+      "messageId": 1322
     }
   },
   "slots": {

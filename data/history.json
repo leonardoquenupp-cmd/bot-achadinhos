@@ -27562,9 +27562,9 @@
       "messageId": 1315
     },
     "254863913:22899372776": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:12:50",
-      "at": "2026-12-14T15:51:47.592Z",
+      "at": "2026-12-14T15:51:50.915Z",
       "fingerprint": [
         "vasos",
         "decorativos",
@@ -27582,7 +27582,8 @@
       "receipt": {
         "captionHash": "0ccadf7f3bb3fdc0b3268a3a21928f7b6f1be874355932e6b5e1508461c21cea",
         "affiliateLink": "https://s.shopee.com.br/5LEDki0VAk"
-      }
+      },
+      "messageId": 1316
     }
   },
   "slots": {

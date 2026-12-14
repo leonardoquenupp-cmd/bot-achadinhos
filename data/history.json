@@ -27635,6 +27635,34 @@
         "affiliateLink": "https://s.shopee.com.br/9fNCgyk7fp"
       },
       "messageId": 1318
+    },
+    "829012010:58215813021": {
+      "status": "pending",
+      "slot": "2026-12-14:14:30",
+      "at": "2026-12-14T17:32:03.674Z",
+      "fingerprint": [
+        "smartphone",
+        "motorola",
+        "moto",
+        "g17",
+        "256gb",
+        "12gb",
+        "ram",
+        "boost",
+        "tela",
+        "fhd",
+        "cam",
+        "50mp",
+        "roxo"
+      ],
+      "imageIdentity": "/file/br-11134207-820m1-mrm0slfmh7uu1a",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "c99fc0ba52232a0a67226640ab2b650e17924ed994b069ab767d860c302c7c14",
+        "affiliateLink": "https://s.shopee.com.br/4B2GCycVMZ"
+      }
     }
   },
   "slots": {
@@ -28781,7 +28809,8 @@
     "2026-12-14:11:40": "1529116763:53261778320",
     "2026-12-14:12:50": "254863913:22899372776",
     "2026-12-14:13:10": "1240425443:23893313838",
-    "2026-12-14:13:30": "449692615:23394937197"
+    "2026-12-14:13:30": "449692615:23394937197",
+    "2026-12-14:14:30": "829012010:58215813021"
   },
-  "cursor": 8
+  "cursor": 11
 }

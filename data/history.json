@@ -27767,6 +27767,32 @@
         "affiliateLink": "https://s.shopee.com.br/40ipxtlVJS"
       },
       "messageId": 1323
+    },
+    "1315716433:23097665129": {
+      "status": "pending",
+      "slot": "2026-12-14:20:10",
+      "at": "2026-12-14T23:11:47.226Z",
+      "fingerprint": [
+        "cortina",
+        "luz",
+        "led",
+        "branco",
+        "quente",
+        "3x3",
+        "4x3",
+        "usb",
+        "controle",
+        "remoto",
+        "modos"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdxa-ly58kn0dlmr881",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "6a8a32e5825d52c942c99d62935a8d4bcfb491eb0611dd19ab2880164ffc61e0",
+        "affiliateLink": "https://s.shopee.com.br/AKctMbR3Zm"
+      }
     }
   },
   "slots": {
@@ -28918,7 +28944,8 @@
     "2026-12-14:18:20": "322387387:21034795993",
     "2026-12-14:18:40": "1493421921:23599524996",
     "2026-12-14:19:20": "400311012:19097091187",
-    "2026-12-14:19:40": "1157950131:21999323729"
+    "2026-12-14:19:40": "1157950131:21999323729",
+    "2026-12-14:20:10": "1315716433:23097665129"
   },
-  "cursor": 1
+  "cursor": 4
 }

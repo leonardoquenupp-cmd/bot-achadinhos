@@ -27743,6 +27743,29 @@
         "affiliateLink": "https://s.shopee.com.br/1Li4uWrnfU"
       },
       "messageId": 1322
+    },
+    "1157950131:21999323729": {
+      "status": "pending",
+      "slot": "2026-12-14:19:40",
+      "at": "2026-12-14T22:41:39.993Z",
+      "fingerprint": [
+        "calca",
+        "jeans",
+        "feminina",
+        "cintura",
+        "alta",
+        "capri",
+        "tecido",
+        "leve"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lxbe1voatqqae1",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "43746b8e113eeec133b3dd4b8e8d252edd86cbcf7e7b3fa82409bf053e6cd63c",
+        "affiliateLink": "https://s.shopee.com.br/40ipxtlVJS"
+      }
     }
   },
   "slots": {
@@ -28893,7 +28916,8 @@
     "2026-12-14:14:30": "829012010:58215813021",
     "2026-12-14:18:20": "322387387:21034795993",
     "2026-12-14:18:40": "1493421921:23599524996",
-    "2026-12-14:19:20": "400311012:19097091187"
+    "2026-12-14:19:20": "400311012:19097091187",
+    "2026-12-14:19:40": "1157950131:21999323729"
   },
-  "cursor": 0
+  "cursor": 1
 }

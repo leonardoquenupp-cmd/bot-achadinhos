@@ -27612,6 +27612,28 @@
         "affiliateLink": "https://s.shopee.com.br/1gKv8urJU1"
       },
       "messageId": 1317
+    },
+    "449692615:23394937197": {
+      "status": "pending",
+      "slot": "2026-12-14:13:30",
+      "at": "2026-12-14T16:31:52.672Z",
+      "fingerprint": [
+        "vestido",
+        "feminino",
+        "costa",
+        "nua",
+        "curto",
+        "soltinho",
+        "midi"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-md23l3ht4v0h9e",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "1a0dc3b84cd6fc85023b19f3611215eed193a973796e562d58fe4309608df996",
+        "affiliateLink": "https://s.shopee.com.br/9fNCgyk7fp"
+      }
     }
   },
   "slots": {
@@ -28757,7 +28779,8 @@
     "2026-12-14:10:20": "1389561582:18699557899",
     "2026-12-14:11:40": "1529116763:53261778320",
     "2026-12-14:12:50": "254863913:22899372776",
-    "2026-12-14:13:10": "1240425443:23893313838"
+    "2026-12-14:13:10": "1240425443:23893313838",
+    "2026-12-14:13:30": "449692615:23394937197"
   },
-  "cursor": 5
+  "cursor": 8
 }

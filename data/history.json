@@ -27687,6 +27687,34 @@
         "affiliateLink": "https://s.shopee.com.br/8fUhCq6kNO"
       },
       "messageId": 1320
+    },
+    "1493421921:23599524996": {
+      "status": "pending",
+      "slot": "2026-12-14:18:40",
+      "at": "2026-12-14T21:41:42.414Z",
+      "fingerprint": [
+        "inova",
+        "caixa",
+        "som",
+        "bluetooth",
+        "30w",
+        "potente",
+        "ipx6",
+        "rgb",
+        "tws",
+        "bateria",
+        "3000mah",
+        "portatil",
+        "usb"
+      ],
+      "imageIdentity": "/file/br-11134207-820mg-mqbseqij1yir04",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "d7e679ca05f916da04952457b6ed5a55ed8aeb8a6ad7708f7468f404130881c1",
+        "affiliateLink": "https://s.shopee.com.br/AAJUqiCQNr"
+      }
     }
   },
   "slots": {
@@ -28835,7 +28863,8 @@
     "2026-12-14:13:10": "1240425443:23893313838",
     "2026-12-14:13:30": "449692615:23394937197",
     "2026-12-14:14:30": "829012010:58215813021",
-    "2026-12-14:18:20": "322387387:21034795993"
+    "2026-12-14:18:20": "322387387:21034795993",
+    "2026-12-14:18:40": "1493421921:23599524996"
   },
-  "cursor": 14
+  "cursor": 17
 }

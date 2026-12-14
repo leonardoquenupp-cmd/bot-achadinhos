@@ -27614,9 +27614,9 @@
       "messageId": 1317
     },
     "449692615:23394937197": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:13:30",
-      "at": "2026-12-14T16:31:52.672Z",
+      "at": "2026-12-14T16:31:57.318Z",
       "fingerprint": [
         "vestido",
         "feminino",
@@ -27633,7 +27633,8 @@
       "receipt": {
         "captionHash": "1a0dc3b84cd6fc85023b19f3611215eed193a973796e562d58fe4309608df996",
         "affiliateLink": "https://s.shopee.com.br/9fNCgyk7fp"
-      }
+      },
+      "messageId": 1318
     }
   },
   "slots": {

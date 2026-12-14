@@ -27716,6 +27716,32 @@
         "affiliateLink": "https://s.shopee.com.br/AAJUqiCQNr"
       },
       "messageId": 1321
+    },
+    "400311012:19097091187": {
+      "status": "pending",
+      "slot": "2026-12-14:19:20",
+      "at": "2026-12-14T22:21:44.552Z",
+      "fingerprint": [
+        "fone",
+        "p47",
+        "headphone",
+        "sem",
+        "fio",
+        "estereo",
+        "reducao",
+        "ruidos",
+        "bluetooth",
+        "universal",
+        "marisa"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rfig-m9al9ny6uke852",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "ce662055452a6a5b9e98e3b02bda244bb0cb49b9bff018adf2923e9edf46971c",
+        "affiliateLink": "https://s.shopee.com.br/1Li4uWrnfU"
+      }
     }
   },
   "slots": {
@@ -28865,7 +28891,8 @@
     "2026-12-14:13:30": "449692615:23394937197",
     "2026-12-14:14:30": "829012010:58215813021",
     "2026-12-14:18:20": "322387387:21034795993",
-    "2026-12-14:18:40": "1493421921:23599524996"
+    "2026-12-14:18:40": "1493421921:23599524996",
+    "2026-12-14:19:20": "400311012:19097091187"
   },
-  "cursor": 17
+  "cursor": 0
 }

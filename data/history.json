@@ -27560,6 +27560,29 @@
         "affiliateLink": "https://s.shopee.com.br/5qAULcyb9p"
       },
       "messageId": 1315
+    },
+    "254863913:22899372776": {
+      "status": "pending",
+      "slot": "2026-12-14:12:50",
+      "at": "2026-12-14T15:51:47.592Z",
+      "fingerprint": [
+        "vasos",
+        "decorativos",
+        "preto",
+        "espiral",
+        "decoracao",
+        "moderna",
+        "sala",
+        "estante"
+      ],
+      "imageIdentity": "/file/br-11134207-820ly-mrx0wm0ryn0m87",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "0ccadf7f3bb3fdc0b3268a3a21928f7b6f1be874355932e6b5e1508461c21cea",
+        "affiliateLink": "https://s.shopee.com.br/5LEDki0VAk"
+      }
     }
   },
   "slots": {
@@ -28703,7 +28726,8 @@
     "2026-12-13:19:30": "1259086167:23697633057",
     "2026-12-13:19:40": "1499832192:20198142300",
     "2026-12-14:10:20": "1389561582:18699557899",
-    "2026-12-14:11:40": "1529116763:53261778320"
+    "2026-12-14:11:40": "1529116763:53261778320",
+    "2026-12-14:12:50": "254863913:22899372776"
   },
-  "cursor": 17
+  "cursor": 2
 }

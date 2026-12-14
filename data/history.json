@@ -27666,9 +27666,9 @@
       "messageId": 1319
     },
     "322387387:21034795993": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:18:20",
-      "at": "2026-12-14T21:22:07.840Z",
+      "at": "2026-12-14T21:22:12.062Z",
       "fingerprint": [
         "tapete",
         "banheiro",
@@ -27685,7 +27685,8 @@
       "receipt": {
         "captionHash": "0098bc353b4910bc7fe085f5b1e055961ebb139cae6a4e319c71d750f908509c",
         "affiliateLink": "https://s.shopee.com.br/8fUhCq6kNO"
-      }
+      },
+      "messageId": 1320
     }
   },
   "slots": {

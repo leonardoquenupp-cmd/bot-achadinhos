@@ -27506,9 +27506,9 @@
       "messageId": 1313
     },
     "1389561582:18699557899": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:10:20",
-      "at": "2026-12-14T13:22:00.416Z",
+      "at": "2026-12-14T13:22:04.349Z",
       "fingerprint": [
         "conjunto",
         "saia",
@@ -27531,7 +27531,8 @@
       "receipt": {
         "captionHash": "eac60cc2d4e501be434169ea5ceedda352746fa60d6b05c916cf5d48ef3f7972",
         "affiliateLink": "https://s.shopee.com.br/1qeMypoqWk"
-      }
+      },
+      "messageId": 1314
     }
   },
   "slots": {

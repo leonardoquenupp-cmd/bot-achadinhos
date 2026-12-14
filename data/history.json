@@ -27637,9 +27637,9 @@
       "messageId": 1318
     },
     "829012010:58215813021": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-14:14:30",
-      "at": "2026-12-14T17:32:03.674Z",
+      "at": "2026-12-14T17:32:07.083Z",
       "fingerprint": [
         "smartphone",
         "motorola",
@@ -27662,7 +27662,8 @@
       "receipt": {
         "captionHash": "c99fc0ba52232a0a67226640ab2b650e17924ed994b069ab767d860c302c7c14",
         "affiliateLink": "https://s.shopee.com.br/4B2GCycVMZ"
-      }
+      },
+      "messageId": 1319
     }
   },
   "slots": {

@@ -27944,6 +27944,33 @@
         "affiliateLink": "https://s.shopee.com.br/5fr7SfzRa4"
       },
       "messageId": 1330
+    },
+    "427457955:49466540071": {
+      "status": "pending",
+      "slot": "2026-12-15:20:10",
+      "at": "2026-12-15T23:11:55.732Z",
+      "fingerprint": [
+        "pano",
+        "microfibra",
+        "toalha",
+        "limpar",
+        "casa",
+        "moveis",
+        "secar",
+        "carro",
+        "automotivo",
+        "lavagem",
+        "secagem",
+        "polimento"
+      ],
+      "imageIdentity": "/file/br-11134207-820md-murrvh9gbri925",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "5c71cb160fe8f7e9fcb4ba904c32f73406f32e2a33028385fea2a3010ef4049d",
+        "affiliateLink": "https://s.shopee.com.br/1gKyoBjj0n"
+      }
     }
   },
   "slots": {
@@ -29102,7 +29129,8 @@
     "2026-12-15:13:00": "1515198370:58216433905",
     "2026-12-15:13:20": "874941322:22398543547",
     "2026-12-15:14:30": "1739671384:58210104632",
-    "2026-12-15:15:10": "717396632:18797820084"
+    "2026-12-15:15:10": "717396632:18797820084",
+    "2026-12-15:20:10": "427457955:49466540071"
   },
-  "cursor": 17
+  "cursor": 2
 }

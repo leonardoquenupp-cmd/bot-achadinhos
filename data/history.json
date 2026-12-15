@@ -27894,6 +27894,31 @@
         "affiliateLink": "https://s.shopee.com.br/8AYOwvRchV"
       },
       "messageId": 1328
+    },
+    "1739671384:58210104632": {
+      "status": "pending",
+      "slot": "2026-12-15:14:30",
+      "at": "2026-12-15T17:31:44.395Z",
+      "fingerprint": [
+        "suportes",
+        "organizadores",
+        "metal",
+        "banheiro",
+        "cozinha",
+        "rack",
+        "parede",
+        "prateleira",
+        "porta",
+        "shampoo"
+      ],
+      "imageIdentity": "/file/br-11134207-820mb-mpf8btxmai2u62",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "0bf37e644862312259ba91f380abeda7329140d9f7b1e227c136e7610539488c",
+        "affiliateLink": "https://s.shopee.com.br/5AuqV3BLCQ"
+      }
     }
   },
   "slots": {
@@ -29050,7 +29075,8 @@
     "2026-12-15:09:40": "880189291:47011092962",
     "2026-12-15:11:50": "717396632:21668870944",
     "2026-12-15:13:00": "1515198370:58216433905",
-    "2026-12-15:13:20": "874941322:22398543547"
+    "2026-12-15:13:20": "874941322:22398543547",
+    "2026-12-15:14:30": "1739671384:58210104632"
   },
-  "cursor": 12
+  "cursor": 15
 }

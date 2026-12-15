@@ -27794,6 +27794,28 @@
         "affiliateLink": "https://s.shopee.com.br/AKctMbR3Zm"
       },
       "messageId": 1324
+    },
+    "880189291:47011092962": {
+      "status": "pending",
+      "slot": "2026-12-15:09:40",
+      "at": "2026-12-15T12:42:02.592Z",
+      "fingerprint": [
+        "almofadas",
+        "sofa",
+        "enchimento",
+        "espuma",
+        "refil",
+        "almofada",
+        "45x45cm"
+      ],
+      "imageIdentity": "/file/br-11134207-820ly-mw35qs5zj18h45",
+      "family": "almofadas-sofa",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "3cbf9e4a46082f09e78a9720a9ec0f9892253cd27fabc09226e34f06630dc475",
+        "affiliateLink": "https://s.shopee.com.br/1CkLYV0gT"
+      }
     }
   },
   "slots": {
@@ -28946,7 +28968,8 @@
     "2026-12-14:18:40": "1493421921:23599524996",
     "2026-12-14:19:20": "400311012:19097091187",
     "2026-12-14:19:40": "1157950131:21999323729",
-    "2026-12-14:20:10": "1315716433:23097665129"
+    "2026-12-14:20:10": "1315716433:23097665129",
+    "2026-12-15:09:40": "880189291:47011092962"
   },
-  "cursor": 4
+  "cursor": 5
 }

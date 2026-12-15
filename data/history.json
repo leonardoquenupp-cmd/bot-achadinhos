@@ -27920,6 +27920,29 @@
         "affiliateLink": "https://s.shopee.com.br/5AuqV3BLCQ"
       },
       "messageId": 1329
+    },
+    "717396632:18797820084": {
+      "status": "pending",
+      "slot": "2026-12-15:15:10",
+      "at": "2026-12-15T18:12:13.978Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "bluetooth",
+        "prova",
+        "agua",
+        "resistente",
+        "respingos",
+        "portatil"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m0bz2ygwwc5d72",
+      "family": "caixa-som",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "8873e981796f77bde75d300633ec95365268e82df2b7dc698f55c263d2f7a86d",
+        "affiliateLink": "https://s.shopee.com.br/5fr7SfzRa4"
+      }
     }
   },
   "slots": {
@@ -29077,7 +29100,8 @@
     "2026-12-15:11:50": "717396632:21668870944",
     "2026-12-15:13:00": "1515198370:58216433905",
     "2026-12-15:13:20": "874941322:22398543547",
-    "2026-12-15:14:30": "1739671384:58210104632"
+    "2026-12-15:14:30": "1739671384:58210104632",
+    "2026-12-15:15:10": "717396632:18797820084"
   },
-  "cursor": 15
+  "cursor": 17
 }

@@ -27817,6 +27817,32 @@
         "affiliateLink": "https://s.shopee.com.br/1CkLYV0gT"
       },
       "messageId": 1325
+    },
+    "717396632:21668870944": {
+      "status": "pending",
+      "slot": "2026-12-15:11:50",
+      "at": "2026-12-15T14:52:00.494Z",
+      "fingerprint": [
+        "radio",
+        "retro",
+        "bluetooth",
+        "usb",
+        "multimidia",
+        "carregador",
+        "placa",
+        "solar",
+        "lanterna",
+        "xdg",
+        "xtrad"
+      ],
+      "imageIdentity": "/file/br-11134201-22120-s3u64m1yj6kvd9",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "e9f27d7b0ecac8a995b59157c62b79eeea72d3c0f327e9192c3d43405f6f8382",
+        "affiliateLink": "https://s.shopee.com.br/4qI0FNZgjB"
+      }
     }
   },
   "slots": {
@@ -28970,7 +28996,8 @@
     "2026-12-14:19:20": "400311012:19097091187",
     "2026-12-14:19:40": "1157950131:21999323729",
     "2026-12-14:20:10": "1315716433:23097665129",
-    "2026-12-15:09:40": "880189291:47011092962"
+    "2026-12-15:09:40": "880189291:47011092962",
+    "2026-12-15:11:50": "717396632:21668870944"
   },
-  "cursor": 5
+  "cursor": 6
 }

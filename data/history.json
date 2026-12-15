@@ -27871,6 +27871,28 @@
         "affiliateLink": "https://s.shopee.com.br/8fUfTmQfH5"
       },
       "messageId": 1327
+    },
+    "874941322:22398543547": {
+      "status": "pending",
+      "slot": "2026-12-15:13:20",
+      "at": "2026-12-15T16:22:14.634Z",
+      "fingerprint": [
+        "blusa",
+        "regata",
+        "feminina",
+        "plus",
+        "size",
+        "duna",
+        "top"
+      ],
+      "imageIdentity": "/file/br-11134207-820lx-mmqva92gkirr28",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "f41a898f0b4121033855ebce219c6ca21f5284a88cdc79b895992b83074ce3e8",
+        "affiliateLink": "https://s.shopee.com.br/8AYOwvRchV"
+      }
     }
   },
   "slots": {
@@ -29026,7 +29048,8 @@
     "2026-12-14:20:10": "1315716433:23097665129",
     "2026-12-15:09:40": "880189291:47011092962",
     "2026-12-15:11:50": "717396632:21668870944",
-    "2026-12-15:13:00": "1515198370:58216433905"
+    "2026-12-15:13:00": "1515198370:58216433905",
+    "2026-12-15:13:20": "874941322:22398543547"
   },
-  "cursor": 9
+  "cursor": 12
 }

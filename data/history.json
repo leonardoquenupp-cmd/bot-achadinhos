@@ -27999,9 +27999,9 @@
       "messageId": 1332
     },
     "540093765:20297975696": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-15:20:40",
-      "at": "2026-12-15T23:41:45.046Z",
+      "at": "2026-12-15T23:41:49.314Z",
       "fingerprint": [
         "calca",
         "jeans",
@@ -28018,7 +28018,8 @@
       "receipt": {
         "captionHash": "4073745334d0ffcd3103d6537aa912a3616d88dba8fa163ba8fba9bbcc1c2b83",
         "affiliateLink": "https://s.shopee.com.br/7Afrl5VQix"
-      }
+      },
+      "messageId": 1333
     }
   },
   "slots": {

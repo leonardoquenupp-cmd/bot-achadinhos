@@ -27922,9 +27922,9 @@
       "messageId": 1329
     },
     "717396632:18797820084": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-15:15:10",
-      "at": "2026-12-15T18:12:13.978Z",
+      "at": "2026-12-15T18:12:17.133Z",
       "fingerprint": [
         "caixa",
         "som",
@@ -27942,7 +27942,8 @@
       "receipt": {
         "captionHash": "8873e981796f77bde75d300633ec95365268e82df2b7dc698f55c263d2f7a86d",
         "affiliateLink": "https://s.shopee.com.br/5fr7SfzRa4"
-      }
+      },
+      "messageId": 1330
     }
   },
   "slots": {

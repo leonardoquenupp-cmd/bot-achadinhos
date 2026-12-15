@@ -27972,6 +27972,30 @@
         "affiliateLink": "https://s.shopee.com.br/1gKyoBjj0n"
       },
       "messageId": 1331
+    },
+    "1553736756:19498267908": {
+      "status": "pending",
+      "slot": "2026-12-15:20:20",
+      "at": "2026-12-15T23:21:48.427Z",
+      "fingerprint": [
+        "microfone",
+        "celular",
+        "lapela",
+        "sem",
+        "fio",
+        "iphone",
+        "profissional",
+        "karaoke1",
+        "condensador"
+      ],
+      "imageIdentity": "/file/sg-11134201-7ra2t-mbm3w83dwx7g44",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "5ab0807037f00f742eb7488e5849fd7b48729441bfe949e221613be860500de6",
+        "affiliateLink": "https://s.shopee.com.br/2Lac6Mnzdm"
+      }
     }
   },
   "slots": {
@@ -29131,7 +29155,8 @@
     "2026-12-15:13:20": "874941322:22398543547",
     "2026-12-15:14:30": "1739671384:58210104632",
     "2026-12-15:15:10": "717396632:18797820084",
-    "2026-12-15:20:10": "427457955:49466540071"
+    "2026-12-15:20:10": "427457955:49466540071",
+    "2026-12-15:20:20": "1553736756:19498267908"
   },
-  "cursor": 2
+  "cursor": 5
 }

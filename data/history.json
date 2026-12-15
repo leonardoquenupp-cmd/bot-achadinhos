@@ -27997,6 +27997,28 @@
         "affiliateLink": "https://s.shopee.com.br/2Lac6Mnzdm"
       },
       "messageId": 1332
+    },
+    "540093765:20297975696": {
+      "status": "pending",
+      "slot": "2026-12-15:20:40",
+      "at": "2026-12-15T23:41:45.046Z",
+      "fingerprint": [
+        "calca",
+        "jeans",
+        "feminina",
+        "marmorizada",
+        "lycra",
+        "empina",
+        "bumbum"
+      ],
+      "imageIdentity": "/file/br-11134207-820lu-mr4wp08tsmx220",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "4073745334d0ffcd3103d6537aa912a3616d88dba8fa163ba8fba9bbcc1c2b83",
+        "affiliateLink": "https://s.shopee.com.br/7Afrl5VQix"
+      }
     }
   },
   "slots": {
@@ -29157,7 +29179,8 @@
     "2026-12-15:14:30": "1739671384:58210104632",
     "2026-12-15:15:10": "717396632:18797820084",
     "2026-12-15:20:10": "427457955:49466540071",
-    "2026-12-15:20:20": "1553736756:19498267908"
+    "2026-12-15:20:20": "1553736756:19498267908",
+    "2026-12-15:20:40": "540093765:20297975696"
   },
-  "cursor": 5
+  "cursor": 8
 }

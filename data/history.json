@@ -27844,6 +27844,32 @@
         "affiliateLink": "https://s.shopee.com.br/4qI0FNZgjB"
       },
       "messageId": 1326
+    },
+    "1515198370:58216433905": {
+      "status": "pending",
+      "slot": "2026-12-15:13:00",
+      "at": "2026-12-15T16:02:01.079Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "sem",
+        "fio",
+        "bluetooth",
+        "e6s",
+        "a6s",
+        "pronta",
+        "entrega",
+        "brasil",
+        "carolstore"
+      ],
+      "imageIdentity": "/file/sg-11134201-8257t-ms1imvza172869",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "97e8451b56f08a2c9752c0c18003ffa1462691cc180da840aa158e09945824ee",
+        "affiliateLink": "https://s.shopee.com.br/8fUfTmQfH5"
+      }
     }
   },
   "slots": {
@@ -28998,7 +29024,8 @@
     "2026-12-14:19:40": "1157950131:21999323729",
     "2026-12-14:20:10": "1315716433:23097665129",
     "2026-12-15:09:40": "880189291:47011092962",
-    "2026-12-15:11:50": "717396632:21668870944"
+    "2026-12-15:11:50": "717396632:21668870944",
+    "2026-12-15:13:00": "1515198370:58216433905"
   },
-  "cursor": 6
+  "cursor": 9
 }

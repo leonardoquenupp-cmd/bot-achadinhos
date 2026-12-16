@@ -28020,6 +28020,35 @@
         "affiliateLink": "https://s.shopee.com.br/7Afrl5VQix"
       },
       "messageId": 1333
+    },
+    "1800842338:22995004907": {
+      "status": "pending",
+      "slot": "2026-12-16:14:50",
+      "at": "2026-12-16T17:51:38.346Z",
+      "fingerprint": [
+        "portatil",
+        "air",
+        "compressor",
+        "12v",
+        "power",
+        "bank",
+        "jump",
+        "starter",
+        "dispositivo",
+        "partida",
+        "pneu",
+        "inflator",
+        "impulsionador",
+        "emergencia"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mpcoh85dnpxi1c",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "7eeeff6fbfee12b7ebaa5ddc3030e13449d7e61751825ef95fb6f5c552d4c7a9",
+        "affiliateLink": "https://s.shopee.com.br/30qNpxKhXv"
+      }
     }
   },
   "slots": {
@@ -29181,7 +29210,8 @@
     "2026-12-15:15:10": "717396632:18797820084",
     "2026-12-15:20:10": "427457955:49466540071",
     "2026-12-15:20:20": "1553736756:19498267908",
-    "2026-12-15:20:40": "540093765:20297975696"
+    "2026-12-15:20:40": "540093765:20297975696",
+    "2026-12-16:14:50": "1800842338:22995004907"
   },
-  "cursor": 8
+  "cursor": 10
 }

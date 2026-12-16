@@ -28022,9 +28022,9 @@
       "messageId": 1333
     },
     "1800842338:22995004907": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-16:14:50",
-      "at": "2026-12-16T17:51:38.346Z",
+      "at": "2026-12-16T17:51:41.669Z",
       "fingerprint": [
         "portatil",
         "air",
@@ -28048,7 +28048,8 @@
       "receipt": {
         "captionHash": "7eeeff6fbfee12b7ebaa5ddc3030e13449d7e61751825ef95fb6f5c552d4c7a9",
         "affiliateLink": "https://s.shopee.com.br/30qNpxKhXv"
-      }
+      },
+      "messageId": 1334
     }
   },
   "slots": {

@@ -28050,6 +28050,34 @@
         "affiliateLink": "https://s.shopee.com.br/30qNpxKhXv"
       },
       "messageId": 1334
+    },
+    "874603044:22794290449": {
+      "status": "pending",
+      "slot": "2026-12-16:18:10",
+      "at": "2026-12-16T21:11:48.593Z",
+      "fingerprint": [
+        "bomba",
+        "portatil",
+        "compressor",
+        "inflator",
+        "multi",
+        "funcao",
+        "powerbank",
+        "8kmah",
+        "bateria",
+        "calibrador",
+        "carro",
+        "auto",
+        "pneu"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-md4vuscumrsi3e",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "664577b77ca6e54c21af77e13913181237c87d4ab9ebf05c6c29b5ace45d2bea",
+        "affiliateLink": "https://s.shopee.com.br/7KzMzv4ClB"
+      }
     }
   },
   "slots": {
@@ -29212,7 +29240,8 @@
     "2026-12-15:20:10": "427457955:49466540071",
     "2026-12-15:20:20": "1553736756:19498267908",
     "2026-12-15:20:40": "540093765:20297975696",
-    "2026-12-16:14:50": "1800842338:22995004907"
+    "2026-12-16:14:50": "1800842338:22995004907",
+    "2026-12-16:18:10": "874603044:22794290449"
   },
-  "cursor": 10
+  "cursor": 13
 }

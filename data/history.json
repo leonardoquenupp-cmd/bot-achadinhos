@@ -28104,9 +28104,9 @@
       "messageId": 1336
     },
     "1635030612:58265417856": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-17:14:50",
-      "at": "2026-12-17T17:51:53.974Z",
+      "at": "2026-12-17T17:51:57.382Z",
       "fingerprint": [
         "microfone",
         "lapela",
@@ -28130,7 +28130,8 @@
       "receipt": {
         "captionHash": "dfaa109a3bb2d375706b67f329cbc05560289fc8a6a9eeef10a1fa97ebcc9849",
         "affiliateLink": "https://s.shopee.com.br/50bTUXCrWV"
-      }
+      },
+      "messageId": 1337
     }
   },
   "slots": {

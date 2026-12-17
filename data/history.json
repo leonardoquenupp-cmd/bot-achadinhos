@@ -28134,9 +28134,9 @@
       "messageId": 1337
     },
     "1465497227:58217226372": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-17:15:10",
-      "at": "2026-12-17T18:12:03.179Z",
+      "at": "2026-12-17T18:12:06.278Z",
       "fingerprint": [
         "blusa",
         "feminina",
@@ -28161,7 +28161,8 @@
       "receipt": {
         "captionHash": "ed6a9f56543fa393f1c341fad09183bb3eeec6f15c625ecbe3cd2bd108d7eed2",
         "affiliateLink": "https://s.shopee.com.br/9pgjE61Fyt"
-      }
+      },
+      "messageId": 1338
     }
   },
   "slots": {

@@ -28102,6 +28102,35 @@
         "affiliateLink": "https://s.shopee.com.br/5qAaokWvQp"
       },
       "messageId": 1336
+    },
+    "1635030612:58265417856": {
+      "status": "pending",
+      "slot": "2026-12-17:14:50",
+      "at": "2026-12-17T17:51:53.974Z",
+      "fingerprint": [
+        "microfone",
+        "lapela",
+        "redondo",
+        "ima",
+        "sem",
+        "fio",
+        "tipo",
+        "preto",
+        "anti",
+        "ruido",
+        "duplo",
+        "mymotors",
+        "android",
+        "ios"
+      ],
+      "imageIdentity": "/file/br-11134207-820m9-mrcrmhtjusqvb0",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "dfaa109a3bb2d375706b67f329cbc05560289fc8a6a9eeef10a1fa97ebcc9849",
+        "affiliateLink": "https://s.shopee.com.br/50bTUXCrWV"
+      }
     }
   },
   "slots": {
@@ -29266,7 +29295,8 @@
     "2026-12-15:20:40": "540093765:20297975696",
     "2026-12-16:14:50": "1800842338:22995004907",
     "2026-12-16:18:10": "874603044:22794290449",
-    "2026-12-17:14:40": "1484461277:40460685310"
+    "2026-12-17:14:40": "1484461277:40460685310",
+    "2026-12-17:14:50": "1635030612:58265417856"
   },
-  "cursor": 16
+  "cursor": 0
 }

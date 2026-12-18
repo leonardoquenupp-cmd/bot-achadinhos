@@ -28163,6 +28163,29 @@
         "affiliateLink": "https://s.shopee.com.br/9pgjE61Fyt"
       },
       "messageId": 1338
+    },
+    "982954740:22893718399": {
+      "status": "pending",
+      "slot": "2026-12-18:15:10",
+      "at": "2026-12-18T18:11:49.881Z",
+      "fingerprint": [
+        "shorts",
+        "feminino",
+        "academia",
+        "liso",
+        "bermudinha",
+        "malhar",
+        "cintura",
+        "alta"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m6d7snxv2q9x9c",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "41ad225f87889193ed70b456823755cd2800dc0d0f5f139ccaff4c5ca1c94f49",
+        "affiliateLink": "https://s.shopee.com.br/50bTXynwet"
+      }
     }
   },
   "slots": {
@@ -29329,7 +29352,8 @@
     "2026-12-16:18:10": "874603044:22794290449",
     "2026-12-17:14:40": "1484461277:40460685310",
     "2026-12-17:14:50": "1635030612:58265417856",
-    "2026-12-17:15:10": "1465497227:58217226372"
+    "2026-12-17:15:10": "1465497227:58217226372",
+    "2026-12-18:15:10": "982954740:22893718399"
   },
-  "cursor": 2
+  "cursor": 5
 }

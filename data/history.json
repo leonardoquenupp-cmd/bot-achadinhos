@@ -28165,9 +28165,9 @@
       "messageId": 1338
     },
     "982954740:22893718399": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-18:15:10",
-      "at": "2026-12-18T18:11:49.881Z",
+      "at": "2026-12-18T18:11:54.301Z",
       "fingerprint": [
         "shorts",
         "feminino",
@@ -28185,7 +28185,8 @@
       "receipt": {
         "captionHash": "41ad225f87889193ed70b456823755cd2800dc0d0f5f139ccaff4c5ca1c94f49",
         "affiliateLink": "https://s.shopee.com.br/50bTXynwet"
-      }
+      },
+      "messageId": 1339
     }
   },
   "slots": {

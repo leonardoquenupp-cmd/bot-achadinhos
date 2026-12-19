@@ -28187,6 +28187,31 @@
         "affiliateLink": "https://s.shopee.com.br/50bTXynwet"
       },
       "messageId": 1339
+    },
+    "1662955195:22294690788": {
+      "status": "pending",
+      "slot": "2026-12-18:21:30",
+      "at": "2026-12-19T00:32:23.053Z",
+      "fingerprint": [
+        "mini",
+        "aspirador",
+        "portatil",
+        "sem",
+        "fio",
+        "succao",
+        "usb",
+        "recarregavel",
+        "bivolt",
+        "120w"
+      ],
+      "imageIdentity": "/file/sg-11134201-8258w-mr7aaqueno5caf",
+      "family": "mini-aspirador",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "187f606398514a656ae7da10f8841bef2299a5113897c691d9b02e8711b806d4",
+        "affiliateLink": "https://s.shopee.com.br/7KzONh7okw"
+      }
     }
   },
   "slots": {
@@ -29354,7 +29379,8 @@
     "2026-12-17:14:40": "1484461277:40460685310",
     "2026-12-17:14:50": "1635030612:58265417856",
     "2026-12-17:15:10": "1465497227:58217226372",
-    "2026-12-18:15:10": "982954740:22893718399"
+    "2026-12-18:15:10": "982954740:22893718399",
+    "2026-12-18:21:30": "1662955195:22294690788"
   },
-  "cursor": 5
+  "cursor": 8
 }

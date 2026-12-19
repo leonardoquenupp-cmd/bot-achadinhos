@@ -28189,9 +28189,9 @@
       "messageId": 1339
     },
     "1662955195:22294690788": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-18:21:30",
-      "at": "2026-12-19T00:32:23.053Z",
+      "at": "2026-12-19T00:32:26.837Z",
       "fingerprint": [
         "mini",
         "aspirador",
@@ -28211,7 +28211,8 @@
       "receipt": {
         "captionHash": "187f606398514a656ae7da10f8841bef2299a5113897c691d9b02e8711b806d4",
         "affiliateLink": "https://s.shopee.com.br/7KzONh7okw"
-      }
+      },
+      "messageId": 1340
     }
   },
   "slots": {

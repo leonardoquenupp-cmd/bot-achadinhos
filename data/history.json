@@ -28348,9 +28348,9 @@
       "messageId": 1345
     },
     "1177369665:20999202881": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:14:10",
-      "at": "2026-12-20T17:12:00.777Z",
+      "at": "2026-12-20T17:12:03.485Z",
       "fingerprint": [
         "cadeira",
         "gamer",
@@ -28370,7 +28370,8 @@
       "receipt": {
         "captionHash": "c01266e73cf8395151cd91acfe408f5a870110c9df8dca2de5e606a068ec824f",
         "affiliateLink": "https://s.shopee.com.br/1gL6bhQgCo"
-      }
+      },
+      "messageId": 1346
     }
   },
   "slots": {

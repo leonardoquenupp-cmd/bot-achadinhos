@@ -28295,6 +28295,32 @@
         "affiliateLink": "https://s.shopee.com.br/5AutfVwsyX"
       },
       "messageId": 1343
+    },
+    "599271358:42325776617": {
+      "status": "pending",
+      "slot": "2026-12-20:13:20",
+      "at": "2026-12-20T16:22:05.255Z",
+      "fingerprint": [
+        "espelho",
+        "grande",
+        "organico",
+        "corpo",
+        "inteiro",
+        "led",
+        "170x70cm",
+        "luz",
+        "indireta",
+        "quente",
+        "fria"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mfy2qheuud516e",
+      "family": "espelho",
+      "department": "decoracao",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "7b8a06663551730f765f8859bd9b1bf97a4371445217864f2733775dafaba567",
+        "affiliateLink": "https://s.shopee.com.br/3LTKXKimP2"
+      }
     }
   },
   "slots": {
@@ -29466,7 +29492,8 @@
     "2026-12-18:21:30": "1662955195:22294690788",
     "2026-12-20:08:40": "1177319319:21497631758",
     "2026-12-20:08:50": "1821028004:23099494311",
-    "2026-12-20:09:10": "549655861:22099059804"
+    "2026-12-20:09:10": "549655861:22099059804",
+    "2026-12-20:13:20": "599271358:42325776617"
   },
-  "cursor": 14
+  "cursor": 0
 }

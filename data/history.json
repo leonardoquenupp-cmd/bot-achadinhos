@@ -28398,6 +28398,34 @@
         "affiliateLink": "https://s.shopee.com.br/3qPb3PRfc3"
       },
       "messageId": 1347
+    },
+    "1484765376:58156526986": {
+      "status": "pending",
+      "slot": "2026-12-20:14:30",
+      "at": "2026-12-20T17:31:54.930Z",
+      "fingerprint": [
+        "vestido",
+        "ferias",
+        "elegante",
+        "sexy",
+        "sem",
+        "costas",
+        "decote",
+        "halter",
+        "cintura",
+        "laco",
+        "versatil",
+        "cor",
+        "solida"
+      ],
+      "imageIdentity": "/file/sg-11134201-82627-ml7f36ef7qbl4f",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "65919f5e308b659f85516c92d8eeea28bb6f5e955f69f41283e5d9a345f8330e",
+        "affiliateLink": "https://s.shopee.com.br/20xwzHOnSC"
+      }
     }
   },
   "slots": {
@@ -29573,7 +29601,8 @@
     "2026-12-20:13:20": "599271358:42325776617",
     "2026-12-20:13:40": "397419781:5380635513",
     "2026-12-20:14:10": "1177369665:20999202881",
-    "2026-12-20:14:20": "998773037:23698065593"
+    "2026-12-20:14:20": "998773037:23698065593",
+    "2026-12-20:14:30": "1484765376:58156526986"
   },
-  "cursor": 10
+  "cursor": 14
 }

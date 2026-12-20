@@ -28241,6 +28241,29 @@
         "affiliateLink": "https://s.shopee.com.br/2qX3d7np6b"
       },
       "messageId": 1341
+    },
+    "1821028004:23099494311": {
+      "status": "pending",
+      "slot": "2026-12-20:08:50",
+      "at": "2026-12-20T11:51:19.589Z",
+      "fingerprint": [
+        "tws",
+        "bluetooth",
+        "headset",
+        "binaural",
+        "small",
+        "sports",
+        "stereo",
+        "bass"
+      ],
+      "imageIdentity": "/file/br-11134207-820ln-moyvbp3fiqyo1b",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "472d9f16457ac4a0c549c16244db342d443beeecb653e60b256aac90e23c6e0a",
+        "affiliateLink": "https://s.shopee.com.br/qlxecBjDg"
+      }
     }
   },
   "slots": {
@@ -29410,7 +29433,8 @@
     "2026-12-17:15:10": "1465497227:58217226372",
     "2026-12-18:15:10": "982954740:22893718399",
     "2026-12-18:21:30": "1662955195:22294690788",
-    "2026-12-20:08:40": "1177319319:21497631758"
+    "2026-12-20:08:40": "1177319319:21497631758",
+    "2026-12-20:08:50": "1821028004:23099494311"
   },
-  "cursor": 10
+  "cursor": 12
 }

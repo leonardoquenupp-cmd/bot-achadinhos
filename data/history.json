@@ -28374,9 +28374,9 @@
       "messageId": 1346
     },
     "998773037:23698065593": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:14:20",
-      "at": "2026-12-20T17:21:40.964Z",
+      "at": "2026-12-20T17:21:43.545Z",
       "fingerprint": [
         "headset",
         "fone",
@@ -28396,7 +28396,8 @@
       "receipt": {
         "captionHash": "6890f87c49ee0ab3ab6fb7af1325acb6b12ca51be84f6afe1951b143fa4c21a8",
         "affiliateLink": "https://s.shopee.com.br/3qPb3PRfc3"
-      }
+      },
+      "messageId": 1347
     }
   },
   "slots": {

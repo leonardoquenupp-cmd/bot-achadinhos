@@ -28429,9 +28429,9 @@
       "messageId": 1348
     },
     "293152127:23097899234": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:18:50",
-      "at": "2026-12-20T21:51:51.977Z",
+      "at": "2026-12-20T21:51:54.451Z",
       "fingerprint": [
         "tapete",
         "higienico",
@@ -28448,7 +28448,8 @@
       "receipt": {
         "captionHash": "59e56432bdda954f6ebe314eaa3fdd6150cc5a3d6a2fa13c565f276e60c3a74d",
         "affiliateLink": "https://s.shopee.com.br/9AR7qgRjFc"
-      }
+      },
+      "messageId": 1349
     }
   },
   "slots": {

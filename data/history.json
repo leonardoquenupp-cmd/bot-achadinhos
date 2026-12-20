@@ -28297,9 +28297,9 @@
       "messageId": 1343
     },
     "599271358:42325776617": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:13:20",
-      "at": "2026-12-20T16:22:05.255Z",
+      "at": "2026-12-20T16:22:08.176Z",
       "fingerprint": [
         "espelho",
         "grande",
@@ -28320,7 +28320,8 @@
       "receipt": {
         "captionHash": "7b8a06663551730f765f8859bd9b1bf97a4371445217864f2733775dafaba567",
         "affiliateLink": "https://s.shopee.com.br/3LTKXKimP2"
-      }
+      },
+      "messageId": 1344
     }
   },
   "slots": {

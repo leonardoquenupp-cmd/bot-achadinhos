@@ -28243,9 +28243,9 @@
       "messageId": 1341
     },
     "1821028004:23099494311": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:08:50",
-      "at": "2026-12-20T11:51:19.589Z",
+      "at": "2026-12-20T11:51:22.389Z",
       "fingerprint": [
         "tws",
         "bluetooth",
@@ -28263,7 +28263,8 @@
       "receipt": {
         "captionHash": "472d9f16457ac4a0c549c16244db342d443beeecb653e60b256aac90e23c6e0a",
         "affiliateLink": "https://s.shopee.com.br/qlxecBjDg"
-      }
+      },
+      "messageId": 1342
     }
   },
   "slots": {

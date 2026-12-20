@@ -28346,6 +28346,31 @@
         "affiliateLink": "https://s.shopee.com.br/3VmkjdUwjk"
       },
       "messageId": 1345
+    },
+    "1177369665:20999202881": {
+      "status": "pending",
+      "slot": "2026-12-20:14:10",
+      "at": "2026-12-20T17:12:00.777Z",
+      "fingerprint": [
+        "cadeira",
+        "gamer",
+        "profissional",
+        "escritorio",
+        "ergonomica",
+        "reclinavel",
+        "confortavel",
+        "rodinha",
+        "apoio",
+        "pes"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-ml58omzds5j8cd",
+      "family": "cadeira-gamer",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "c01266e73cf8395151cd91acfe408f5a870110c9df8dca2de5e606a068ec824f",
+        "affiliateLink": "https://s.shopee.com.br/1gL6bhQgCo"
+      }
     }
   },
   "slots": {
@@ -29519,7 +29544,8 @@
     "2026-12-20:08:50": "1821028004:23099494311",
     "2026-12-20:09:10": "549655861:22099059804",
     "2026-12-20:13:20": "599271358:42325776617",
-    "2026-12-20:13:40": "397419781:5380635513"
+    "2026-12-20:13:40": "397419781:5380635513",
+    "2026-12-20:14:10": "1177369665:20999202881"
   },
-  "cursor": 4
+  "cursor": 8
 }

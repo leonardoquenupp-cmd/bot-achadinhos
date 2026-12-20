@@ -28372,6 +28372,31 @@
         "affiliateLink": "https://s.shopee.com.br/1gL6bhQgCo"
       },
       "messageId": 1346
+    },
+    "998773037:23698065593": {
+      "status": "pending",
+      "slot": "2026-12-20:14:20",
+      "at": "2026-12-20T17:21:40.964Z",
+      "fingerprint": [
+        "headset",
+        "fone",
+        "gamer",
+        "led",
+        "rgb",
+        "microfone",
+        "usb",
+        "computador",
+        "headphone",
+        "videogame"
+      ],
+      "imageIdentity": "/file/br-11134207-820mf-mvx70jzixt6qd4",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "6890f87c49ee0ab3ab6fb7af1325acb6b12ca51be84f6afe1951b143fa4c21a8",
+        "affiliateLink": "https://s.shopee.com.br/3qPb3PRfc3"
+      }
     }
   },
   "slots": {
@@ -29546,7 +29571,8 @@
     "2026-12-20:09:10": "549655861:22099059804",
     "2026-12-20:13:20": "599271358:42325776617",
     "2026-12-20:13:40": "397419781:5380635513",
-    "2026-12-20:14:10": "1177369665:20999202881"
+    "2026-12-20:14:10": "1177369665:20999202881",
+    "2026-12-20:14:20": "998773037:23698065593"
   },
-  "cursor": 8
+  "cursor": 10
 }

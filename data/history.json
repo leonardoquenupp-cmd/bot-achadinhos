@@ -28213,6 +28213,33 @@
         "affiliateLink": "https://s.shopee.com.br/7KzONh7okw"
       },
       "messageId": 1340
+    },
+    "1177319319:21497631758": {
+      "status": "pending",
+      "slot": "2026-12-20:08:40",
+      "at": "2026-12-20T11:41:44.735Z",
+      "fingerprint": [
+        "compressor",
+        "detector",
+        "portatil",
+        "recarregavel",
+        "fio",
+        "sem",
+        "digital",
+        "usb",
+        "calibrador",
+        "pneu",
+        "carro",
+        "automovel"
+      ],
+      "imageIdentity": "/file/br-11134207-820ly-ml7r9ijjhl3a0a",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "94ba1e4fbf9355bcb284ae5cf92a1cd9bda56eb747b004a8a0c034df8edd2237",
+        "affiliateLink": "https://s.shopee.com.br/2qX3d7np6b"
+      }
     }
   },
   "slots": {
@@ -29381,7 +29408,8 @@
     "2026-12-17:14:50": "1635030612:58265417856",
     "2026-12-17:15:10": "1465497227:58217226372",
     "2026-12-18:15:10": "982954740:22893718399",
-    "2026-12-18:21:30": "1662955195:22294690788"
+    "2026-12-18:21:30": "1662955195:22294690788",
+    "2026-12-20:08:40": "1177319319:21497631758"
   },
-  "cursor": 8
+  "cursor": 10
 }

@@ -28324,9 +28324,9 @@
       "messageId": 1344
     },
     "397419781:5380635513": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:13:40",
-      "at": "2026-12-20T16:41:48.458Z",
+      "at": "2026-12-20T16:41:51.368Z",
       "fingerprint": [
         "luminaria",
         "mesa",
@@ -28344,7 +28344,8 @@
       "receipt": {
         "captionHash": "e1297d501f35545be8c354e770d09481bb5e0a7b056c9e1f49f58f1430787653",
         "affiliateLink": "https://s.shopee.com.br/3VmkjdUwjk"
-      }
+      },
+      "messageId": 1345
     }
   },
   "slots": {

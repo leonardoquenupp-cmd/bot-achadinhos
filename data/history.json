@@ -28400,9 +28400,9 @@
       "messageId": 1347
     },
     "1484765376:58156526986": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-20:14:30",
-      "at": "2026-12-20T17:31:54.930Z",
+      "at": "2026-12-20T17:31:58.053Z",
       "fingerprint": [
         "vestido",
         "ferias",
@@ -28425,7 +28425,8 @@
       "receipt": {
         "captionHash": "65919f5e308b659f85516c92d8eeea28bb6f5e955f69f41283e5d9a345f8330e",
         "affiliateLink": "https://s.shopee.com.br/20xwzHOnSC"
-      }
+      },
+      "messageId": 1348
     }
   },
   "slots": {

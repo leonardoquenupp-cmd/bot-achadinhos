@@ -28479,9 +28479,9 @@
       "messageId": 1350
     },
     "1423693653:22493846646": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-21:09:40",
-      "at": "2026-12-21T12:41:42.390Z",
+      "at": "2026-12-21T12:41:45.222Z",
       "fingerprint": [
         "filtro",
         "purificador",
@@ -28500,7 +28500,8 @@
       "receipt": {
         "captionHash": "c1ed23d2f649b95dbfc5e4e94fb34f3bf3db12ac55a71a3bddacae276313a0e9",
         "affiliateLink": "https://s.shopee.com.br/A00FpIluMf"
-      }
+      },
+      "messageId": 1351
     }
   },
   "slots": {

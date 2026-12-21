@@ -28502,6 +28502,32 @@
         "affiliateLink": "https://s.shopee.com.br/A00FpIluMf"
       },
       "messageId": 1351
+    },
+    "498406325:58201079273": {
+      "status": "pending",
+      "slot": "2026-12-21:09:55",
+      "at": "2026-12-21T12:57:18.182Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "powertech",
+        "pro",
+        "geracao",
+        "sem",
+        "fio",
+        "premium",
+        "resistente",
+        "agua"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mhjc8kkw3z0m91",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "1701af3db5f1b0279d32c61f805f6d8c8d9e8eb7638781ec8725fd3ecda16216",
+        "affiliateLink": "https://s.shopee.com.br/8poGpFbpZw"
+      }
     }
   },
   "slots": {
@@ -29681,7 +29707,8 @@
     "2026-12-20:14:30": "1484765376:58156526986",
     "2026-12-20:18:50": "293152127:23097899234",
     "2026-12-20:21:00": "1215374772:21799229156",
-    "2026-12-21:09:40": "1423693653:22493846646"
+    "2026-12-21:09:40": "1423693653:22493846646",
+    "2026-12-21:09:55": "498406325:58201079273"
   },
-  "cursor": 4
+  "cursor": 5
 }

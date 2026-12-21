@@ -28477,6 +28477,30 @@
         "affiliateLink": "https://s.shopee.com.br/3VmkvEM9tz"
       },
       "messageId": 1350
+    },
+    "1423693653:22493846646": {
+      "status": "pending",
+      "slot": "2026-12-21:09:40",
+      "at": "2026-12-21T12:41:42.390Z",
+      "fingerprint": [
+        "filtro",
+        "purificador",
+        "arejador",
+        "agua",
+        "carvao",
+        "ativado",
+        "bico",
+        "torneira",
+        "cozinha"
+      ],
+      "imageIdentity": "/file/br-11134201-820ls-mqxtbloih7usab",
+      "family": "filtro-purificador",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "c1ed23d2f649b95dbfc5e4e94fb34f3bf3db12ac55a71a3bddacae276313a0e9",
+        "affiliateLink": "https://s.shopee.com.br/A00FpIluMf"
+      }
     }
   },
   "slots": {
@@ -29655,7 +29679,8 @@
     "2026-12-20:14:20": "998773037:23698065593",
     "2026-12-20:14:30": "1484765376:58156526986",
     "2026-12-20:18:50": "293152127:23097899234",
-    "2026-12-20:21:00": "1215374772:21799229156"
+    "2026-12-20:21:00": "1215374772:21799229156",
+    "2026-12-21:09:40": "1423693653:22493846646"
   },
-  "cursor": 2
+  "cursor": 4
 }

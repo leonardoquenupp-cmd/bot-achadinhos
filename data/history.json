@@ -28529,6 +28529,31 @@
         "affiliateLink": "https://s.shopee.com.br/8poGpFbpZw"
       },
       "messageId": 1352
+    },
+    "1572741192:51854991177": {
+      "status": "pending",
+      "slot": "2026-12-21:10:30",
+      "at": "2026-12-21T13:31:54.797Z",
+      "fingerprint": [
+        "colete",
+        "alfaiataria",
+        "feminino",
+        "elegante",
+        "tendencia",
+        "botoes",
+        "forrado",
+        "blusa",
+        "feminina",
+        "estilosa"
+      ],
+      "imageIdentity": "/file/br-11134207-820m7-mvuyz77k5af69c",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b2df669d0433c8d29061e2c1ae7c6bdeb0ce3f6f1d6378fb3cc396b0b36505b6",
+        "affiliateLink": "https://s.shopee.com.br/40j1CDZUtW"
+      }
     }
   },
   "slots": {
@@ -29709,7 +29734,8 @@
     "2026-12-20:18:50": "293152127:23097899234",
     "2026-12-20:21:00": "1215374772:21799229156",
     "2026-12-21:09:40": "1423693653:22493846646",
-    "2026-12-21:09:55": "498406325:58201079273"
+    "2026-12-21:09:55": "498406325:58201079273",
+    "2026-12-21:10:30": "1572741192:51854991177"
   },
-  "cursor": 5
+  "cursor": 8
 }

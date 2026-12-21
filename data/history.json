@@ -28450,6 +28450,32 @@
         "affiliateLink": "https://s.shopee.com.br/9AR7qgRjFc"
       },
       "messageId": 1349
+    },
+    "1215374772:21799229156": {
+      "status": "pending",
+      "slot": "2026-12-20:21:00",
+      "at": "2026-12-21T00:02:37.693Z",
+      "fingerprint": [
+        "saboneteira",
+        "parede",
+        "adesiva",
+        "tampa",
+        "flip",
+        "escorredor",
+        "sabao",
+        "sempre",
+        "seco",
+        "alta",
+        "qualidade"
+      ],
+      "imageIdentity": "/file/sg-11134201-820mj-mnnrjt4ub8y085",
+      "family": "saboneteira-parede",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "457dd5d588fa6114dd1e212c763876546fb9563e2e42c7f81416f83801f83380",
+        "affiliateLink": "https://s.shopee.com.br/3VmkvEM9tz"
+      }
     }
   },
   "slots": {
@@ -29627,7 +29653,8 @@
     "2026-12-20:14:10": "1177369665:20999202881",
     "2026-12-20:14:20": "998773037:23698065593",
     "2026-12-20:14:30": "1484765376:58156526986",
-    "2026-12-20:18:50": "293152127:23097899234"
+    "2026-12-20:18:50": "293152127:23097899234",
+    "2026-12-20:21:00": "1215374772:21799229156"
   },
-  "cursor": 17
+  "cursor": 2
 }

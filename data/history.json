@@ -28555,6 +28555,34 @@
         "affiliateLink": "https://s.shopee.com.br/40j1CDZUtW"
       },
       "messageId": 1353
+    },
+    "1575539765:48867461785": {
+      "status": "pending",
+      "slot": "2026-12-21:21:20",
+      "at": "2026-12-22T00:21:45.668Z",
+      "fingerprint": [
+        "carregador",
+        "portatil",
+        "celular",
+        "iphone",
+        "android",
+        "10000",
+        "mah",
+        "cabos",
+        "integrados",
+        "power",
+        "bank",
+        "turbo",
+        "rapido"
+      ],
+      "imageIdentity": "/file/br-11134207-820mc-mt195y1gb5dw46",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "46a83d26fae1b584bbd0cf4f73befa9b01066a4caa0426b03cf30e4851f29e64",
+        "affiliateLink": "https://s.shopee.com.br/AKd6zxrL8L"
+      }
     }
   },
   "slots": {
@@ -29736,7 +29764,8 @@
     "2026-12-20:21:00": "1215374772:21799229156",
     "2026-12-21:09:40": "1423693653:22493846646",
     "2026-12-21:09:55": "498406325:58201079273",
-    "2026-12-21:10:30": "1572741192:51854991177"
+    "2026-12-21:10:30": "1572741192:51854991177",
+    "2026-12-21:21:20": "1575539765:48867461785"
   },
-  "cursor": 8
+  "cursor": 9
 }

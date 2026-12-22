@@ -28692,9 +28692,9 @@
       "messageId": 1358
     },
     "411839742:20472264495": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-22:15:00",
-      "at": "2026-12-22T18:02:12.470Z",
+      "at": "2026-12-22T18:02:15.747Z",
       "fingerprint": [
         "fonte",
         "carregadora",
@@ -28717,7 +28717,8 @@
       "receipt": {
         "captionHash": "1402ca86e250ddb1c976c3df9d8c14dcbaed6c0f37ec33260c36bb042328357f",
         "affiliateLink": "https://s.shopee.com.br/2LaqIngEJZ"
-      }
+      },
+      "messageId": 1359
     }
   },
   "slots": {

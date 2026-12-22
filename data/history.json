@@ -28586,9 +28586,9 @@
       "messageId": 1354
     },
     "784491890:22598946873": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-22:09:50",
-      "at": "2026-12-22T12:51:56.297Z",
+      "at": "2026-12-22T12:51:58.945Z",
       "fingerprint": [
         "cera",
         "alien",
@@ -28611,7 +28611,8 @@
       "receipt": {
         "captionHash": "4d5309e3d5cf4c452d3b45d59d5154143640d83197268e40aa8191bdba460ff6",
         "affiliateLink": "https://s.shopee.com.br/8Ks3Rr0yw0"
-      }
+      },
+      "messageId": 1355
     }
   },
   "slots": {

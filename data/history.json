@@ -28613,6 +28613,33 @@
         "affiliateLink": "https://s.shopee.com.br/8Ks3Rr0yw0"
       },
       "messageId": 1355
+    },
+    "515436663:18730905972": {
+      "status": "pending",
+      "slot": "2026-12-22:12:20",
+      "at": "2026-12-22T15:22:04.898Z",
+      "fingerprint": [
+        "tenis",
+        "sapatenis",
+        "iate",
+        "original",
+        "slip",
+        "calce",
+        "facil",
+        "hype",
+        "shoes",
+        "ilhos",
+        "cafe",
+        "unissex"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mflvf44ypds552",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "acbfc9b5feb0c18242a9e131b1cc4bbfdec6f7c0be14f6f9bdfc250f6203b912",
+        "affiliateLink": "https://s.shopee.com.br/3VmnrGPEWx"
+      }
     }
   },
   "slots": {
@@ -29796,7 +29823,8 @@
     "2026-12-21:09:55": "498406325:58201079273",
     "2026-12-21:10:30": "1572741192:51854991177",
     "2026-12-21:21:20": "1575539765:48867461785",
-    "2026-12-22:09:50": "784491890:22598946873"
+    "2026-12-22:09:50": "784491890:22598946873",
+    "2026-12-22:12:20": "515436663:18730905972"
   },
-  "cursor": 12
+  "cursor": 14
 }

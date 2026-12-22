@@ -28584,6 +28584,34 @@
         "affiliateLink": "https://s.shopee.com.br/AKd6zxrL8L"
       },
       "messageId": 1354
+    },
+    "784491890:22598946873": {
+      "status": "pending",
+      "slot": "2026-12-22:09:50",
+      "at": "2026-12-22T12:51:56.297Z",
+      "fingerprint": [
+        "cera",
+        "alien",
+        "ind",
+        "espelhamento",
+        "ceramico",
+        "carnauba",
+        "automotiva",
+        "tira",
+        "riscos",
+        "polimento",
+        "repele",
+        "agua",
+        "120g"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mh1byfenphj95d",
+      "family": "cera-alien",
+      "department": "outros",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "4d5309e3d5cf4c452d3b45d59d5154143640d83197268e40aa8191bdba460ff6",
+        "affiliateLink": "https://s.shopee.com.br/8Ks3Rr0yw0"
+      }
     }
   },
   "slots": {
@@ -29766,7 +29794,8 @@
     "2026-12-21:09:40": "1423693653:22493846646",
     "2026-12-21:09:55": "498406325:58201079273",
     "2026-12-21:10:30": "1572741192:51854991177",
-    "2026-12-21:21:20": "1575539765:48867461785"
+    "2026-12-21:21:20": "1575539765:48867461785",
+    "2026-12-22:09:50": "784491890:22598946873"
   },
-  "cursor": 9
+  "cursor": 12
 }

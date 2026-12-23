@@ -28721,9 +28721,9 @@
       "messageId": 1359
     },
     "794850458:23195379060": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-22:22:20",
-      "at": "2026-12-23T01:21:49.254Z",
+      "at": "2026-12-23T01:21:52.301Z",
       "fingerprint": [
         "mini",
         "misturador",
@@ -28746,7 +28746,8 @@
       "receipt": {
         "captionHash": "8aa2c31ae2213f6a867c5c1e09feb0d743d5c5a412bd84e5304c0e7ce648bbdd",
         "affiliateLink": "https://s.shopee.com.br/70MgBKUgEp"
-      }
+      },
+      "messageId": 1360
     }
   },
   "slots": {

@@ -28825,6 +28825,30 @@
         "affiliateLink": "https://s.shopee.com.br/9V43xb5FR2"
       },
       "messageId": 1363
+    },
+    "638380156:19772642745": {
+      "status": "pending",
+      "slot": "2026-12-24:18:40",
+      "at": "2026-12-24T21:41:53.599Z",
+      "fingerprint": [
+        "cabo",
+        "carregador",
+        "iphone",
+        "lightning",
+        "usb",
+        "tipo",
+        "carregamento",
+        "rapido",
+        "dados"
+      ],
+      "imageIdentity": "/file/br-11134201-820mf-mqxgwwyyywp29b",
+      "family": "carregador",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "071bd2711a4fa26f093c8080532df6b765638953aed715e1fd2cb07d9461dd0b",
+        "affiliateLink": "https://s.shopee.com.br/6AncBAbSG5"
+      }
     }
   },
   "slots": {
@@ -30016,7 +30040,8 @@
     "2026-12-22:22:20": "794850458:23195379060",
     "2026-12-24:13:20": "1619145136:23595031567",
     "2026-12-24:13:40": "1114645438:23092951296",
-    "2026-12-24:14:00": "1641027419:58255069695"
+    "2026-12-24:14:00": "1641027419:58255069695",
+    "2026-12-24:18:40": "638380156:19772642745"
   },
-  "cursor": 14
+  "cursor": 16
 }

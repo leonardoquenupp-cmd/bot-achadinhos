@@ -28774,6 +28774,32 @@
         "affiliateLink": "https://s.shopee.com.br/3Vmr79XRTg"
       },
       "messageId": 1361
+    },
+    "1114645438:23092951296": {
+      "status": "pending",
+      "slot": "2026-12-24:13:40",
+      "at": "2026-12-24T16:41:40.542Z",
+      "fingerprint": [
+        "fones",
+        "ouvido",
+        "bluetooth",
+        "cancelamento",
+        "ruido",
+        "prova",
+        "agua",
+        "ipx5",
+        "bettdow",
+        "microfone",
+        "integrado"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lv5t7hdbdzmle6",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "49d26c26080e78c09f16f5e5531a3d24e922e7c8bb5816fc21e0bd87b90b9653",
+        "affiliateLink": "https://s.shopee.com.br/3VmqlrYHpb"
+      }
     }
   },
   "slots": {
@@ -29963,7 +29989,8 @@
     "2026-12-22:13:35": "1040361865:23198172833",
     "2026-12-22:15:00": "411839742:20472264495",
     "2026-12-22:22:20": "794850458:23195379060",
-    "2026-12-24:13:20": "1619145136:23595031567"
+    "2026-12-24:13:20": "1619145136:23595031567",
+    "2026-12-24:13:40": "1114645438:23092951296"
   },
-  "cursor": 10
+  "cursor": 12
 }

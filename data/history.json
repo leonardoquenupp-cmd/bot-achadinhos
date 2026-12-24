@@ -28750,9 +28750,9 @@
       "messageId": 1360
     },
     "1619145136:23595031567": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-24:13:20",
-      "at": "2026-12-24T16:22:12.374Z",
+      "at": "2026-12-24T16:22:15.560Z",
       "fingerprint": [
         "sapateira",
         "prateleiras",
@@ -28772,7 +28772,8 @@
       "receipt": {
         "captionHash": "b4a19a2d83c4a9f4ad31a25b664688a3f4cab78f06d99fe5267e74ddcddf0c58",
         "affiliateLink": "https://s.shopee.com.br/3Vmr79XRTg"
-      }
+      },
+      "messageId": 1361
     }
   },
   "slots": {

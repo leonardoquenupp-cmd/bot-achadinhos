@@ -28827,9 +28827,9 @@
       "messageId": 1363
     },
     "638380156:19772642745": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-24:18:40",
-      "at": "2026-12-24T21:41:53.599Z",
+      "at": "2026-12-24T21:41:56.732Z",
       "fingerprint": [
         "cabo",
         "carregador",
@@ -28848,7 +28848,8 @@
       "receipt": {
         "captionHash": "071bd2711a4fa26f093c8080532df6b765638953aed715e1fd2cb07d9461dd0b",
         "affiliateLink": "https://s.shopee.com.br/6AncBAbSG5"
-      }
+      },
+      "messageId": 1364
     }
   },
   "slots": {

@@ -28850,6 +28850,26 @@
         "affiliateLink": "https://s.shopee.com.br/6AncBAbSG5"
       },
       "messageId": 1364
+    },
+    "939446263:21497494758": {
+      "status": "pending",
+      "slot": "2026-12-27:13:00",
+      "at": "2026-12-27T16:02:15.577Z",
+      "fingerprint": [
+        "escorredor",
+        "multiuso",
+        "cozinha",
+        "deend",
+        "updry"
+      ],
+      "imageIdentity": "/file/br-11134207-820ln-mpciccc7v5dt0d",
+      "family": "escorredor-multiuso",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "2d9a4dc308f214bcec46330961be067f01411f68eb05298854d4c2be4eb7b00e",
+        "affiliateLink": "https://s.shopee.com.br/5Av9qIn36d"
+      }
     }
   },
   "slots": {
@@ -30042,7 +30062,8 @@
     "2026-12-24:13:20": "1619145136:23595031567",
     "2026-12-24:13:40": "1114645438:23092951296",
     "2026-12-24:14:00": "1641027419:58255069695",
-    "2026-12-24:18:40": "638380156:19772642745"
+    "2026-12-24:18:40": "638380156:19772642745",
+    "2026-12-27:13:00": "939446263:21497494758"
   },
-  "cursor": 16
+  "cursor": 2
 }

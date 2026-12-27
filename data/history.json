@@ -28976,6 +28976,29 @@
         "affiliateLink": "https://s.shopee.com.br/2gDom1y6SE"
       },
       "messageId": 1369
+    },
+    "1576273974:23998674205": {
+      "status": "pending",
+      "slot": "2026-12-27:20:50",
+      "at": "2026-12-27T23:51:37.739Z",
+      "fingerprint": [
+        "jaqueta",
+        "couro",
+        "feminina",
+        "ziper",
+        "inverno",
+        "elegante",
+        "envio",
+        "imediato"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mduk7nd2y1vk02",
+      "family": "jaqueta-couro",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "040e73811249eb14230bacf1676dafc52ecb5915e782fa3ab6fb5271be1c61d0",
+        "affiliateLink": "https://s.shopee.com.br/70MoLNwwyN"
+      }
     }
   },
   "slots": {
@@ -30173,7 +30196,8 @@
     "2026-12-27:15:20": "1551841162:58257503731",
     "2026-12-27:16:30": "1813074030:23594970510",
     "2026-12-27:17:20": "1327582325:58257994325",
-    "2026-12-27:18:00": "1448498368:58268303881"
+    "2026-12-27:18:00": "1448498368:58268303881",
+    "2026-12-27:20:50": "1576273974:23998674205"
   },
-  "cursor": 15
+  "cursor": 17
 }

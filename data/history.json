@@ -28873,9 +28873,9 @@
       "messageId": 1365
     },
     "1551841162:58257503731": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:15:20",
-      "at": "2026-12-27T18:22:08.535Z",
+      "at": "2026-12-27T18:22:11.997Z",
       "fingerprint": [
         "tapete",
         "bolinha",
@@ -28896,7 +28896,8 @@
       "receipt": {
         "captionHash": "af3a78f35c706cd7a0b91ba7ab50330e69e2de57750cbd15e0210b0a04376f43",
         "affiliateLink": "https://s.shopee.com.br/60UGppjsPv"
-      }
+      },
+      "messageId": 1366
     }
   },
   "slots": {

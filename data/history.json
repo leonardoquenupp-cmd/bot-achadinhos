@@ -28852,9 +28852,9 @@
       "messageId": 1364
     },
     "939446263:21497494758": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:13:00",
-      "at": "2026-12-27T16:02:15.577Z",
+      "at": "2026-12-27T16:02:18.699Z",
       "fingerprint": [
         "escorredor",
         "multiuso",
@@ -28869,7 +28869,8 @@
       "receipt": {
         "captionHash": "2d9a4dc308f214bcec46330961be067f01411f68eb05298854d4c2be4eb7b00e",
         "affiliateLink": "https://s.shopee.com.br/5Av9qIn36d"
-      }
+      },
+      "messageId": 1365
     }
   },
   "slots": {

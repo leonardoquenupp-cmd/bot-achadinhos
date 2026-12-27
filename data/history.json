@@ -28952,9 +28952,9 @@
       "messageId": 1368
     },
     "1448498368:58268303881": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:18:00",
-      "at": "2026-12-27T21:02:14.340Z",
+      "at": "2026-12-27T21:02:17.432Z",
       "fingerprint": [
         "prateleiras",
         "banheiro",
@@ -28974,7 +28974,8 @@
       "receipt": {
         "captionHash": "e97ea1f937a39f01ce601c0f51ed80dfc8814db10726879a4e870537ce884ef4",
         "affiliateLink": "https://s.shopee.com.br/2gDom1y6SE"
-      }
+      },
+      "messageId": 1369
     }
   },
   "slots": {

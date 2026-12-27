@@ -28898,6 +28898,30 @@
         "affiliateLink": "https://s.shopee.com.br/60UGppjsPv"
       },
       "messageId": 1366
+    },
+    "1813074030:23594970510": {
+      "status": "pending",
+      "slot": "2026-12-27:16:30",
+      "at": "2026-12-27T19:31:58.278Z",
+      "fingerprint": [
+        "fone",
+        "ouvido",
+        "bluetooth",
+        "tws",
+        "m10",
+        "resistente",
+        "agua",
+        "microfone",
+        "powerbank"
+      ],
+      "imageIdentity": "/file/br-11134207-820lf-mospn2ff75s5ba",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "0c6b95afd7fcb25f3ddb4ab9e1dd6efa7860e40aee91fb82bb4458f3e000297a",
+        "affiliateLink": "https://s.shopee.com.br/2LayFukL4n"
+      }
     }
   },
   "slots": {
@@ -30092,7 +30116,8 @@
     "2026-12-24:14:00": "1641027419:58255069695",
     "2026-12-24:18:40": "638380156:19772642745",
     "2026-12-27:13:00": "939446263:21497494758",
-    "2026-12-27:15:20": "1551841162:58257503731"
+    "2026-12-27:15:20": "1551841162:58257503731",
+    "2026-12-27:16:30": "1813074030:23594970510"
   },
-  "cursor": 6
+  "cursor": 9
 }

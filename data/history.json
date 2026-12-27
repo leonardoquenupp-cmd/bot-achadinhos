@@ -28925,9 +28925,9 @@
       "messageId": 1367
     },
     "1327582325:58257994325": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:17:20",
-      "at": "2026-12-27T20:21:41.036Z",
+      "at": "2026-12-27T20:21:43.474Z",
       "fingerprint": [
         "bermuda",
         "termica",
@@ -28948,7 +28948,8 @@
       "receipt": {
         "captionHash": "baf8005e4fec14788921300247f575c2897ce1e9659f8f999457b90a2134ab1b",
         "affiliateLink": "https://s.shopee.com.br/1gLHUkSNkc"
-      }
+      },
+      "messageId": 1368
     }
   },
   "slots": {

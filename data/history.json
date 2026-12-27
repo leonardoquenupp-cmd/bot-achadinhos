@@ -28900,9 +28900,9 @@
       "messageId": 1366
     },
     "1813074030:23594970510": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:16:30",
-      "at": "2026-12-27T19:31:58.278Z",
+      "at": "2026-12-27T19:32:00.713Z",
       "fingerprint": [
         "fone",
         "ouvido",
@@ -28921,7 +28921,8 @@
       "receipt": {
         "captionHash": "0c6b95afd7fcb25f3ddb4ab9e1dd6efa7860e40aee91fb82bb4458f3e000297a",
         "affiliateLink": "https://s.shopee.com.br/2LayFukL4n"
-      }
+      },
+      "messageId": 1367
     }
   },
   "slots": {

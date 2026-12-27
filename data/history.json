@@ -28923,6 +28923,32 @@
         "affiliateLink": "https://s.shopee.com.br/2LayFukL4n"
       },
       "messageId": 1367
+    },
+    "1327582325:58257994325": {
+      "status": "pending",
+      "slot": "2026-12-27:17:20",
+      "at": "2026-12-27T20:21:41.036Z",
+      "fingerprint": [
+        "bermuda",
+        "termica",
+        "bolso",
+        "masculina",
+        "segunda",
+        "pele",
+        "compressao",
+        "protecao",
+        "anti",
+        "assaduras",
+        "esportes"
+      ],
+      "imageIdentity": "/file/br-11134207-820mb-mnzs5ediczd0c9",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "baf8005e4fec14788921300247f575c2897ce1e9659f8f999457b90a2134ab1b",
+        "affiliateLink": "https://s.shopee.com.br/1gLHUkSNkc"
+      }
     }
   },
   "slots": {
@@ -30118,7 +30144,8 @@
     "2026-12-24:18:40": "638380156:19772642745",
     "2026-12-27:13:00": "939446263:21497494758",
     "2026-12-27:15:20": "1551841162:58257503731",
-    "2026-12-27:16:30": "1813074030:23594970510"
+    "2026-12-27:16:30": "1813074030:23594970510",
+    "2026-12-27:17:20": "1327582325:58257994325"
   },
-  "cursor": 9
+  "cursor": 12
 }

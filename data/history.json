@@ -28871,6 +28871,32 @@
         "affiliateLink": "https://s.shopee.com.br/5Av9qIn36d"
       },
       "messageId": 1365
+    },
+    "1551841162:58257503731": {
+      "status": "pending",
+      "slot": "2026-12-27:15:20",
+      "at": "2026-12-27T18:22:08.535Z",
+      "fingerprint": [
+        "tapete",
+        "bolinha",
+        "unidades",
+        "microfibra",
+        "banheiro",
+        "popcorn",
+        "38x58",
+        "antiderrapante",
+        "macio",
+        "alta",
+        "absorcao"
+      ],
+      "imageIdentity": "/file/br-11134207-820lb-mm7hso6y7fgk10",
+      "family": "cama-banho",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "af3a78f35c706cd7a0b91ba7ab50330e69e2de57750cbd15e0210b0a04376f43",
+        "affiliateLink": "https://s.shopee.com.br/60UGppjsPv"
+      }
     }
   },
   "slots": {
@@ -30064,7 +30090,8 @@
     "2026-12-24:13:40": "1114645438:23092951296",
     "2026-12-24:14:00": "1641027419:58255069695",
     "2026-12-24:18:40": "638380156:19772642745",
-    "2026-12-27:13:00": "939446263:21497494758"
+    "2026-12-27:13:00": "939446263:21497494758",
+    "2026-12-27:15:20": "1551841162:58257503731"
   },
-  "cursor": 2
+  "cursor": 6
 }

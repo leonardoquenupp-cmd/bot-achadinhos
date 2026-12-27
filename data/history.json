@@ -28978,9 +28978,9 @@
       "messageId": 1369
     },
     "1576273974:23998674205": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-27:20:50",
-      "at": "2026-12-27T23:51:37.739Z",
+      "at": "2026-12-27T23:51:40.533Z",
       "fingerprint": [
         "jaqueta",
         "couro",
@@ -28998,7 +28998,8 @@
       "receipt": {
         "captionHash": "040e73811249eb14230bacf1676dafc52ecb5915e782fa3ab6fb5271be1c61d0",
         "affiliateLink": "https://s.shopee.com.br/70MoLNwwyN"
-      }
+      },
+      "messageId": 1370
     }
   },
   "slots": {

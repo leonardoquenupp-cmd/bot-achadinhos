@@ -29282,6 +29282,32 @@
         "affiliateLink": "https://s.shopee.com.br/7pvwYrevmT"
       },
       "messageId": 1381
+    },
+    "1485077747:19698331679": {
+      "status": "pending",
+      "slot": "2026-12-28:19:50",
+      "at": "2026-12-28T22:52:15.268Z",
+      "fingerprint": [
+        "suporte",
+        "celular",
+        "carro",
+        "veicular",
+        "trava",
+        "anti",
+        "queda",
+        "360",
+        "gps",
+        "ventosa",
+        "painel"
+      ],
+      "imageIdentity": "/file/br-11134207-820m5-mrlbk4l9uex157",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "419b386e6826eca4bfa2d5bbe8e8207c247c6860f9bf4983286ae36312cddbff",
+        "affiliateLink": "https://s.shopee.com.br/9fNamddPnA"
+      }
     }
   },
   "slots": {
@@ -30491,7 +30517,8 @@
     "2026-12-28:10:50": "402132355:58205276619",
     "2026-12-28:11:10": "1307796685:22594157918",
     "2026-12-28:15:50": "1861366520:58214494309",
-    "2026-12-28:18:05": "1100513151:22293501052"
+    "2026-12-28:18:05": "1100513151:22293501052",
+    "2026-12-28:19:50": "1485077747:19698331679"
   },
-  "cursor": 9
+  "cursor": 11
 }

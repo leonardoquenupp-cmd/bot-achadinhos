@@ -29000,6 +29000,31 @@
         "affiliateLink": "https://s.shopee.com.br/70MoLNwwyN"
       },
       "messageId": 1370
+    },
+    "301956567:58202075375": {
+      "status": "pending",
+      "slot": "2026-12-28:08:30",
+      "at": "2026-12-28T11:31:57.631Z",
+      "fingerprint": [
+        "capas",
+        "silicone",
+        "cor",
+        "sortidas",
+        "compativel",
+        "todos",
+        "iphone",
+        "pro",
+        "max",
+        "plus"
+      ],
+      "imageIdentity": "/file/br-11134207-81ztc-mj3n22tz6qrled",
+      "family": "capas-silicone",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "331494f2b5f6976cf454c74107bcc5f65ae72321d5b215861c38f04df194a841",
+        "affiliateLink": "https://s.shopee.com.br/1qejBkpJJa"
+      }
     }
   },
   "slots": {
@@ -30198,7 +30223,8 @@
     "2026-12-27:16:30": "1813074030:23594970510",
     "2026-12-27:17:20": "1327582325:58257994325",
     "2026-12-27:18:00": "1448498368:58268303881",
-    "2026-12-27:20:50": "1576273974:23998674205"
+    "2026-12-27:20:50": "1576273974:23998674205",
+    "2026-12-28:08:30": "301956567:58202075375"
   },
-  "cursor": 17
+  "cursor": 2
 }

@@ -29260,9 +29260,9 @@
       "messageId": 1380
     },
     "1100513151:22293501052": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-28:18:05",
-      "at": "2026-12-28T21:06:45.678Z",
+      "at": "2026-12-28T21:06:49.079Z",
       "fingerprint": [
         "sapatenis",
         "masculino",
@@ -29280,7 +29280,8 @@
       "receipt": {
         "captionHash": "3048c8d0b8e23630e7f86c5b6b204715a7ffc8aca24b868a06cdd817839b5fd2",
         "affiliateLink": "https://s.shopee.com.br/7pvwYrevmT"
-      }
+      },
+      "messageId": 1381
     }
   },
   "slots": {

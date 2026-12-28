@@ -29339,9 +29339,9 @@
       "messageId": 1383
     },
     "1023651899:58204033687": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-28:20:15",
-      "at": "2026-12-28T23:17:03.236Z",
+      "at": "2026-12-28T23:17:05.914Z",
       "fingerprint": [
         "85cm",
         "escorredor",
@@ -29364,7 +29364,8 @@
       "receipt": {
         "captionHash": "63ca923163cd0dec1595cc11727af4a4dad07623b8ed9104f1eb12ee52c91d72",
         "affiliateLink": "https://s.shopee.com.br/7fcUsDI3IH"
-      }
+      },
+      "messageId": 1384
     }
   },
   "slots": {

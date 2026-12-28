@@ -29309,6 +29309,33 @@
         "affiliateLink": "https://s.shopee.com.br/9fNamddPnA"
       },
       "messageId": 1382
+    },
+    "448541785:46806231294": {
+      "status": "pending",
+      "slot": "2026-12-28:20:00",
+      "at": "2026-12-28T23:02:05.992Z",
+      "fingerprint": [
+        "fone",
+        "edx",
+        "pro",
+        "profissional",
+        "intra",
+        "auricular",
+        "driver",
+        "dinamico",
+        "magnetico",
+        "10mm",
+        "original",
+        "gamer"
+      ],
+      "imageIdentity": "/file/br-11134207-820l8-mwrc9efmener68",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "b56eabdf6243dfce17623b3235f61c8d1e072f66db048cca22e58e3d3fb25bab",
+        "affiliateLink": "https://s.shopee.com.br/2BHYB9TznN"
+      }
     }
   },
   "slots": {
@@ -30519,7 +30546,8 @@
     "2026-12-28:11:10": "1307796685:22594157918",
     "2026-12-28:15:50": "1861366520:58214494309",
     "2026-12-28:18:05": "1100513151:22293501052",
-    "2026-12-28:19:50": "1485077747:19698331679"
+    "2026-12-28:19:50": "1485077747:19698331679",
+    "2026-12-28:20:00": "448541785:46806231294"
   },
-  "cursor": 11
+  "cursor": 14
 }

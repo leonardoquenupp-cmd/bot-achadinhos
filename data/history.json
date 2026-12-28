@@ -29212,6 +29212,30 @@
         "affiliateLink": "https://s.shopee.com.br/8AYlDxQCpk"
       },
       "messageId": 1378
+    },
+    "1307796685:22594157918": {
+      "status": "pending",
+      "slot": "2026-12-28:11:10",
+      "at": "2026-12-28T14:11:51.624Z",
+      "fingerprint": [
+        "camiseta",
+        "blusa",
+        "feminina",
+        "moda",
+        "fashion",
+        "tecido",
+        "duna",
+        "elastico",
+        "2026"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mcmm114w01dt6a",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b4ddaa249a93c6feba1789b78b5a4ec9eeb17960c73df3724207d67c00eb9d31",
+        "affiliateLink": "https://s.shopee.com.br/4qIJEWNhQq"
+      }
     }
   },
   "slots": {
@@ -30418,7 +30442,8 @@
     "2026-12-28:10:00": "1117817997:22198455145",
     "2026-12-28:10:20": "1235701517:19599863349",
     "2026-12-28:10:40": "1604777172:57757302977",
-    "2026-12-28:10:50": "402132355:58205276619"
+    "2026-12-28:10:50": "402132355:58205276619",
+    "2026-12-28:11:10": "1307796685:22594157918"
   },
-  "cursor": 4
+  "cursor": 7
 }

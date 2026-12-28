@@ -29102,6 +29102,31 @@
         "affiliateLink": "https://s.shopee.com.br/1qehf0Z7Vy"
       },
       "messageId": 1374
+    },
+    "1117817997:22198455145": {
+      "status": "pending",
+      "slot": "2026-12-28:10:00",
+      "at": "2026-12-28T13:02:04.828Z",
+      "fingerprint": [
+        "frigideira",
+        "eletrica",
+        "antiaderente",
+        "chapa",
+        "assadeira",
+        "grill",
+        "multifuncional",
+        "600w",
+        "110v",
+        "220v"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rep9-m8zzksty4mgw10",
+      "family": "panelas",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "e4349e9d129d895751219d19945ad3cc7f4db7e4c4fb5654f3dfdceeb804b508",
+        "affiliateLink": "https://s.shopee.com.br/7AgFdkYLjr"
+      }
     }
   },
   "slots": {
@@ -30304,7 +30329,8 @@
     "2026-12-28:08:30": "301956567:58202075375",
     "2026-12-28:09:00": "1166391508:22099559666",
     "2026-12-28:09:10": "1600125401:18799900509",
-    "2026-12-28:09:20": "412585846:22099043339"
+    "2026-12-28:09:20": "412585846:22099043339",
+    "2026-12-28:10:00": "1117817997:22198455145"
   },
-  "cursor": 9
+  "cursor": 12
 }

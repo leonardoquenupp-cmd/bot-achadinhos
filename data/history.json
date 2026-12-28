@@ -29130,9 +29130,9 @@
       "messageId": 1375
     },
     "1235701517:19599863349": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-28:10:20",
-      "at": "2026-12-28T13:21:44.490Z",
+      "at": "2026-12-28T13:21:47.120Z",
       "fingerprint": [
         "mouse",
         "gamer",
@@ -29151,7 +29151,8 @@
       "receipt": {
         "captionHash": "2db17ae6818de7421334c414b18da12c257c030d4ab07da51de8e29d69341d7d",
         "affiliateLink": "https://s.shopee.com.br/2BHVRsfIOj"
-      }
+      },
+      "messageId": 1376
     }
   },
   "slots": {

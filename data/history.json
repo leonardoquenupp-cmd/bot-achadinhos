@@ -29366,6 +29366,29 @@
         "affiliateLink": "https://s.shopee.com.br/7fcUsDI3IH"
       },
       "messageId": 1384
+    },
+    "525497420:58207336152": {
+      "status": "pending",
+      "slot": "2026-12-28:20:40",
+      "at": "2026-12-28T23:42:18.085Z",
+      "fingerprint": [
+        "vestido",
+        "longo",
+        "ombro",
+        "fluido",
+        "elegante",
+        "caimento",
+        "perfeito",
+        "conforto"
+      ],
+      "imageIdentity": "/file/br-11134207-820m9-mm2fpvbr2j2c0e",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "b6d450d9eb448e7d48b6fd5155a3dde32ce75cdfc0d7a165e06f207f0a912dd3",
+        "affiliateLink": "https://s.shopee.com.br/7VJ4PQzwew"
+      }
     }
   },
   "slots": {
@@ -30578,7 +30601,8 @@
     "2026-12-28:18:05": "1100513151:22293501052",
     "2026-12-28:19:50": "1485077747:19698331679",
     "2026-12-28:20:00": "448541785:46806231294",
-    "2026-12-28:20:15": "1023651899:58204033687"
+    "2026-12-28:20:15": "1023651899:58204033687",
+    "2026-12-28:20:40": "525497420:58207336152"
   },
-  "cursor": 0
+  "cursor": 2
 }

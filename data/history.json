@@ -29026,6 +29026,32 @@
         "affiliateLink": "https://s.shopee.com.br/1qejBkpJJa"
       },
       "messageId": 1371
+    },
+    "1166391508:22099559666": {
+      "status": "pending",
+      "slot": "2026-12-28:09:00",
+      "at": "2026-12-28T12:02:24.850Z",
+      "fingerprint": [
+        "fones",
+        "ouvido",
+        "clipe",
+        "orelha",
+        "bluetooth",
+        "led",
+        "display",
+        "inteligente",
+        "ear",
+        "uriculares",
+        "tws"
+      ],
+      "imageIdentity": "/file/br-11134207-820lc-mvmnijsdh5oid6",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "99eff981dbed88c6373e0cc70e7a7c64df9d363cfd25fcce88d2035877ab7af3",
+        "affiliateLink": "https://s.shopee.com.br/5frQLYuwJU"
+      }
     }
   },
   "slots": {
@@ -30225,7 +30251,8 @@
     "2026-12-27:17:20": "1327582325:58257994325",
     "2026-12-27:18:00": "1448498368:58268303881",
     "2026-12-27:20:50": "1576273974:23998674205",
-    "2026-12-28:08:30": "301956567:58202075375"
+    "2026-12-28:08:30": "301956567:58202075375",
+    "2026-12-28:09:00": "1166391508:22099559666"
   },
-  "cursor": 2
+  "cursor": 5
 }

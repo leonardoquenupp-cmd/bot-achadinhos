@@ -29258,6 +29258,29 @@
         "affiliateLink": "https://s.shopee.com.br/7pvwowTq4H"
       },
       "messageId": 1380
+    },
+    "1100513151:22293501052": {
+      "status": "pending",
+      "slot": "2026-12-28:18:05",
+      "at": "2026-12-28T21:06:45.678Z",
+      "fingerprint": [
+        "sapatenis",
+        "masculino",
+        "casual",
+        "confortavel",
+        "dia",
+        "caminhada",
+        "tenis",
+        "moderno"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rent-m1regtr2gczj68",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "tenis",
+      "receipt": {
+        "captionHash": "3048c8d0b8e23630e7f86c5b6b204715a7ffc8aca24b868a06cdd817839b5fd2",
+        "affiliateLink": "https://s.shopee.com.br/7pvwYrevmT"
+      }
     }
   },
   "slots": {
@@ -30466,7 +30489,8 @@
     "2026-12-28:10:40": "1604777172:57757302977",
     "2026-12-28:10:50": "402132355:58205276619",
     "2026-12-28:11:10": "1307796685:22594157918",
-    "2026-12-28:15:50": "1861366520:58214494309"
+    "2026-12-28:15:50": "1861366520:58214494309",
+    "2026-12-28:18:05": "1100513151:22293501052"
   },
-  "cursor": 8
+  "cursor": 9
 }

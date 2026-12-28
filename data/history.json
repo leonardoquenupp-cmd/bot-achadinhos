@@ -29153,6 +29153,35 @@
         "affiliateLink": "https://s.shopee.com.br/2BHVRsfIOj"
       },
       "messageId": 1376
+    },
+    "1604777172:57757302977": {
+      "status": "pending",
+      "slot": "2026-12-28:10:40",
+      "at": "2026-12-28T13:42:10.880Z",
+      "fingerprint": [
+        "camera",
+        "veicular",
+        "full",
+        "1080p",
+        "lentes",
+        "frontal",
+        "interna",
+        "traseira",
+        "tela",
+        "lcd",
+        "dvr",
+        "automotivo",
+        "visao",
+        "noturna"
+      ],
+      "imageIdentity": "/file/sg-11134201-82606-mlx59strsr9c41",
+      "family": "automotivo",
+      "department": "automotivo",
+      "topic": "carro",
+      "receipt": {
+        "captionHash": "09dfd789022bdbaf2d76ed9b5c9d46d197a8097fe91d94bf2e9bd6ad91599aae",
+        "affiliateLink": "https://s.shopee.com.br/6fjy78TGaj"
+      }
     }
   },
   "slots": {
@@ -30357,7 +30386,8 @@
     "2026-12-28:09:10": "1600125401:18799900509",
     "2026-12-28:09:20": "412585846:22099043339",
     "2026-12-28:10:00": "1117817997:22198455145",
-    "2026-12-28:10:20": "1235701517:19599863349"
+    "2026-12-28:10:20": "1235701517:19599863349",
+    "2026-12-28:10:40": "1604777172:57757302977"
   },
-  "cursor": 16
+  "cursor": 1
 }

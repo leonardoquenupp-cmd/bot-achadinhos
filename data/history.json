@@ -29081,6 +29081,26 @@
         "affiliateLink": "https://s.shopee.com.br/2BHZaMo2dg"
       },
       "messageId": 1373
+    },
+    "412585846:22099043339": {
+      "status": "pending",
+      "slot": "2026-12-28:09:20",
+      "at": "2026-12-28T12:22:10.810Z",
+      "fingerprint": [
+        "calca",
+        "jeans",
+        "flare",
+        "feminina",
+        "basica"
+      ],
+      "imageIdentity": "/file/br-11134201-820ly-mwougcgz2tc046",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "17d466de92ee8aa1841222d4353d9a0ea176147c07635c58c245c5ec4e7cfa28",
+        "affiliateLink": "https://s.shopee.com.br/1qehf0Z7Vy"
+      }
     }
   },
   "slots": {
@@ -30282,7 +30302,8 @@
     "2026-12-27:20:50": "1576273974:23998674205",
     "2026-12-28:08:30": "301956567:58202075375",
     "2026-12-28:09:00": "1166391508:22099559666",
-    "2026-12-28:09:10": "1600125401:18799900509"
+    "2026-12-28:09:10": "1600125401:18799900509",
+    "2026-12-28:09:20": "412585846:22099043339"
   },
-  "cursor": 6
+  "cursor": 9
 }

@@ -29155,9 +29155,9 @@
       "messageId": 1376
     },
     "1604777172:57757302977": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-28:10:40",
-      "at": "2026-12-28T13:42:10.880Z",
+      "at": "2026-12-28T13:42:14.167Z",
       "fingerprint": [
         "camera",
         "veicular",
@@ -29181,7 +29181,8 @@
       "receipt": {
         "captionHash": "09dfd789022bdbaf2d76ed9b5c9d46d197a8097fe91d94bf2e9bd6ad91599aae",
         "affiliateLink": "https://s.shopee.com.br/6fjy78TGaj"
-      }
+      },
+      "messageId": 1377
     }
   },
   "slots": {

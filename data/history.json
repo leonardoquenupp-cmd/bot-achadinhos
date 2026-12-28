@@ -29128,6 +29128,30 @@
         "affiliateLink": "https://s.shopee.com.br/7AgFdkYLjr"
       },
       "messageId": 1375
+    },
+    "1235701517:19599863349": {
+      "status": "pending",
+      "slot": "2026-12-28:10:20",
+      "at": "2026-12-28T13:21:44.490Z",
+      "fingerprint": [
+        "mouse",
+        "gamer",
+        "fio",
+        "rgb",
+        "estilo",
+        "cyberpunk",
+        "16000",
+        "dpi",
+        "botoe"
+      ],
+      "imageIdentity": "/file/sg-11134201-7rdxg-mdl2zjrdhowl72",
+      "family": "computador",
+      "department": "informatica",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "2db17ae6818de7421334c414b18da12c257c030d4ab07da51de8e29d69341d7d",
+        "affiliateLink": "https://s.shopee.com.br/2BHVRsfIOj"
+      }
     }
   },
   "slots": {
@@ -30331,7 +30355,8 @@
     "2026-12-28:09:00": "1166391508:22099559666",
     "2026-12-28:09:10": "1600125401:18799900509",
     "2026-12-28:09:20": "412585846:22099043339",
-    "2026-12-28:10:00": "1117817997:22198455145"
+    "2026-12-28:10:00": "1117817997:22198455145",
+    "2026-12-28:10:20": "1235701517:19599863349"
   },
-  "cursor": 12
+  "cursor": 16
 }

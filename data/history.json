@@ -29214,9 +29214,9 @@
       "messageId": 1378
     },
     "1307796685:22594157918": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-28:11:10",
-      "at": "2026-12-28T14:11:51.624Z",
+      "at": "2026-12-28T14:11:54.719Z",
       "fingerprint": [
         "camiseta",
         "blusa",
@@ -29235,7 +29235,8 @@
       "receipt": {
         "captionHash": "b4ddaa249a93c6feba1789b78b5a4ec9eeb17960c73df3724207d67c00eb9d31",
         "affiliateLink": "https://s.shopee.com.br/4qIJEWNhQq"
-      }
+      },
+      "messageId": 1379
     }
   },
   "slots": {

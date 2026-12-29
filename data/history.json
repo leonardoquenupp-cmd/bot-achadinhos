@@ -29419,6 +29419,31 @@
         "affiliateLink": "https://s.shopee.com.br/4VfW4NbRdM"
       },
       "messageId": 1386
+    },
+    "1258053800:44607932420": {
+      "status": "pending",
+      "slot": "2026-12-29:11:50",
+      "at": "2026-12-29T14:51:59.454Z",
+      "fingerprint": [
+        "shorts",
+        "feminino",
+        "suplex",
+        "fitness",
+        "meia",
+        "coxa",
+        "academia",
+        "crossfit",
+        "degrade",
+        "verao"
+      ],
+      "imageIdentity": "/file/sg-11134201-8260n-mmes8zw6bzt165",
+      "family": "esporte",
+      "department": "esporte",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "928df1c348f90f0ee6df79b6833c08be05f25bc858ecdb736fc3c9306464ab6b",
+        "affiliateLink": "https://s.shopee.com.br/115ctVqgf7"
+      }
     }
   },
   "slots": {
@@ -30633,7 +30658,8 @@
     "2026-12-28:20:00": "448541785:46806231294",
     "2026-12-28:20:15": "1023651899:58204033687",
     "2026-12-28:20:40": "525497420:58207336152",
-    "2026-12-29:10:10": "874603044:22697281112"
+    "2026-12-29:10:10": "874603044:22697281112",
+    "2026-12-29:11:50": "1258053800:44607932420"
   },
-  "cursor": 4
+  "cursor": 6
 }

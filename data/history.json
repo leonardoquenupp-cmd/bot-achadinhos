@@ -29390,6 +29390,34 @@
         "affiliateLink": "https://s.shopee.com.br/7VJ4PQzwew"
       },
       "messageId": 1385
+    },
+    "874603044:22697281112": {
+      "status": "pending",
+      "slot": "2026-12-29:10:10",
+      "at": "2026-12-29T13:11:51.815Z",
+      "fingerprint": [
+        "projetor",
+        "hy300",
+        "original",
+        "portatil",
+        "smart",
+        "android",
+        "ultra",
+        "hdmi",
+        "wifi",
+        "bluetooth",
+        "alto",
+        "falante",
+        "embutido"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lpxmay8ur8yv0e",
+      "family": "projetor-hy300",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "de636b5c40481ee5a9be9c3fc3fae43b0db6ade20af7f95cd4468123f5d68640",
+        "affiliateLink": "https://s.shopee.com.br/4VfW4NbRdM"
+      }
     }
   },
   "slots": {
@@ -30603,7 +30631,8 @@
     "2026-12-28:19:50": "1485077747:19698331679",
     "2026-12-28:20:00": "448541785:46806231294",
     "2026-12-28:20:15": "1023651899:58204033687",
-    "2026-12-28:20:40": "525497420:58207336152"
+    "2026-12-28:20:40": "525497420:58207336152",
+    "2026-12-29:10:10": "874603044:22697281112"
   },
-  "cursor": 2
+  "cursor": 4
 }

@@ -29495,6 +29495,38 @@
         "affiliateLink": "https://s.shopee.com.br/6AnkERbG4S"
       },
       "messageId": 1389
+    },
+    "904620355:41083528216": {
+      "status": "pending",
+      "slot": "2026-12-29:15:20",
+      "at": "2026-12-29T18:21:55.302Z",
+      "fingerprint": [
+        "calca",
+        "legging",
+        "yoga",
+        "flare",
+        "wide",
+        "leg",
+        "treino",
+        "basica",
+        "empina",
+        "bumbum",
+        "modeladora",
+        "gringa",
+        "tecido",
+        "suplex",
+        "premium",
+        "moda",
+        "feminina"
+      ],
+      "imageIdentity": "/file/br-11134207-820mc-mrugc84p8q9yd3",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "a25c47dee856e20db915dff9e27bc96ebe932a072d024cda70491b240f6b5693",
+        "affiliateLink": "https://s.shopee.com.br/8KsBWVsVsM"
+      }
     }
   },
   "slots": {
@@ -30712,7 +30744,8 @@
     "2026-12-29:10:10": "874603044:22697281112",
     "2026-12-29:11:50": "1258053800:44607932420",
     "2026-12-29:12:30": "1165620003:22197995852",
-    "2026-12-29:15:00": "1585573582:58215441441"
+    "2026-12-29:15:00": "1585573582:58215441441",
+    "2026-12-29:15:20": "904620355:41083528216"
   },
-  "cursor": 11
+  "cursor": 12
 }

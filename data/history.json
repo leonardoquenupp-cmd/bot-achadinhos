@@ -29530,9 +29530,9 @@
       "messageId": 1390
     },
     "390307022:20398185214": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-29:21:40",
-      "at": "2026-12-30T00:42:09.245Z",
+      "at": "2026-12-30T00:42:12.300Z",
       "fingerprint": [
         "sapateira",
         "organizadora",
@@ -29553,7 +29553,8 @@
       "receipt": {
         "captionHash": "9102b5e4c91a0776f6c3ea33f06c6c576ad6834d7db0996c0473059c9c22cf6b",
         "affiliateLink": "https://s.shopee.com.br/gSnRCnr5w"
-      }
+      },
+      "messageId": 1391
     }
   },
   "slots": {

@@ -29639,6 +29639,33 @@
         "affiliateLink": "https://s.shopee.com.br/AUwlJtxnEQ"
       },
       "messageId": 1394
+    },
+    "1067229535:20199862626": {
+      "status": "pending",
+      "slot": "2026-12-30:20:00",
+      "at": "2026-12-30T23:02:20.522Z",
+      "fingerprint": [
+        "camiseta",
+        "basica",
+        "algodao",
+        "pima",
+        "peruano",
+        "tecido",
+        "encorpado",
+        "malha",
+        "super",
+        "marcio",
+        "importado",
+        "diadia"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mdkir3fpujtd09",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "e1dcda467c3f42ed3f07e7e7f1af017ffaf4b9849bbbfbc10ee634fffb5a0665",
+        "affiliateLink": "https://s.shopee.com.br/5LEehazcdb"
+      }
     }
   },
   "slots": {
@@ -30861,7 +30888,8 @@
     "2026-12-29:21:40": "390307022:20398185214",
     "2026-12-30:11:10": "407899444:21897346488",
     "2026-12-30:12:20": "1064041485:58270300105",
-    "2026-12-30:19:20": "875039015:22493572369"
+    "2026-12-30:19:20": "875039015:22493572369",
+    "2026-12-30:20:00": "1067229535:20199862626"
   },
-  "cursor": 5
+  "cursor": 8
 }

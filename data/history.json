@@ -29581,6 +29581,35 @@
         "affiliateLink": "https://s.shopee.com.br/1qemQyvj47"
       },
       "messageId": 1392
+    },
+    "1064041485:58270300105": {
+      "status": "pending",
+      "slot": "2026-12-30:12:20",
+      "at": "2026-12-30T15:21:51.762Z",
+      "fingerprint": [
+        "x55",
+        "fones",
+        "ouvido",
+        "dormir",
+        "bluetooth",
+        "sem",
+        "fio",
+        "hifi",
+        "estereo",
+        "cancelamento",
+        "ruido",
+        "prova",
+        "agua",
+        "fone"
+      ],
+      "imageIdentity": "/file/sg-11134201-825an-muke6ixe92ps5b",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "7c18ab36048415595aa5b34f251ee67fe683efa1d373c0db4fd0de4420340477",
+        "affiliateLink": "https://s.shopee.com.br/5AvETuv40T"
+      }
     }
   },
   "slots": {
@@ -30801,7 +30830,8 @@
     "2026-12-29:15:00": "1585573582:58215441441",
     "2026-12-29:15:20": "904620355:41083528216",
     "2026-12-29:21:40": "390307022:20398185214",
-    "2026-12-30:11:10": "407899444:21897346488"
+    "2026-12-30:11:10": "407899444:21897346488",
+    "2026-12-30:12:20": "1064041485:58270300105"
   },
-  "cursor": 17
+  "cursor": 2
 }

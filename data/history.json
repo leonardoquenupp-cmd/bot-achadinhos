@@ -29641,9 +29641,9 @@
       "messageId": 1394
     },
     "1067229535:20199862626": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-30:20:00",
-      "at": "2026-12-30T23:02:20.522Z",
+      "at": "2026-12-30T23:02:23.242Z",
       "fingerprint": [
         "camiseta",
         "basica",
@@ -29665,7 +29665,8 @@
       "receipt": {
         "captionHash": "e1dcda467c3f42ed3f07e7e7f1af017ffaf4b9849bbbfbc10ee634fffb5a0665",
         "affiliateLink": "https://s.shopee.com.br/5LEehazcdb"
-      }
+      },
+      "messageId": 1395
     }
   },
   "slots": {

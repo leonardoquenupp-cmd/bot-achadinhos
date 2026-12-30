@@ -29528,6 +29528,32 @@
         "affiliateLink": "https://s.shopee.com.br/8KsBWVsVsM"
       },
       "messageId": 1390
+    },
+    "390307022:20398185214": {
+      "status": "pending",
+      "slot": "2026-12-29:21:40",
+      "at": "2026-12-30T00:42:09.245Z",
+      "fingerprint": [
+        "sapateira",
+        "organizadora",
+        "prateleiras",
+        "organizar",
+        "sapatos",
+        "calcados",
+        "chinelos",
+        "roupas",
+        "objetos",
+        "pares",
+        "black"
+      ],
+      "imageIdentity": "/file/sg-11134201-7ratk-ma318jb4a6ng62",
+      "family": "calcados",
+      "department": "moda",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "9102b5e4c91a0776f6c3ea33f06c6c576ad6834d7db0996c0473059c9c22cf6b",
+        "affiliateLink": "https://s.shopee.com.br/gSnRCnr5w"
+      }
     }
   },
   "slots": {
@@ -30746,7 +30772,8 @@
     "2026-12-29:11:50": "1258053800:44607932420",
     "2026-12-29:12:30": "1165620003:22197995852",
     "2026-12-29:15:00": "1585573582:58215441441",
-    "2026-12-29:15:20": "904620355:41083528216"
+    "2026-12-29:15:20": "904620355:41083528216",
+    "2026-12-29:21:40": "390307022:20398185214"
   },
-  "cursor": 12
+  "cursor": 14
 }

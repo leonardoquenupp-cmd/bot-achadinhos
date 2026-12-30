@@ -29557,9 +29557,9 @@
       "messageId": 1391
     },
     "407899444:21897346488": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-30:11:10",
-      "at": "2026-12-30T14:12:04.404Z",
+      "at": "2026-12-30T14:12:07.786Z",
       "fingerprint": [
         "colageno",
         "tipo",
@@ -29579,7 +29579,8 @@
       "receipt": {
         "captionHash": "3171408268e00fb9bc613e1a5029eb664e8cded02e84276273db52ad4e588e17",
         "affiliateLink": "https://s.shopee.com.br/1qemQyvj47"
-      }
+      },
+      "messageId": 1392
     }
   },
   "slots": {

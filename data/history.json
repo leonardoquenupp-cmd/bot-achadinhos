@@ -29555,6 +29555,31 @@
         "affiliateLink": "https://s.shopee.com.br/gSnRCnr5w"
       },
       "messageId": 1391
+    },
+    "407899444:21897346488": {
+      "status": "pending",
+      "slot": "2026-12-30:11:10",
+      "at": "2026-12-30T14:12:04.404Z",
+      "fingerprint": [
+        "colageno",
+        "tipo",
+        "original",
+        "joelho",
+        "articulacoes",
+        "nao",
+        "desnaturado",
+        "capsulas",
+        "pote",
+        "dias"
+      ],
+      "imageIdentity": "/file/br-11134207-820l5-mspv5tdcl6h017",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "3171408268e00fb9bc613e1a5029eb664e8cded02e84276273db52ad4e588e17",
+        "affiliateLink": "https://s.shopee.com.br/1qemQyvj47"
+      }
     }
   },
   "slots": {
@@ -30774,7 +30799,8 @@
     "2026-12-29:12:30": "1165620003:22197995852",
     "2026-12-29:15:00": "1585573582:58215441441",
     "2026-12-29:15:20": "904620355:41083528216",
-    "2026-12-29:21:40": "390307022:20398185214"
+    "2026-12-29:21:40": "390307022:20398185214",
+    "2026-12-30:11:10": "407899444:21897346488"
   },
-  "cursor": 14
+  "cursor": 17
 }

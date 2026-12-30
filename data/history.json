@@ -29611,6 +29611,33 @@
         "affiliateLink": "https://s.shopee.com.br/5AvETuv40T"
       },
       "messageId": 1393
+    },
+    "875039015:22493572369": {
+      "status": "pending",
+      "slot": "2026-12-30:19:20",
+      "at": "2026-12-30T22:21:52.735Z",
+      "fingerprint": [
+        "cortina",
+        "blackout",
+        "quarto",
+        "sala",
+        "cozinha",
+        "pvc",
+        "corta",
+        "100",
+        "luz",
+        "largura",
+        "altura",
+        "grande"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-m84shxe4v8c1d9",
+      "family": "cortina-blackout",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "8b4e29de285b3f1ed32efb08266bcba748cb6ebb6198e1a0f5f834dee77ab9d3",
+        "affiliateLink": "https://s.shopee.com.br/AUwlJtxnEQ"
+      }
     }
   },
   "slots": {
@@ -30832,7 +30859,8 @@
     "2026-12-29:15:20": "904620355:41083528216",
     "2026-12-29:21:40": "390307022:20398185214",
     "2026-12-30:11:10": "407899444:21897346488",
-    "2026-12-30:12:20": "1064041485:58270300105"
+    "2026-12-30:12:20": "1064041485:58270300105",
+    "2026-12-30:19:20": "875039015:22493572369"
   },
-  "cursor": 2
+  "cursor": 5
 }

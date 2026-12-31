@@ -29667,6 +29667,31 @@
         "affiliateLink": "https://s.shopee.com.br/5LEehazcdb"
       },
       "messageId": 1395
+    },
+    "351532582:23698466866": {
+      "status": "pending",
+      "slot": "2026-12-31:08:10",
+      "at": "2026-12-31T11:11:49.146Z",
+      "fingerprint": [
+        "varao",
+        "completo",
+        "metros",
+        "cortina",
+        "resistente",
+        "19mm",
+        "varias",
+        "cores",
+        "envio",
+        "imedito"
+      ],
+      "imageIdentity": "/file/br-11134207-820m2-mt870oeq330g6c",
+      "family": "varao-completo",
+      "department": "outros",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "e41eec33ceb99854011661d738c35b35ebbaae09409c6fb0ffca0eba4c323c01",
+        "affiliateLink": "https://s.shopee.com.br/2BHeLestg3"
+      }
     }
   },
   "slots": {
@@ -30890,7 +30915,8 @@
     "2026-12-30:11:10": "407899444:21897346488",
     "2026-12-30:12:20": "1064041485:58270300105",
     "2026-12-30:19:20": "875039015:22493572369",
-    "2026-12-30:20:00": "1067229535:20199862626"
+    "2026-12-30:20:00": "1067229535:20199862626",
+    "2026-12-31:08:10": "351532582:23698466866"
   },
-  "cursor": 8
+  "cursor": 11
 }

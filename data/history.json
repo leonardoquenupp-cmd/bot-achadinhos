@@ -29693,6 +29693,29 @@
         "affiliateLink": "https://s.shopee.com.br/2BHeLestg3"
       },
       "messageId": 1396
+    },
+    "1327618289:23398712413": {
+      "status": "pending",
+      "slot": "2026-12-31:09:50",
+      "at": "2026-12-31T12:51:47.172Z",
+      "fingerprint": [
+        "tela",
+        "lupa",
+        "ampliadora",
+        "leitura",
+        "celular",
+        "polegadas",
+        "zoom",
+        "ampliada"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-mc27gec12kdjf5",
+      "family": "tela-lupa",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "3994779fa1519ce25d47f19c116d99d8a5fe4c9abf2194802bd59caa4af506c0",
+        "affiliateLink": "https://s.shopee.com.br/gSqYEjxTl"
+      }
     }
   },
   "slots": {
@@ -30917,7 +30940,8 @@
     "2026-12-30:12:20": "1064041485:58270300105",
     "2026-12-30:19:20": "875039015:22493572369",
     "2026-12-30:20:00": "1067229535:20199862626",
-    "2026-12-31:08:10": "351532582:23698466866"
+    "2026-12-31:08:10": "351532582:23698466866",
+    "2026-12-31:09:50": "1327618289:23398712413"
   },
-  "cursor": 11
+  "cursor": 14
 }

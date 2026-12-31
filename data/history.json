@@ -29695,9 +29695,9 @@
       "messageId": 1396
     },
     "1327618289:23398712413": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-31:09:50",
-      "at": "2026-12-31T12:51:47.172Z",
+      "at": "2026-12-31T12:51:49.803Z",
       "fingerprint": [
         "tela",
         "lupa",
@@ -29715,7 +29715,8 @@
       "receipt": {
         "captionHash": "3994779fa1519ce25d47f19c116d99d8a5fe4c9abf2194802bd59caa4af506c0",
         "affiliateLink": "https://s.shopee.com.br/gSqYEjxTl"
-      }
+      },
+      "messageId": 1397
     }
   },
   "slots": {

@@ -29719,9 +29719,9 @@
       "messageId": 1397
     },
     "893908801:20999566854": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-31:10:20",
-      "at": "2026-12-31T13:22:27.962Z",
+      "at": "2026-12-31T13:22:31.127Z",
       "fingerprint": [
         "fone",
         "m10",
@@ -29743,7 +29743,8 @@
       "receipt": {
         "captionHash": "a490af4456dd709404d9598d327d92357b336690baf901c831c83745d990ff19",
         "affiliateLink": "https://s.shopee.com.br/7VJAir7pvp"
-      }
+      },
+      "messageId": 1398
     }
   },
   "slots": {

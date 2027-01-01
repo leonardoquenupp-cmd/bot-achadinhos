@@ -29767,6 +29767,31 @@
         "affiliateLink": "https://s.shopee.com.br/9KkpoUMHGn"
       },
       "messageId": 1399
+    },
+    "1462754041:22194906303": {
+      "status": "pending",
+      "slot": "2026-12-31:22:50",
+      "at": "2027-01-01T01:51:57.431Z",
+      "fingerprint": [
+        "bermuda",
+        "feminino",
+        "shorts",
+        "suplex",
+        "academia",
+        "cos",
+        "alto",
+        "ciclista",
+        "costura",
+        "reforcada"
+      ],
+      "imageIdentity": "/file/br-11134207-820m9-mlzd31op2ygwcb",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "d4a6c21b81023b1a70962d1264a9e7232343e18e80a0f34410d7718e2ae6f877",
+        "affiliateLink": "https://s.shopee.com.br/2VuUqQQysH"
+      }
     }
   },
   "slots": {
@@ -30994,7 +31019,8 @@
     "2026-12-31:08:10": "351532582:23698466866",
     "2026-12-31:09:50": "1327618289:23398712413",
     "2026-12-31:10:20": "893908801:20999566854",
-    "2026-12-31:22:10": "1083951020:22092880647"
+    "2026-12-31:22:10": "1083951020:22092880647",
+    "2026-12-31:22:50": "1462754041:22194906303"
   },
-  "cursor": 1
+  "cursor": 2
 }

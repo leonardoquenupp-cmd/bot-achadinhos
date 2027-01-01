@@ -29842,9 +29842,9 @@
       "messageId": 1402
     },
     "1120758578:22793598592": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-01:17:50",
-      "at": "2027-01-01T20:52:09.762Z",
+      "at": "2027-01-01T20:52:12.944Z",
       "fingerprint": [
         "radio",
         "retro",
@@ -29864,7 +29864,8 @@
       "receipt": {
         "captionHash": "0d6bf90e1a3a1e6a9f874a97af48de516bac3ed2ddd015fbd8b631668e0c503c",
         "affiliateLink": "https://s.shopee.com.br/A00XPBlTEa"
-      }
+      },
+      "messageId": 1403
     }
   },
   "slots": {

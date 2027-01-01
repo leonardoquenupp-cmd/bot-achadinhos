@@ -29745,6 +29745,27 @@
         "affiliateLink": "https://s.shopee.com.br/7VJAir7pvp"
       },
       "messageId": 1398
+    },
+    "1083951020:22092880647": {
+      "status": "pending",
+      "slot": "2026-12-31:22:10",
+      "at": "2027-01-01T01:11:41.867Z",
+      "fingerprint": [
+        "organizador",
+        "cosmetico",
+        "maquiagem",
+        "acrilico",
+        "giratorio",
+        "360"
+      ],
+      "imageIdentity": "/file/sg-11134201-8258l-mut5rgicqz2839",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "583767e986229deb9fd0279ba67063295217e1f10a1f88dd8e96899bdc0c21ff",
+        "affiliateLink": "https://s.shopee.com.br/9KkpoUMHGn"
+      }
     }
   },
   "slots": {
@@ -30971,7 +30992,8 @@
     "2026-12-30:20:00": "1067229535:20199862626",
     "2026-12-31:08:10": "351532582:23698466866",
     "2026-12-31:09:50": "1327618289:23398712413",
-    "2026-12-31:10:20": "893908801:20999566854"
+    "2026-12-31:10:20": "893908801:20999566854",
+    "2026-12-31:22:10": "1083951020:22092880647"
   },
-  "cursor": 17
+  "cursor": 1
 }

@@ -29769,9 +29769,9 @@
       "messageId": 1399
     },
     "1462754041:22194906303": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-31:22:50",
-      "at": "2027-01-01T01:51:57.431Z",
+      "at": "2027-01-01T01:52:00.503Z",
       "fingerprint": [
         "bermuda",
         "feminino",
@@ -29791,7 +29791,8 @@
       "receipt": {
         "captionHash": "d4a6c21b81023b1a70962d1264a9e7232343e18e80a0f34410d7718e2ae6f877",
         "affiliateLink": "https://s.shopee.com.br/2VuUqQQysH"
-      }
+      },
+      "messageId": 1400
     }
   },
   "slots": {

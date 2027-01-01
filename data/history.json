@@ -29795,9 +29795,9 @@
       "messageId": 1400
     },
     "1823277735:58218219383": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-01:14:00",
-      "at": "2027-01-01T17:01:53.235Z",
+      "at": "2027-01-01T17:01:56.474Z",
       "fingerprint": [
         "cordao",
         "celular",
@@ -29816,7 +29816,8 @@
       "receipt": {
         "captionHash": "ccbac0619573def008760388a1823b49c7667ba54ae3ea7685acb375ca6efb98",
         "affiliateLink": "https://s.shopee.com.br/8VBjkcom9b"
-      }
+      },
+      "messageId": 1401
     }
   },
   "slots": {

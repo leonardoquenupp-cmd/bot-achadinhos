@@ -29747,9 +29747,9 @@
       "messageId": 1398
     },
     "1083951020:22092880647": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2026-12-31:22:10",
-      "at": "2027-01-01T01:11:41.867Z",
+      "at": "2027-01-01T01:11:45.205Z",
       "fingerprint": [
         "organizador",
         "cosmetico",
@@ -29765,7 +29765,8 @@
       "receipt": {
         "captionHash": "583767e986229deb9fd0279ba67063295217e1f10a1f88dd8e96899bdc0c21ff",
         "affiliateLink": "https://s.shopee.com.br/9KkpoUMHGn"
-      }
+      },
+      "messageId": 1399
     }
   },
   "slots": {

@@ -29893,9 +29893,9 @@
       "messageId": 1404
     },
     "732839025:22093660826": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-01:21:05",
-      "at": "2027-01-02T00:06:29.562Z",
+      "at": "2027-01-02T00:06:32.555Z",
       "fingerprint": [
         "camiseta",
         "masculina",
@@ -29916,7 +29916,8 @@
       "receipt": {
         "captionHash": "76379241ce8f149972306e63b3c82398a2a52a6a90ba89a9fcb37882c7a08e22",
         "affiliateLink": "https://s.shopee.com.br/5frY6LVIcA"
-      }
+      },
+      "messageId": 1405
     }
   },
   "slots": {

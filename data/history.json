@@ -29891,6 +29891,32 @@
         "affiliateLink": "https://s.shopee.com.br/qmJCJ6PyY"
       },
       "messageId": 1404
+    },
+    "732839025:22093660826": {
+      "status": "pending",
+      "slot": "2027-01-01:21:05",
+      "at": "2027-01-02T00:06:29.562Z",
+      "fingerprint": [
+        "camiseta",
+        "masculina",
+        "canelada",
+        "estilo",
+        "americana",
+        "rapper",
+        "blusa",
+        "camisa",
+        "slim",
+        "justa",
+        "corpo"
+      ],
+      "imageIdentity": "/file/br-11134207-820mc-mxbhq34gatj519",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "76379241ce8f149972306e63b3c82398a2a52a6a90ba89a9fcb37882c7a08e22",
+        "affiliateLink": "https://s.shopee.com.br/5frY6LVIcA"
+      }
     }
   },
   "slots": {
@@ -31123,7 +31149,8 @@
     "2027-01-01:14:00": "1823277735:58218219383",
     "2027-01-01:17:30": "408653169:47501432156",
     "2027-01-01:17:50": "1120758578:22793598592",
-    "2027-01-01:20:50": "1252530348:21999578406"
+    "2027-01-01:20:50": "1252530348:21999578406",
+    "2027-01-01:21:05": "732839025:22093660826"
   },
-  "cursor": 10
+  "cursor": 14
 }

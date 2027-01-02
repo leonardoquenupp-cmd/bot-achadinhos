@@ -29961,6 +29961,30 @@
         "affiliateLink": "https://s.shopee.com.br/5AvJ8KRDIK"
       },
       "messageId": 1407
+    },
+    "1682453278:58211734842": {
+      "status": "pending",
+      "slot": "2027-01-02:08:50",
+      "at": "2027-01-02T11:52:00.130Z",
+      "fingerprint": [
+        "fone",
+        "bluetooth",
+        "tws",
+        "esportivo",
+        "gancho",
+        "auricular",
+        "anti",
+        "queda",
+        "ergonomico"
+      ],
+      "imageIdentity": "/file/sg-11134201-823rb-moxh073s5nv32a",
+      "family": "fone",
+      "department": "eletronicos",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "fa194b6b5fdf44ec595fa46d719437c0339583c744b86628a3a3e672ec44b891",
+        "affiliateLink": "https://s.shopee.com.br/6fk5KrUpeV"
+      }
     }
   },
   "slots": {
@@ -31196,7 +31220,8 @@
     "2027-01-01:20:50": "1252530348:21999578406",
     "2027-01-01:21:05": "732839025:22093660826",
     "2027-01-02:08:20": "564780452:46519521632",
-    "2027-01-02:08:30": "368545076:22497501441"
+    "2027-01-02:08:30": "368545076:22497501441",
+    "2027-01-02:08:50": "1682453278:58211734842"
   },
-  "cursor": 0
+  "cursor": 1
 }

@@ -29986,6 +29986,35 @@
         "affiliateLink": "https://s.shopee.com.br/6fk5KrUpeV"
       },
       "messageId": 1408
+    },
+    "1575539765:40833924998": {
+      "status": "pending",
+      "slot": "2027-01-02:10:00",
+      "at": "2027-01-02T13:01:51.549Z",
+      "fingerprint": [
+        "caixa",
+        "som",
+        "bluetooth",
+        "portatil",
+        "prova",
+        "agua",
+        "ipx5",
+        "led",
+        "rgb",
+        "tws",
+        "potente",
+        "estereo",
+        "longa",
+        "bateria"
+      ],
+      "imageIdentity": "/file/br-11134207-820lb-msdbp7jhyccm99",
+      "family": "potes",
+      "department": "cozinha",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "42743930b71eef9ac6d8812e1815fc7877855756ef14959e8e3f0e10a095287d",
+        "affiliateLink": "https://s.shopee.com.br/2qXOSEHIpA"
+      }
     }
   },
   "slots": {
@@ -31222,7 +31251,8 @@
     "2027-01-01:21:05": "732839025:22093660826",
     "2027-01-02:08:20": "564780452:46519521632",
     "2027-01-02:08:30": "368545076:22497501441",
-    "2027-01-02:08:50": "1682453278:58211734842"
+    "2027-01-02:08:50": "1682453278:58211734842",
+    "2027-01-02:10:00": "1575539765:40833924998"
   },
-  "cursor": 1
+  "cursor": 4
 }

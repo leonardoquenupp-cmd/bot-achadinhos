@@ -29918,6 +29918,27 @@
         "affiliateLink": "https://s.shopee.com.br/5frY6LVIcA"
       },
       "messageId": 1405
+    },
+    "564780452:46519521632": {
+      "status": "pending",
+      "slot": "2027-01-02:08:20",
+      "at": "2027-01-02T11:21:42.452Z",
+      "fingerprint": [
+        "smartphone",
+        "samsung",
+        "galaxy",
+        "a17",
+        "128gb",
+        "4gb"
+      ],
+      "imageIdentity": "/file/br-11134207-820m8-mvestbpsu4u89d",
+      "family": "smartphone-samsung",
+      "department": "outros",
+      "topic": "tecnologia",
+      "receipt": {
+        "captionHash": "969071462044c55d6f5102a739992ec889e90de5e7a651f02645ff4d340c55fa",
+        "affiliateLink": "https://s.shopee.com.br/AAJz4mD9Kp"
+      }
     }
   },
   "slots": {
@@ -31151,7 +31172,8 @@
     "2027-01-01:17:30": "408653169:47501432156",
     "2027-01-01:17:50": "1120758578:22793598592",
     "2027-01-01:20:50": "1252530348:21999578406",
-    "2027-01-01:21:05": "732839025:22093660826"
+    "2027-01-01:21:05": "732839025:22093660826",
+    "2027-01-02:08:20": "564780452:46519521632"
   },
-  "cursor": 14
+  "cursor": 15
 }

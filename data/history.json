@@ -29988,9 +29988,9 @@
       "messageId": 1408
     },
     "1575539765:40833924998": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-02:10:00",
-      "at": "2027-01-02T13:01:51.549Z",
+      "at": "2027-01-02T13:01:54.587Z",
       "fingerprint": [
         "caixa",
         "som",
@@ -30014,7 +30014,8 @@
       "receipt": {
         "captionHash": "42743930b71eef9ac6d8812e1815fc7877855756ef14959e8e3f0e10a095287d",
         "affiliateLink": "https://s.shopee.com.br/2qXOSEHIpA"
-      }
+      },
+      "messageId": 1409
     }
   },
   "slots": {

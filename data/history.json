@@ -30039,6 +30039,27 @@
         "affiliateLink": "https://s.shopee.com.br/6VQf8aQKKj"
       },
       "messageId": 1410
+    },
+    "1691082952:58201898173": {
+      "status": "pending",
+      "slot": "2027-01-02:11:40",
+      "at": "2027-01-02T14:41:48.814Z",
+      "fingerprint": [
+        "ambiente",
+        "limpo",
+        "organizador",
+        "cabos",
+        "dupla",
+        "face"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mi723s2xlqti39",
+      "family": "organizacao",
+      "department": "casa",
+      "topic": "casa",
+      "receipt": {
+        "captionHash": "b2b2dacfd4fb97ffac2ab8d3c073e84a3e386348fbd4ea35df9004e1d50c8de8",
+        "affiliateLink": "https://s.shopee.com.br/8KsKtPK83U"
+      }
     }
   },
   "slots": {
@@ -31277,7 +31298,8 @@
     "2027-01-02:08:30": "368545076:22497501441",
     "2027-01-02:08:50": "1682453278:58211734842",
     "2027-01-02:10:00": "1575539765:40833924998",
-    "2027-01-02:10:20": "1478384555:22298888626"
+    "2027-01-02:10:20": "1478384555:22298888626",
+    "2027-01-02:11:40": "1691082952:58201898173"
   },
-  "cursor": 7
+  "cursor": 9
 }

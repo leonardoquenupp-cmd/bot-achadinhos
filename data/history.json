@@ -30016,6 +30016,28 @@
         "affiliateLink": "https://s.shopee.com.br/2qXOSEHIpA"
       },
       "messageId": 1409
+    },
+    "1478384555:22298888626": {
+      "status": "pending",
+      "slot": "2027-01-02:10:20",
+      "at": "2027-01-02T13:21:49.728Z",
+      "fingerprint": [
+        "blusa",
+        "feminina",
+        "suplex",
+        "manga",
+        "curta",
+        "baby",
+        "tee"
+      ],
+      "imageIdentity": "/file/br-11134207-81z1k-mgslhyqgmd53e1",
+      "family": "roupas",
+      "department": "moda",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "26c2a22fc941348662f8a8bcbc3bef0c0fa378a93fbcb92ff4f0851eaf650995",
+        "affiliateLink": "https://s.shopee.com.br/6VQf8aQKKj"
+      }
     }
   },
   "slots": {
@@ -31253,7 +31275,8 @@
     "2027-01-02:08:20": "564780452:46519521632",
     "2027-01-02:08:30": "368545076:22497501441",
     "2027-01-02:08:50": "1682453278:58211734842",
-    "2027-01-02:10:00": "1575539765:40833924998"
+    "2027-01-02:10:00": "1575539765:40833924998",
+    "2027-01-02:10:20": "1478384555:22298888626"
   },
-  "cursor": 4
+  "cursor": 7
 }

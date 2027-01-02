@@ -29940,6 +29940,26 @@
         "affiliateLink": "https://s.shopee.com.br/AAJz4mD9Kp"
       },
       "messageId": 1406
+    },
+    "368545076:22497501441": {
+      "status": "pending",
+      "slot": "2027-01-02:08:30",
+      "at": "2027-01-02T11:31:49.115Z",
+      "fingerprint": [
+        "shorts",
+        "feminino",
+        "canelado",
+        "casual",
+        "cores"
+      ],
+      "imageIdentity": "/file/br-11134207-7r98o-lv2isbu38r6723",
+      "family": "shorts-feminino",
+      "department": "outros",
+      "topic": "roupas",
+      "receipt": {
+        "captionHash": "780bc73e6491626245397806ed7e1e0880c321f4b2c4f19cbc3f32c310be4bd1",
+        "affiliateLink": "https://s.shopee.com.br/5AvJ8KRDIK"
+      }
     }
   },
   "slots": {
@@ -31174,7 +31194,8 @@
     "2027-01-01:17:50": "1120758578:22793598592",
     "2027-01-01:20:50": "1252530348:21999578406",
     "2027-01-01:21:05": "732839025:22093660826",
-    "2027-01-02:08:20": "564780452:46519521632"
+    "2027-01-02:08:20": "564780452:46519521632",
+    "2027-01-02:08:30": "368545076:22497501441"
   },
-  "cursor": 15
+  "cursor": 0
 }

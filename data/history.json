@@ -30041,9 +30041,9 @@
       "messageId": 1410
     },
     "1691082952:58201898173": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-02:11:40",
-      "at": "2027-01-02T14:41:48.814Z",
+      "at": "2027-01-02T14:41:52.190Z",
       "fingerprint": [
         "ambiente",
         "limpo",
@@ -30059,7 +30059,8 @@
       "receipt": {
         "captionHash": "b2b2dacfd4fb97ffac2ab8d3c073e84a3e386348fbd4ea35df9004e1d50c8de8",
         "affiliateLink": "https://s.shopee.com.br/8KsKtPK83U"
-      }
+      },
+      "messageId": 1411
     }
   },
   "slots": {

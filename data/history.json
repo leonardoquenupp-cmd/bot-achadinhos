@@ -29920,9 +29920,9 @@
       "messageId": 1405
     },
     "564780452:46519521632": {
-      "status": "pending",
+      "status": "sent",
       "slot": "2027-01-02:08:20",
-      "at": "2027-01-02T11:21:42.452Z",
+      "at": "2027-01-02T11:21:45.024Z",
       "fingerprint": [
         "smartphone",
         "samsung",
@@ -29938,7 +29938,8 @@
       "receipt": {
         "captionHash": "969071462044c55d6f5102a739992ec889e90de5e7a651f02645ff4d340c55fa",
         "affiliateLink": "https://s.shopee.com.br/AAJz4mD9Kp"
-      }
+      },
+      "messageId": 1406
     }
   },
   "slots": {
